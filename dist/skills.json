@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:57:57Z",
+  "generated_at": "2026-11-30T15:04:40Z",
   "schema_version": 3,
   "count": 649,
   "linked_count": 340,
@@ -29402,7 +29402,7 @@
     "3478": [
       "Apex of Dusk",
       "H",
-      "3478_dragon_apexofduskreveal2",
+      "3478_dragon_apexofduskreveal3",
       [
         "vip"
       ],
@@ -29410,7 +29410,7 @@
       [
         "pr",
         "dr",
-        "pr",
+        "bt",
         "pr"
       ]
     ],
@@ -29695,7 +29695,7 @@
         "hollow",
         "vip"
       ],
-      0,
+      2253,
       [
         "mg",
         "m",
@@ -32574,6 +32574,11 @@
       "Unleashed Punk Skin",
       3516,
       "3516_dragon_frostbittenelf_skin1"
+    ],
+    "3457": [
+      "Beyond Realm Witch Skin",
+      3508,
+      "3508_dragon_highhollowcyberwitch_skin1"
     ]
   },
   "titan_index": {
@@ -62632,12 +62637,12 @@
       "skins": [
         [
           3306,
-          "b",
+          "t",
           1334
         ],
         [
           3306,
-          "t",
+          "b",
           1334
         ]
       ],
@@ -68957,12 +68962,12 @@
       "skins": [
         [
           4000,
-          "b",
+          "t",
           347605
         ],
         [
           4000,
-          "t",
+          "b",
           347605
         ]
       ],
@@ -69710,26 +69715,12 @@
       "effects": [
         {
           "id": 34786,
-          "type": "OVERDRIVE",
+          "type": "DAMAGE",
           "target": "ENEMY",
           "hit_chance": 1,
           "parameters": {
             "damage": 2200,
-            "multiplier": 2.1,
-            "shieldMultiplier": 0.5,
-            "armorMultiplier": 2.5,
-            "vfx": "testVfx",
-            "carryDamage": true,
-            "avoidSkills": [
-              "VENGEFUL",
-              "EVASION",
-              "SHIELD"
-            ],
-            "destroySkills": [
-              "SHIELD",
-              "BUNKER"
-            ],
-            "element": "e"
+            "multiplier": 1.3
           },
           "trigger": [],
           "passives": [],
@@ -69737,34 +69728,28 @@
         },
         {
           "id": 34787,
-          "type": "GIVE_PASSIVE",
-          "target": "SELF",
+          "type": "ACTIVATE_AURA",
+          "target": "ALLY_TEAM",
           "hit_chance": 1,
           "parameters": {
-            "passiveIds": [
-              82
-            ],
-            "numPassives": 1,
-            "passiveStacks": true,
-            "numStacks": 1,
-            "maxStacks": 1,
-            "vfx": "",
-            "addRandomly": false
+            "auraIds": [
+              27
+            ]
           },
           "trigger": [],
-          "passives": [
-            82
-          ],
-          "auras": []
+          "passives": [],
+          "auras": [
+            27
+          ]
         }
       ],
       "effect_types": [
-        "GIVE_PASSIVE",
-        "OVERDRIVE"
+        "ACTIVATE_AURA",
+        "DAMAGE"
       ],
       "targets": [
-        "ENEMY",
-        "SELF"
+        "ALLY_TEAM",
+        "ENEMY"
       ],
       "move_types": [
         "basic",
@@ -69781,10 +69766,10 @@
       ],
       "passive_ids": [],
       "post_ids": [],
-      "aura_ids": [],
-      "status_icons": [
-        5
+      "aura_ids": [
+        27
       ],
+      "status_icons": [],
       "usage_count": 2,
       "dragon_count": 1,
       "skin_count": 0,
@@ -69805,16 +69790,18 @@
       "skins": [],
       "titan_count": 0,
       "titans": [],
-      "icon": "active",
+      "icon": "mix",
       "icons": [
-        "active"
+        "mix"
       ],
       "icon_source": "rules",
       "kinds": [
-        "active"
+        "mix"
       ],
       "categories": [
-        "Offense"
+        "Offense",
+        "Defense",
+        "Support"
       ],
       "is_perk": false
     },
@@ -80231,10 +80218,10 @@
       ],
       "move_types": [],
       "elements": [
-        "ti"
+        "dr"
       ],
       "element_names": [
-        "Time"
+        "Dream"
       ],
       "attack_ids": [
         1574
@@ -83254,8 +83241,9 @@
           "hit_chance": 1,
           "parameters": {
             "damage": 2500,
-            "multiplier": 2.9,
-            "waitTime": 300
+            "multiplier": 2.3,
+            "waitTime": 300,
+            "max_kills": 2
           },
           "trigger": [],
           "passives": [],
@@ -255279,11 +255267,11 @@
       "skins": [
         [
           3306,
-          "b"
+          "t"
         ],
         [
           3306,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -263094,11 +263082,11 @@
       "skins": [
         [
           4000,
-          "b"
+          "t"
         ],
         [
           4000,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -269240,8 +269228,8 @@
       "name": "Void Drain",
       "ingame_name": "Void Drain",
       "config_name": "Void Drain",
-      "element": "ti",
-      "element_name": "Time",
+      "element": "dr",
+      "element_name": "Dream",
       "skill_id": 539,
       "skilled": true,
       "kind": "active",
@@ -270413,8 +270401,8 @@
       "name": "COMING SOON",
       "ingame_name": "COMING SOON",
       "config_name": "Apex of Dusk Attack 3 Trained",
-      "element": "ph",
-      "element_name": "Physical",
+      "element": "bt",
+      "element_name": "Beauty",
       "skill_id": null,
       "skilled": false,
       "kind": "",
@@ -270506,16 +270494,16 @@
       "name": "COMING SOON",
       "ingame_name": "COMING SOON",
       "config_name": "Apex of Dusk Attack 3",
-      "element": "ph",
-      "element_name": "Physical",
+      "element": "bt",
+      "element_name": "Beauty",
       "skill_id": null,
       "skilled": false,
       "kind": "",
       "cooldown": null,
       "button_style": 1,
       "special_icon": 0,
-      "damage": 2700,
-      "ui_damage": 2700,
+      "damage": 2750,
+      "ui_damage": 2750,
       "training_time": 172800,
       "effect_types": [],
       "targets": [],
@@ -270531,7 +270519,7 @@
         [
           3478,
           "b",
-          2700,
+          2750,
           null
         ]
       ],
@@ -270663,21 +270651,17 @@
       "ui_damage": 2800,
       "training_time": 172800,
       "effect_types": [
-        "GIVE_PASSIVE",
-        "OVERDRIVE"
+        "ACTIVATE_AURA",
+        "DAMAGE"
       ],
       "targets": [
-        "ENEMY",
-        "SELF"
+        "ALLY_TEAM",
+        "ENEMY"
       ],
       "effect_count": 2,
-      "multiplier": 2.1,
-      "status_icons": [
-        5
-      ],
-      "card_status_icons": [
-        5
-      ],
+      "multiplier": 1.3,
+      "status_icons": [],
+      "card_status_icons": [],
       "order": 1737,
       "usage_count": 2,
       "dragon_count": 1,
@@ -270705,7 +270689,9 @@
       "random_from": [],
       "random_to": [],
       "categories": [
-        "Offense"
+        "Offense",
+        "Defense",
+        "Support"
       ]
     },
     {
@@ -326378,12 +326364,12 @@
     {
       "icon": "passive",
       "card": {
-        "desc": "Restores all allies' health equal to a total of 290% of the user's damage, divided evenly among all allies, after knocking out an opponent.",
+        "desc": "Restores all allies' health equal to a total of 230% of the user's damage, divided evenly among all allies, after knocking out up to 2 opponents.",
         "source": "template",
         "params": [
           {
             "label": "Multiplier",
-            "value": "2.9x"
+            "value": "2.3x"
           },
           {
             "label": "Damage",
@@ -326413,7 +326399,7 @@
       ],
       "hit_chance": 1,
       "params": {
-        "multiplier": 2.9,
+        "multiplier": 2.3,
         "damage": 2500
       },
       "name": "Brain Drain",
@@ -326427,7 +326413,7 @@
         "passive",
         "post"
       ],
-      "multiplier": 2.9,
+      "multiplier": 2.3,
       "effect_count": 1,
       "status_icons": [],
       "give_icons": [],
@@ -326876,24 +326862,16 @@
     {
       "icon": "active",
       "card": {
-        "desc": "Deals 210% damage to the opponent, deals 50% more damage to an opponent with Shield and 250% more damage to an opponent with armor; any remaining damage carries over to another opponent. This attack bypassing dodge and block damage abilities, while instantly destroying Shield and damage reduction abilities.",
+        "desc": "Deals 130% damage to the opponent.",
         "source": "template",
         "params": [
           {
             "label": "Multiplier",
-            "value": "2.1x"
+            "value": "1.3x"
           },
           {
-            "label": "Carry Damage",
-            "value": "Yes"
-          },
-          {
-            "label": "Shield Bonus",
-            "value": "+50%"
-          },
-          {
-            "label": "Armor Bonus",
-            "value": "+250%"
+            "label": "Damage",
+            "value": "2,200"
           }
         ],
         "note": null
@@ -326905,9 +326883,9 @@
       "post_ids": [],
       "gives": [],
       "id": 34786,
-      "effect_type": "OVERDRIVE",
+      "effect_type": "DAMAGE",
       "effect_types": [
-        "OVERDRIVE"
+        "DAMAGE"
       ],
       "target": "ENEMY",
       "targets": [
@@ -326915,10 +326893,8 @@
       ],
       "hit_chance": 1,
       "params": {
-        "multiplier": 2.1,
-        "damage": 2200,
-        "shieldMultiplier": 0.5,
-        "armorMultiplier": 2.5
+        "multiplier": 1.3,
+        "damage": 2200
       },
       "name": "COMING SOON",
       "description": "This skill will be revealed on November 26th",
@@ -326928,9 +326904,9 @@
       ],
       "cooldown": 2,
       "kinds": [
-        "active"
+        "mix"
       ],
-      "multiplier": 2.1,
+      "multiplier": 1.3,
       "effect_count": 1,
       "status_icons": [],
       "give_icons": [],
@@ -326948,8 +326924,8 @@
         "Offense"
       ],
       "is_perk": false,
-      "icon_file": "skills-icon/effects/ic-effect-overdrive.png",
-      "icon_fit": "flat"
+      "icon_file": "skills-icon/effects/ic-effect-damage.png",
+      "icon_fit": "status"
     },
     {
       "icon": "active",
@@ -327156,18 +327132,21 @@
       "icon_fit": "status"
     },
     {
-      "icon": "active",
+      "icon": "mix",
       "card": {
-        "desc": "Applies Exhaustion to the user. This effect lasts for 3 turns.",
+        "desc": "Activates Guard Shield to all allies.",
         "source": "template",
         "params": [
           {
-            "label": "Passive ID",
-            "value": "#82"
+            "label": "Aura Effect",
+            "value": "Guard",
+            "aura_ids": [
+              27
+            ]
           },
           {
-            "label": "Add Randomly",
-            "value": "No"
+            "label": "Duration",
+            "value": "3 turn(s)"
           }
         ],
         "note": null
@@ -327177,22 +327156,18 @@
       ],
       "passive_ids": [],
       "post_ids": [],
-      "gives": [
-        82
-      ],
+      "gives": [],
       "id": 34787,
-      "effect_type": "GIVE_PASSIVE",
+      "effect_type": "ACTIVATE_AURA",
       "effect_types": [
-        "GIVE_PASSIVE"
+        "ACTIVATE_AURA"
       ],
-      "target": "SELF",
+      "target": "ALLY_TEAM",
       "targets": [
-        "SELF"
+        "ALLY_TEAM"
       ],
       "hit_chance": 1,
-      "params": {
-        "maxStacks": 1
-      },
+      "params": {},
       "name": "COMING SOON",
       "description": "This skill will be revealed on November 26th",
       "skill_id": 34783,
@@ -327201,14 +327176,12 @@
       ],
       "cooldown": 2,
       "kinds": [
-        "active"
+        "mix"
       ],
       "multiplier": null,
       "effect_count": 1,
       "status_icons": [],
-      "give_icons": [
-        5
-      ],
+      "give_icons": [],
       "label": null,
       "dragons": [
         3478
@@ -327219,10 +327192,11 @@
       "skin_count": 0,
       "titan_count": 0,
       "order": 750,
-      "categories": [],
-      "is_perk": false,
-      "icon_file": "skills-icon/effects/ic-effect-give-passive-ally-negative.png",
-      "icon_fit": "skill"
+      "categories": [
+        "Defense",
+        "Support"
+      ],
+      "is_perk": false
     },
     {
       "icon": "active",
@@ -336192,7 +336166,6 @@
       ],
       "dragons": [
         3477,
-        3478,
         3513
       ],
       "skins": [
@@ -336201,7 +336174,7 @@
         3394
       ],
       "titans": [],
-      "dragon_count": 3,
+      "dragon_count": 2,
       "skin_count": 3,
       "titan_count": 0,
       "order": 77,
@@ -338633,7 +338606,7 @@
         "ALLY_TEAM"
       ],
       "effect_count": 1,
-      "multiplier": 2.9,
+      "multiplier": 2.3,
       "status_icons": [],
       "dragons": [],
       "skins": [],
@@ -340642,7 +340615,7 @@
         "ALLY_TEAM"
       ],
       "effect_count": 1,
-      "multiplier": 2.9,
+      "multiplier": 2.3,
       "status_icons": [],
       "dragons": [
         3510
@@ -342696,6 +342669,7 @@
       "skill_id": 265,
       "skill_ids": [
         265,
+        34783,
         442
       ],
       "special_icon": null,
@@ -342707,17 +342681,19 @@
       "targets": [
         "ALLY_TEAM"
       ],
-      "effect_count": 2,
+      "effect_count": 3,
       "multiplier": null,
       "aura_vfx": "guard_shield",
       "status_icons": [],
-      "dragons": [],
+      "dragons": [
+        3478
+      ],
       "skins": [
         3278,
         3383
       ],
       "titans": [],
-      "dragon_count": 0,
+      "dragon_count": 1,
       "skin_count": 2,
       "titan_count": 0,
       "order": 203,
@@ -342737,6 +342713,14 @@
         },
         {
           "id": 609,
+          "type": "ACTIVATE_AURA",
+          "target": "ALLY_TEAM",
+          "auras": [
+            27
+          ]
+        },
+        {
+          "id": 34787,
           "type": "ACTIVATE_AURA",
           "target": "ALLY_TEAM",
           "auras": [
