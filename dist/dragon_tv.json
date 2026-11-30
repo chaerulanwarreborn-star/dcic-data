@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T09:35:55Z",
+  "generated_at": "2026-11-30T10:57:49Z",
   "count": 2571,
   "detail_shards": 32,
   "collections": [
@@ -40503,7 +40503,7 @@
     {
       "id": 2450,
       "time_pool_id": 2450,
-      "status": "current",
+      "status": "past",
       "start_ts": 1795863600,
       "end_ts": 1795950000,
       "start_iso": "2026-11-28T11:00:00Z",
@@ -40519,7 +40519,7 @@
     {
       "id": 2451,
       "time_pool_id": 2451,
-      "status": "upcoming",
+      "status": "current",
       "start_ts": 1795950000,
       "end_ts": 1796036400,
       "start_iso": "2026-11-29T11:00:00Z",
