@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:08:27Z",
+  "generated_at": "2026-12-01T20:37:40Z",
   "schema_version": 3,
   "count": 649,
   "linked_count": 340,
@@ -69681,7 +69681,7 @@
       "id": 34782,
       "order": 425,
       "name": "Hush of Dusk",
-      "description": "Silences the Battlefield upon entry.",
+      "description": "tid_skill_description_apexofdusk_passive_2",
       "cooldown": 0,
       "effects": [
         {
@@ -69747,8 +69747,8 @@
     {
       "id": 34783,
       "order": 426,
-      "name": "COMING SOON",
-      "description": "This skill will be revealed on November 26th",
+      "name": "tid_skill_name_apexofdusk_active_1",
+      "description": "Deals damage and reduces damage dealt to the user and allies for several turns.",
       "cooldown": 2,
       "effects": [
         {
@@ -69926,7 +69926,7 @@
       "id": 34785,
       "order": 428,
       "name": "COMING SOON",
-      "description": "This skill will be revealed on December 10th",
+      "description": "tid_skill_description_apexofdusk_active_1_skin",
       "cooldown": 2,
       "effects": [
         {
@@ -70026,8 +70026,8 @@
     {
       "id": 34786,
       "order": 429,
-      "name": "COMING SOON",
-      "description": "This skill will be revealed on December 10th",
+      "name": "tid_skill_name_apexofdusk_passive_1_skin",
+      "description": "tid_skill_description_apexofdusk_passive_1_skin",
       "cooldown": 0,
       "effects": [
         {
@@ -84699,7 +84699,7 @@
     {
       "id": 599,
       "order": 612,
-      "name": "Vertigo Veil",
+      "name": "Hushed Verdict",
       "description": "Deals damage. It gains a chance to evade attacks and an armor layer for a few turns.",
       "cooldown": 4,
       "effects": [
@@ -270436,8 +270436,8 @@
     },
     {
       "id": 347805,
-      "name": "COMING SOON",
-      "ingame_name": "COMING SOON",
+      "name": "Afterglow+",
+      "ingame_name": "Afterglow+",
       "config_name": "Apex of Dusk Attack 3 Trained",
       "element": "bt",
       "element_name": "Beauty",
@@ -270529,8 +270529,8 @@
     },
     {
       "id": 347803,
-      "name": "COMING SOON",
-      "ingame_name": "COMING SOON",
+      "name": "Afterglow",
+      "ingame_name": "Afterglow",
       "config_name": "Apex of Dusk Attack 3",
       "element": "bt",
       "element_name": "Beauty",
@@ -270674,8 +270674,8 @@
     },
     {
       "id": 347801,
-      "name": "COMING SOON",
-      "ingame_name": "COMING SOON",
+      "name": "Apex of Dusk Attack 1",
+      "ingame_name": "tid_skill_name_apexofdusk_active_1",
       "config_name": "Apex of Dusk Attack 1",
       "element": "pr",
       "element_name": "Primal",
@@ -272191,8 +272191,8 @@
     },
     {
       "id": 1648,
-      "name": "Thorned Lullaby Supreme",
-      "ingame_name": "Thorned Lullaby Supreme",
+      "name": "Gale Whisper+",
+      "ingame_name": "Gale Whisper+",
       "config_name": "Hypno Spiral - Attack 4 - Trained",
       "element": "p",
       "element_name": "Nature",
@@ -272235,8 +272235,8 @@
     },
     {
       "id": 1646,
-      "name": "Thorned Lullaby",
-      "ingame_name": "Thorned Lullaby",
+      "name": "Gale Whisper",
+      "ingame_name": "Gale Whisper",
       "config_name": "Hypno Spiral - Attack 4",
       "element": "p",
       "element_name": "Nature",
@@ -272436,8 +272436,8 @@
     },
     {
       "id": 1645,
-      "name": "Halo Gaze",
-      "ingame_name": "Halo Gaze",
+      "name": "Soul Ember",
+      "ingame_name": "Soul Ember",
       "config_name": "Hypno Spiral - Attack 3",
       "element": "li",
       "element_name": "Light",
@@ -272480,8 +272480,8 @@
     },
     {
       "id": 1644,
-      "name": "Vertigo Veil",
-      "ingame_name": "Vertigo Veil",
+      "name": "Hushed Verdict",
+      "ingame_name": "Hushed Verdict",
       "config_name": "Hypno Spiral - Evasion + Armor + Damage",
       "element": "pu",
       "element_name": "Pure",
@@ -272692,8 +272692,8 @@
     },
     {
       "id": 1647,
-      "name": "Halo Gaze Supreme",
-      "ingame_name": "Halo Gaze Supreme",
+      "name": "Soul Ember+",
+      "ingame_name": "Soul Ember+",
       "config_name": "Hypno Spiral - Attack 3 - Trained",
       "element": "li",
       "element_name": "Light",
@@ -326934,13 +326934,13 @@
         "multiplier": 1.3,
         "damage": 2200
       },
-      "name": "COMING SOON",
-      "description": "This skill will be revealed on November 26th",
-      "skill_id": 34783,
+      "name": "Special Effect",
+      "description": "",
+      "skill_id": null,
       "skill_ids": [
         34783
       ],
-      "cooldown": 2,
+      "cooldown": null,
       "kinds": [
         "mix"
       ],
@@ -327013,7 +327013,7 @@
         "armorMultiplier": 3.1
       },
       "name": "COMING SOON",
-      "description": "This skill will be revealed on December 10th",
+      "description": "",
       "skill_id": 34785,
       "skill_ids": [
         34785
@@ -327072,7 +327072,7 @@
       "hit_chance": 1,
       "params": {},
       "name": "Hush of Dusk",
-      "description": "Silences the Battlefield upon entry.",
+      "description": "",
       "skill_id": 34782,
       "skill_ids": [
         34782
@@ -327206,13 +327206,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "COMING SOON",
-      "description": "This skill will be revealed on November 26th",
-      "skill_id": 34783,
+      "name": "Special Effect",
+      "description": "",
+      "skill_id": null,
       "skill_ids": [
         34783
       ],
-      "cooldown": 2,
+      "cooldown": null,
       "kinds": [
         "mix"
       ],
@@ -327275,7 +327275,7 @@
         "maxStacks": 1
       },
       "name": "COMING SOON",
-      "description": "This skill will be revealed on December 10th",
+      "description": "",
       "skill_id": 34785,
       "skill_ids": [
         34785
@@ -327335,13 +327335,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "COMING SOON",
-      "description": "This skill will be revealed on December 10th",
-      "skill_id": 34786,
+      "name": "Special Effect",
+      "description": "",
+      "skill_id": null,
       "skill_ids": [
         34786
       ],
-      "cooldown": 0,
+      "cooldown": null,
       "kinds": [
         "post"
       ],
@@ -328365,7 +328365,7 @@
         "multiplier": 1.5,
         "damage": 1900
       },
-      "name": "Vertigo Veil",
+      "name": "Hushed Verdict",
       "description": "Deals damage. It gains a chance to evade attacks and an armor layer for a few turns.",
       "skill_id": 599,
       "skill_ids": [
@@ -328643,7 +328643,7 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Vertigo Veil",
+      "name": "Hushed Verdict",
       "description": "Deals damage. It gains a chance to evade attacks and an armor layer for a few turns.",
       "skill_id": 599,
       "skill_ids": [
@@ -328921,7 +328921,7 @@
       "params": {
         "activeTurns": 3
       },
-      "name": "Vertigo Veil",
+      "name": "Hushed Verdict",
       "description": "Deals damage. It gains a chance to evade attacks and an armor layer for a few turns.",
       "skill_id": 599,
       "skill_ids": [
@@ -338771,7 +338771,7 @@
       "kind": "passive",
       "id": 347822,
       "name": "Hush of Dusk",
-      "description": "Silences the Battlefield upon entry.",
+      "description": "tid_skill_description_apexofdusk_passive_2",
       "skill_id": 34782,
       "special_icon": 1,
       "cooldown": 0,
@@ -343688,8 +343688,8 @@
         }
       ],
       "id": 1,
-      "name": "World Skill 1",
-      "description": "World Skill Description 1",
+      "name": "tid_world_skill_name_1",
+      "description": "tid_world_skill_description_1",
       "effects": [
         {
           "id": 1,
@@ -343702,7 +343702,14 @@
             "resource": {
               "f": 20
             }
-          }
+          },
+          "resources": [
+            {
+              "code": "f",
+              "label": "Food",
+              "amount": 20
+            }
+          ]
         }
       ],
       "effect_types": [
@@ -343719,8 +343726,8 @@
         }
       ],
       "id": 2,
-      "name": "World Skill 2",
-      "description": "World Skill Description 1",
+      "name": "tid_world_skill_name_1",
+      "description": "tid_world_skill_description_1",
       "effects": [
         {
           "id": 2,
@@ -343733,7 +343740,14 @@
             "resource": {
               "f": 50
             }
-          }
+          },
+          "resources": [
+            {
+              "code": "f",
+              "label": "Food",
+              "amount": 50
+            }
+          ]
         }
       ],
       "effect_types": [
@@ -343750,8 +343764,8 @@
         }
       ],
       "id": 3,
-      "name": "World Skill 3",
-      "description": "World Skill Description 1",
+      "name": "tid_world_skill_name_1",
+      "description": "tid_world_skill_description_1",
       "effects": [
         {
           "id": 3,
@@ -343764,7 +343778,14 @@
             "resource": {
               "f": 125
             }
-          }
+          },
+          "resources": [
+            {
+              "code": "f",
+              "label": "Food",
+              "amount": 125
+            }
+          ]
         }
       ],
       "effect_types": [
@@ -343781,8 +343802,8 @@
         }
       ],
       "id": 4,
-      "name": "World Skill 4",
-      "description": "World Skill Description 1",
+      "name": "tid_world_skill_name_1",
+      "description": "tid_world_skill_description_1",
       "effects": [
         {
           "id": 4,
@@ -343795,7 +343816,14 @@
             "resource": {
               "f": 750
             }
-          }
+          },
+          "resources": [
+            {
+              "code": "f",
+              "label": "Food",
+              "amount": 750
+            }
+          ]
         }
       ],
       "effect_types": [
@@ -343812,8 +343840,8 @@
         }
       ],
       "id": 5,
-      "name": "World Skill 5",
-      "description": "World Skill Description 1",
+      "name": "tid_world_skill_name_1",
+      "description": "tid_world_skill_description_1",
       "effects": [
         {
           "id": 5,
@@ -343826,7 +343854,14 @@
             "resource": {
               "f": 500
             }
-          }
+          },
+          "resources": [
+            {
+              "code": "f",
+              "label": "Food",
+              "amount": 500
+            }
+          ]
         }
       ],
       "effect_types": [
@@ -343843,8 +343878,8 @@
         }
       ],
       "id": 6,
-      "name": "World Skill 6",
-      "description": "World Skill Description 1",
+      "name": "tid_world_skill_name_1",
+      "description": "tid_world_skill_description_1",
       "effects": [
         {
           "id": 6,
@@ -343857,7 +343892,14 @@
             "resource": {
               "f": 60
             }
-          }
+          },
+          "resources": [
+            {
+              "code": "f",
+              "label": "Food",
+              "amount": 60
+            }
+          ]
         }
       ],
       "effect_types": [
@@ -343874,8 +343916,8 @@
         }
       ],
       "id": 7,
-      "name": "World Skill 7",
-      "description": "World Skill Description 1",
+      "name": "tid_world_skill_name_1",
+      "description": "tid_world_skill_description_1",
       "effects": [
         {
           "id": 7,
@@ -343888,7 +343930,14 @@
             "resource": {
               "f": 80
             }
-          }
+          },
+          "resources": [
+            {
+              "code": "f",
+              "label": "Food",
+              "amount": 80
+            }
+          ]
         }
       ],
       "effect_types": [
@@ -343905,8 +343954,8 @@
         }
       ],
       "id": 8,
-      "name": "World Skill 8",
-      "description": "World Skill Description 1",
+      "name": "tid_world_skill_name_1",
+      "description": "tid_world_skill_description_1",
       "effects": [
         {
           "id": 8,
@@ -343919,7 +343968,14 @@
             "resource": {
               "f": 60
             }
-          }
+          },
+          "resources": [
+            {
+              "code": "f",
+              "label": "Food",
+              "amount": 60
+            }
+          ]
         }
       ],
       "effect_types": [
