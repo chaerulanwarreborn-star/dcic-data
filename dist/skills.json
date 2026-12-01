@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:04:40Z",
+  "generated_at": "2026-12-01T03:19:21Z",
   "schema_version": 3,
   "count": 649,
   "linked_count": 340,
@@ -321,6 +321,36 @@
         "actual": 500
       }
     ]
+  },
+  "effect_parameters": {
+    "hidden": [
+      "waitTime",
+      "vfx",
+      "dragonAnimation",
+      "vfxAttachedToTarget",
+      "effect_tid",
+      "playerEffectName",
+      "effectName",
+      "statusIcon",
+      "bg_vfx_node_name",
+      "fg_vfx_node_name",
+      "tid_damage_multiplier",
+      "fg_vfx_screen_effectname",
+      "vfx_text_effectname",
+      "calloutTid",
+      "bg_vfx",
+      "fg_vfx",
+      "extraTurnMessageTid",
+      "counterMessageTid",
+      "missTid",
+      "counterAttackEffectName",
+      "bypassList"
+    ],
+    "hidden_by_type": {
+      "OVERDRIVE": [
+        "element"
+      ]
+    }
   },
   "dragon_index": {
     "1000": [
@@ -62637,12 +62667,12 @@
       "skins": [
         [
           3306,
-          "t",
+          "b",
           1334
         ],
         [
           3306,
-          "b",
+          "t",
           1334
         ]
       ],
@@ -68962,12 +68992,12 @@
       "skins": [
         [
           4000,
-          "t",
+          "b",
           347605
         ],
         [
           4000,
-          "b",
+          "t",
           347605
         ]
       ],
@@ -255267,11 +255297,11 @@
       "skins": [
         [
           3306,
-          "t"
+          "b"
         ],
         [
           3306,
-          "b"
+          "t"
         ]
       ],
       "titan_count": 0,
@@ -263082,11 +263112,11 @@
       "skins": [
         [
           4000,
-          "t"
+          "b"
         ],
         [
           4000,
-          "b"
+          "t"
         ]
       ],
       "titan_count": 0,
