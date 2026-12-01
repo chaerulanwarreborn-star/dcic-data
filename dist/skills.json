@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:19:21Z",
+  "generated_at": "2026-12-01T04:46:08Z",
   "schema_version": 3,
   "count": 649,
   "linked_count": 340,
@@ -351,6 +351,14 @@
         "element"
       ]
     }
+  },
+  "effect_param_text": {
+    "tid_skill_description_250_battlefield": "DAMAGE SPILL",
+    "tid_battle_extra_turn_dragon": "EXTRA TURN!",
+    "tid_battle_counter_attack": "COUNTER!",
+    "tid_crit_effect_name": "Critical Chance",
+    "tid_skill_armor_effect_name": "Armor",
+    "tid_minbreak": "MIND BREAK??!!"
   },
   "dragon_index": {
     "1000": [
@@ -62667,12 +62675,12 @@
       "skins": [
         [
           3306,
-          "b",
+          "t",
           1334
         ],
         [
           3306,
-          "t",
+          "b",
           1334
         ]
       ],
@@ -68992,12 +69000,12 @@
       "skins": [
         [
           4000,
-          "b",
+          "t",
           347605
         ],
         [
           4000,
-          "t",
+          "b",
           347605
         ]
       ],
@@ -255297,11 +255305,11 @@
       "skins": [
         [
           3306,
-          "b"
+          "t"
         ],
         [
           3306,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -263112,11 +263120,11 @@
       "skins": [
         [
           4000,
-          "b"
+          "t"
         ],
         [
           4000,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
