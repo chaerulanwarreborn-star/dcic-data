@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:35:10Z",
+  "generated_at": "2026-12-02T23:22:34Z",
   "schema_version": 3,
   "count": 653,
   "linked_count": 342,
@@ -234,6 +234,67 @@
     ]
   },
   "effect_tables": {
+    "exhaustion": [
+      {
+        "stack": 1,
+        "shown": 10,
+        "actual": 10
+      },
+      {
+        "stack": 2,
+        "shown": 50,
+        "actual": 50
+      },
+      {
+        "stack": 3,
+        "shown": 75,
+        "actual": 75
+      }
+    ],
+    "fortify": [
+      {
+        "stack": 1,
+        "shown": 10,
+        "actual": 10
+      },
+      {
+        "stack": 2,
+        "shown": 50,
+        "actual": 50
+      },
+      {
+        "stack": 3,
+        "shown": 75,
+        "actual": 75
+      }
+    ],
+    "empower": [
+      {
+        "stack": 1,
+        "shown": 20,
+        "actual": 20
+      },
+      {
+        "stack": 2,
+        "shown": 100,
+        "actual": 100
+      },
+      {
+        "stack": 3,
+        "shown": 200,
+        "actual": 200
+      },
+      {
+        "stack": 4,
+        "shown": 300,
+        "actual": 300
+      },
+      {
+        "stack": 5,
+        "shown": 400,
+        "actual": 400
+      }
+    ],
     "doommark": [
       {
         "stack": 1,
@@ -307028,7 +307089,7 @@
     {
       "icon": "passive",
       "card": {
-        "desc": "Exhausted dragons deal less damage; the more Exhaustion effects applied, the less damage they deal. This effect lasts for 5 turns.",
+        "desc": "Exhausted dragons deal 40% less damage; the more Exhaustion effects applied, the less damage they deal. This effect lasts for 5 turns.",
         "source": "template",
         "params": [
           {
@@ -308029,7 +308090,7 @@
     {
       "icon": "passive",
       "card": {
-        "desc": "Exhausted dragons deal less damage; the more Exhaustion effects applied, the less damage they deal. This effect lasts for 3 turns.",
+        "desc": "Exhausted dragons deal 40% less damage; the more Exhaustion effects applied, the less damage they deal. This effect lasts for 3 turns.",
         "source": "template",
         "params": [
           {
@@ -312039,7 +312100,7 @@
     {
       "icon": "passive",
       "card": {
-        "desc": "Exhausted dragons deal less damage; the more Exhaustion effects applied, the less damage they deal. This effect lasts for 4 turns.",
+        "desc": "Exhausted dragons deal 40% less damage; the more Exhaustion effects applied, the less damage they deal. This effect lasts for 4 turns.",
         "source": "template",
         "params": [
           {
@@ -312661,7 +312722,7 @@
     {
       "icon": "passive",
       "card": {
-        "desc": "Exhausted dragons deal less damage; the more Exhaustion effects applied, the less damage they deal. This effect lasts for 5 turns.",
+        "desc": "Exhausted dragons deal 40% less damage; the more Exhaustion effects applied, the less damage they deal. This effect lasts for 5 turns.",
         "source": "template",
         "params": [
           {
@@ -312720,7 +312781,7 @@
     {
       "icon": "passive",
       "card": {
-        "desc": "Exhausted dragons deal less damage; the more Exhaustion effects applied, the less damage they deal. This effect lasts for 3 turns.",
+        "desc": "Exhausted dragons deal 40% less damage; the more Exhaustion effects applied, the less damage they deal. This effect lasts for 3 turns.",
         "source": "template",
         "params": [
           {
