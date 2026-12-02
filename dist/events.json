@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T10:27:20.713626Z",
+  "generated_at": "2026-12-02T15:23:14.569850Z",
   "source_file": "game_config.json",
-  "event_count": 95,
+  "event_count": 97,
   "events": [
     {
       "key": "event_island:1",
@@ -4260,6 +4260,183 @@
       "building_id": 10033,
       "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_10033_arctic_island@2x.png",
       "asset_zip": "/mobile/ui/fog_islands/fi_arctic.zip"
+    },
+    {
+      "key": "tower_island:327",
+      "id": 327,
+      "type": "tower_island",
+      "variant": "tower_island",
+      "type_label": "Tower Island",
+      "title": "Norse Gods Tower Island",
+      "subtitle": "",
+      "start_ts": 1797246000,
+      "end_ts": 1797505140,
+      "start_iso": "2026-12-14T11:00:00Z",
+      "end_iso": "2026-12-17T10:59:00Z",
+      "guide": "/p/tower-island-guide.html?id=327",
+      "schedule_source": "game_config",
+      "source_section": "tower_island",
+      "featured_dragons": [
+        {
+          "id": 2880,
+          "name": "Speedy & Greedy Dragon",
+          "rarity": "L",
+          "img_name": "2880_dragon_speedyandgreedy",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2880_dragon_speedyandgreedy_3.png"
+        },
+        {
+          "id": 2928,
+          "name": "Diamonds Dragon",
+          "rarity": "L",
+          "img_name": "2928_dragon_diamonds",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2928_dragon_diamonds_3.png"
+        },
+        {
+          "id": 1768,
+          "name": "Icewind Dragon",
+          "rarity": "E",
+          "img_name": "1768_dragon_icewind",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1768_dragon_icewind_3.png"
+        },
+        {
+          "id": 2377,
+          "name": "Agile Dragon",
+          "rarity": "V",
+          "img_name": "2377_dragon_agile",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2377_dragon_agile_3.png"
+        },
+        {
+          "id": 2030,
+          "name": "Transcendence Dragon",
+          "rarity": "R",
+          "img_name": "2030_dragon_transcendence",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2030_dragon_transcendence_3.png"
+        }
+      ],
+      "featured_dragon_count": 5,
+      "building_id": 10177,
+      "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_10177_glacial_secondary_island@2x.png",
+      "asset_zip": "/mobile/ui/tower_islands/ti_norsegods_b.zip"
+    },
+    {
+      "key": "maze_island:328",
+      "id": 328,
+      "type": "maze_island",
+      "variant": "maze_island",
+      "type_label": "Maze Island",
+      "title": "Winter Wardens Maze Island",
+      "subtitle": "",
+      "start_ts": 1797505200,
+      "end_ts": 1798455540,
+      "start_iso": "2026-12-17T11:00:00Z",
+      "end_iso": "2026-12-28T10:59:00Z",
+      "guide": "/p/maze-island-guide.html?id=328",
+      "schedule_source": "game_config",
+      "source_section": "maze_island",
+      "featured_dragons": [
+        {
+          "id": 3127,
+          "name": "Impostor Dragon",
+          "rarity": "L",
+          "img_name": "3127_dragon_impostor",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3127_dragon_impostor_3.png"
+        },
+        {
+          "id": 3135,
+          "name": "Hanshock Dragon",
+          "rarity": "L",
+          "img_name": "3135_dragon_hanshock",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3135_dragon_hanshock_3.png"
+        },
+        {
+          "id": 3176,
+          "name": "Voyager Dragon",
+          "rarity": "L",
+          "img_name": "3176_dragon_voyager",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3176_dragon_voyager_3.png"
+        },
+        {
+          "id": 3186,
+          "name": "Geckobolt Dragon",
+          "rarity": "L",
+          "img_name": "3186_dragon_geckobolt",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3186_dragon_geckobolt_3.png"
+        },
+        {
+          "id": 2928,
+          "name": "Diamonds Dragon",
+          "rarity": "L",
+          "img_name": "2928_dragon_diamonds",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2928_dragon_diamonds_3.png"
+        },
+        {
+          "id": 2058,
+          "name": "Crested Fae Dragon",
+          "rarity": "E",
+          "img_name": "2058_dragon_crestedfae",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2058_dragon_crestedfae_3.png"
+        },
+        {
+          "id": 1439,
+          "name": "Nazca Dragon",
+          "rarity": "E",
+          "img_name": "1439_dragon_nazca",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1439_dragon_nazca_3.png"
+        },
+        {
+          "id": 1630,
+          "name": "Wolfreeze Dragon",
+          "rarity": "E",
+          "img_name": "1630_dragon_wolfreeze",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1630_dragon_wolfreeze_3.png"
+        },
+        {
+          "id": 1509,
+          "name": "Firewolf Dragon",
+          "rarity": "E",
+          "img_name": "1509_dragon_firewolf",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1509_dragon_firewolf_3.png"
+        },
+        {
+          "id": 1664,
+          "name": "Super Terra Dragon",
+          "rarity": "E",
+          "img_name": "1664_dragon_superterra",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1664_dragon_superterra_3.png"
+        },
+        {
+          "id": 1423,
+          "name": "Mistletoe Dragon",
+          "rarity": "V",
+          "img_name": "1423_dragon_mistletoe",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1423_dragon_mistletoe_3.png"
+        },
+        {
+          "id": 1421,
+          "name": "Frost Dragon",
+          "rarity": "V",
+          "img_name": "1421_dragon_frost",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1421_dragon_frost_3.png"
+        },
+        {
+          "id": 1202,
+          "name": "Hypno Dragon",
+          "rarity": "R",
+          "img_name": "1202_dragon_hypno",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1202_dragon_hypno_3.png"
+        },
+        {
+          "id": 1186,
+          "name": "Cold Star Dragon",
+          "rarity": "R",
+          "img_name": "1186_dragon_coldstar_b",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1186_dragon_coldstar_b_3.png"
+        }
+      ],
+      "featured_dragon_count": 14,
+      "building_id": 12174,
+      "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_12152_hollow_winter_island@2x.png",
+      "asset_zip": "/mobile/ui/maze_islands/mi_christmas.zip"
     },
     {
       "key": "heroic_race:324",
