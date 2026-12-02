@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:35:11Z",
+  "generated_at": "2026-12-02T09:04:57Z",
   "schema_version": 3,
   "count": 649,
   "linked_count": 340,
@@ -52456,6 +52456,7 @@
       "kinds": [
         "active"
       ],
+      "unofficial": true,
       "categories": [
         "Offense"
       ],
@@ -52623,6 +52624,7 @@
       "kinds": [
         "active"
       ],
+      "unofficial": true,
       "categories": [
         "Offense"
       ],
@@ -59415,6 +59417,7 @@
       "kinds": [
         "passive"
       ],
+      "unofficial": true,
       "categories": [
         "Offense"
       ],
@@ -59473,6 +59476,7 @@
       "kinds": [
         "passive"
       ],
+      "unofficial": true,
       "categories": [
         "Debuff",
         "Control & Tempo"
@@ -59547,6 +59551,7 @@
       "kinds": [
         "passive"
       ],
+      "unofficial": true,
       "categories": [
         "Offense"
       ],
@@ -82471,6 +82476,7 @@
       "kinds": [
         "passive"
       ],
+      "unofficial": true,
       "categories": [
         "Debuff"
       ],
@@ -82540,6 +82546,7 @@
       "kinds": [
         "passive"
       ],
+      "unofficial": true,
       "categories": [
         "Debuff"
       ],
@@ -333236,7 +333243,8 @@
         "Revival"
       ],
       "is_perk": true,
-      "alias": "Phoenix Perk"
+      "alias": "Phoenix Perk",
+      "unofficial": true
     },
     {
       "kind": "passive",
@@ -333566,7 +333574,8 @@
         "Revival"
       ],
       "is_perk": true,
-      "alias": "Reaper Perk"
+      "alias": "Reaper Perk",
+      "unofficial": true
     },
     {
       "kind": "passive",
@@ -333616,7 +333625,7 @@
       "kind": "passive",
       "id": 22,
       "name": "Berserk",
-      "description": "On Kill Buff - The effects of this skill will not work as Passive skill.",
+      "description": "Deals increasing damage after knocking out up to 2 opponents",
       "skill_id": 98,
       "special_icon": 1,
       "cooldown": 0,
@@ -333650,10 +333659,14 @@
       "config_name": "On Kill Buff",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Berserk",
+      "works_only_as": "post",
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        1
+      ]
     },
     {
       "kind": "passive",
@@ -333703,7 +333716,7 @@
       "kind": "passive",
       "id": 24,
       "name": "Berserk",
-      "description": "On Kill Buff - The effects of this skill will not work as Passive skill.",
+      "description": "Deals increasing damage after knocking out up to 2 opponents",
       "skill_id": 104,
       "special_icon": 1,
       "cooldown": 0,
@@ -333735,16 +333748,20 @@
       "config_name": "On Kill Buff (Bedwyr)",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Berserk",
+      "works_only_as": "post",
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        2
+      ]
     },
     {
       "kind": "passive",
       "id": 25,
       "name": "Berserk",
-      "description": "On Kill Buff - The effects of this skill will not work as Passive skill.",
+      "description": "Deals increasing damage after knocking out up to 2 opponents",
       "skill_id": 107,
       "special_icon": 1,
       "cooldown": 2,
@@ -333776,16 +333793,20 @@
       "config_name": "On Kill Buff (Rageroot)",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Berserk",
+      "works_only_as": "post",
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        3
+      ]
     },
     {
       "kind": "passive",
       "id": 26,
       "name": "Guard",
-      "description": "Activate Aura: Guard - The effects of this skill will not work as Passive skill.",
+      "description": "Deals damage and reduces damage dealt to the user and allies for several turns",
       "skill_id": 112,
       "special_icon": 1,
       "cooldown": 3,
@@ -333829,6 +333850,7 @@
       "config_name": "On Kill Buff (Rageroot)",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Guard",
+      "works_only_as": "active",
       "categories": [
         "Defense",
         "Support",
@@ -333840,7 +333862,7 @@
       "kind": "passive",
       "id": 27,
       "name": "Perma Wound",
-      "description": "Self Damage - The effects of this skill will not work as Passive skill.",
+      "description": "Huge damage is dealt but the user is also hurt",
       "skill_id": 115,
       "special_icon": 1,
       "cooldown": 3,
@@ -333872,6 +333894,7 @@
       "config_name": "On Kill Buff (Rageroot)",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Perma Wound",
+      "works_only_as": "active",
       "categories": [
         "Offense"
       ],
@@ -333881,7 +333904,7 @@
       "kind": "passive",
       "id": 28,
       "name": "Berserk",
-      "description": "On Kill Buff - The effects of this skill will not work as Passive skill.",
+      "description": "Deals increasing damage after knocking out up to 2 opponents",
       "skill_id": 118,
       "special_icon": 1,
       "cooldown": 2,
@@ -333913,16 +333936,20 @@
       "config_name": "On Kill Buff (H Whitetip Berserker)",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Berserk",
+      "works_only_as": "post",
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        6
+      ]
     },
     {
       "kind": "passive",
       "id": 29,
       "name": "Soul Extraction",
-      "description": "Soul Extraction - This effect will not work as Passive skill.",
+      "description": "Heals the user and all allies when the active opponent is knocked out",
       "skill_id": 120,
       "special_icon": 1,
       "cooldown": 4,
@@ -333954,11 +333981,16 @@
       "config_name": "Soul Extraction",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Soul Extraction",
+      "works_only_as": "post",
       "categories": [
         "Recovery",
         "Support"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        7,
+        17
+      ]
     },
     {
       "kind": "passive",
@@ -334011,7 +334043,7 @@
       "kind": "passive",
       "id": 30,
       "name": "Soul Extraction",
-      "description": "Soul Extraction - This effect will not work as Passive skill.",
+      "description": "Heals the user and all allies when the active opponent is knocked out",
       "skill_id": 129,
       "special_icon": 1,
       "cooldown": 4,
@@ -334043,11 +334075,15 @@
       "config_name": "Soul Extraction (Ravenous)",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Soul Extraction",
+      "works_only_as": "post",
       "categories": [
         "Recovery",
         "Support"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        8
+      ]
     },
     {
       "kind": "passive",
@@ -334098,7 +334134,7 @@
       "kind": "passive",
       "id": 36,
       "name": "Berserk+",
-      "description": "On Kill Buff - The effects of this skill will not work as Passive skill.",
+      "description": "Deals increasing damage after knocking out up to 2 opponents",
       "skill_id": 146,
       "special_icon": 1,
       "cooldown": 2,
@@ -334130,10 +334166,14 @@
       "config_name": "[SKIN] On Kill Buff (H Whitetip Berserker)",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Berserk+",
+      "works_only_as": "post",
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        10
+      ]
     },
     {
       "kind": "passive",
@@ -334935,7 +334975,7 @@
       "kind": "passive",
       "id": 55,
       "name": "Berserk",
-      "description": "On Kill Buff - The effects of this skill will not work as Passive skill.",
+      "description": "Deals increasing damage after knocking out up to 2 opponents",
       "skill_id": 250,
       "special_icon": 1,
       "cooldown": 0,
@@ -334967,16 +335007,20 @@
       "config_name": "On Kill Buff (Axed Silencer)",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Berserk",
+      "works_only_as": "post",
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        14
+      ]
     },
     {
       "kind": "passive",
       "id": 56,
       "name": "Berserk",
-      "description": "On Kill Buff - The effects of this skill will not work as Passive skill.",
+      "description": "Deals increasing damage after knocking out up to 2 opponents",
       "skill_id": 258,
       "special_icon": 1,
       "cooldown": 0,
@@ -335008,10 +335052,15 @@
       "config_name": "viking passive",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Berserk",
+      "works_only_as": "post",
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        15,
+        16
+      ]
     },
     {
       "kind": "passive",
@@ -335062,7 +335111,7 @@
       "kind": "passive",
       "id": 58,
       "name": "Terra Guard",
-      "description": "Activate Aura: Guard - This effect will not work as Passive skill.",
+      "description": "Deals damage and reduces damage dealt to the user and allies for several turns",
       "skill_id": 263,
       "special_icon": 1,
       "cooldown": 3,
@@ -335106,6 +335155,7 @@
       "config_name": "high risen terra shield",
       "effect_vfx": "titan_shield",
       "ingame_name": "Terra Guard",
+      "works_only_as": "active",
       "categories": [
         "Offense",
         "Defense",
@@ -335168,7 +335218,7 @@
       "kind": "passive",
       "id": 59,
       "name": "Terra-X Guard",
-      "description": "Activate Aura: Guard - This effect will not work as Passive skill.",
+      "description": "Deals damage and reduces damage dealt to the user and allies for several turns",
       "skill_id": 265,
       "special_icon": 1,
       "cooldown": 3,
@@ -335212,6 +335262,7 @@
       "config_name": "high risen terra shield - skin",
       "effect_vfx": "titan_shield",
       "ingame_name": "Terra-X Guard",
+      "works_only_as": "active",
       "categories": [
         "Offense",
         "Defense",
@@ -335225,7 +335276,7 @@
       "kind": "passive",
       "id": 62,
       "name": "Warning Silence",
-      "description": "Silence - This effect will not work as Passive skill.",
+      "description": "give doommark on die",
       "skill_id": 301,
       "special_icon": 1,
       "cooldown": 0,
@@ -335261,19 +335312,19 @@
       "config_name": "give doommark on die",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "give doommark on die",
+      "works_only_as": "active",
       "categories": [
         "Debuff",
         "Control & Tempo"
       ],
       "is_perk": false,
-      "alias": "Warning Silence",
-      "unofficial": true
+      "alias": "Warning Silence"
     },
     {
       "kind": "passive",
       "id": 63,
       "name": "Apocalypse Silence",
-      "description": "Damage - This effect will not work as Passive skill.",
+      "description": "give doommark on enter combat",
       "skill_id": 303,
       "special_icon": 1,
       "cooldown": 0,
@@ -335305,12 +335356,12 @@
       "config_name": "give doommark on enter",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "give doommark on enter combat",
+      "works_only_as": "active",
       "categories": [
         "Offense"
       ],
       "is_perk": false,
-      "alias": "Apocalypse Silence",
-      "unofficial": true
+      "alias": "Apocalypse Silence"
     },
     {
       "kind": "passive",
@@ -336837,7 +336888,8 @@
         "Debuff",
         "Control & Tempo"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "passive",
@@ -336947,7 +336999,8 @@
         "Debuff",
         "Control & Tempo"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "passive",
@@ -337146,7 +337199,8 @@
         "Control & Tempo"
       ],
       "is_perk": false,
-      "alias": "Void Drain on Death"
+      "alias": "Void Drain on Death",
+      "unofficial": true
     },
     {
       "kind": "passive",
@@ -337532,7 +337586,7 @@
       "kind": "passive",
       "id": 34771,
       "name": "Solar Surge",
-      "description": "On Kill Buff - The effects of this skill will not work as Passive skill.",
+      "description": "Deals increasing damage after knocking out up to 2 opponents",
       "skill_id": 34771,
       "special_icon": 1,
       "cooldown": 0,
@@ -337564,10 +337618,14 @@
       "config_name": "Apex of Dawn Berserk",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Solar Surge",
+      "works_only_as": "post",
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        19
+      ]
     },
     {
       "kind": "passive",
@@ -337771,7 +337829,7 @@
       "kind": "passive",
       "id": 34776,
       "name": "Solar Surge+",
-      "description": "On Kill Buff - The effects of this skill will not work as Passive skill.",
+      "description": "Deals increasing damage after knocking out up to 2 opponents. Now more powerful",
       "skill_id": 34776,
       "special_icon": 1,
       "cooldown": 0,
@@ -337803,10 +337861,14 @@
       "config_name": "Apex of Dawn Passive 1 Skin",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Solar Surge+",
+      "works_only_as": "post",
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        20
+      ]
     },
     {
       "kind": "passive",
@@ -338225,7 +338287,7 @@
       "kind": "passive",
       "id": 116,
       "name": "Bloodthirst",
-      "description": "On Kill Buff - The effects of this skill will not work as Passive skill.",
+      "description": "Deals increasing damage after knocking out up to 2 opponents",
       "skill_id": 476,
       "special_icon": 1,
       "cooldown": 0,
@@ -338257,10 +338319,14 @@
       "config_name": "On Kill Buff - Sharpfang",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Bloodthirst",
+      "works_only_as": "post",
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        18
+      ]
     },
     {
       "kind": "passive",
@@ -338658,7 +338724,7 @@
       "kind": "passive",
       "id": 125,
       "name": "Brain Drain",
-      "description": "Soul Extraction - This effect will not work as Passive skill.",
+      "description": "When this dragon defeats an enemy, all allies restore a portion of their health.",
       "skill_id": 582,
       "special_icon": 1,
       "cooldown": 3,
@@ -338690,11 +338756,15 @@
       "config_name": "High Hypno Mindbreak - Soul Extraction",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Brain Drain",
+      "works_only_as": "post",
       "categories": [
         "Recovery",
         "Support"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        21
+      ]
     },
     {
       "kind": "passive",
@@ -338841,7 +338911,7 @@
       "kind": "passive",
       "id": 127,
       "name": "Brain Drain +",
-      "description": "Soul Extraction - This effect will not work as Passive skill.",
+      "description": "When this dragon defeats an enemy, all allies restore a portion of their health. Now improved!",
       "skill_id": 586,
       "special_icon": 1,
       "cooldown": 3,
@@ -338873,11 +338943,15 @@
       "config_name": "High Hypno Mindbreak - Soul Extraction Skin",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Brain Drain +",
+      "works_only_as": "post",
       "categories": [
         "Recovery",
         "Support"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "post_ids": [
+        22
+      ]
     },
     {
       "kind": "passive",
@@ -340870,6 +340944,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-bunker.png",
       "icon_fit": "flat"
     },
@@ -340948,6 +341023,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-guard.png",
       "icon_fit": "flat"
     },
@@ -341012,6 +341088,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-spiked.png",
       "icon_fit": "flat"
     },
@@ -341076,6 +341153,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-spiked.png",
       "icon_fit": "flat"
     },
@@ -341156,6 +341234,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-spiked.png",
       "icon_fit": "flat"
     },
@@ -341219,6 +341298,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-guard.png",
       "icon_fit": "flat"
     },
@@ -341283,6 +341363,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-spiked.png",
       "icon_fit": "flat"
     },
@@ -341347,6 +341428,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-spiked.png",
       "icon_fit": "flat"
     },
@@ -341407,6 +341489,7 @@
         "Defense"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-evasion.png",
       "icon_fit": "flat"
     },
@@ -341484,6 +341567,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-spiked.png",
       "icon_fit": "flat"
     },
@@ -341547,6 +341631,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-guard.png",
       "icon_fit": "flat"
     },
@@ -341620,6 +341705,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-evasion.png",
       "icon_fit": "flat"
     },
@@ -341683,6 +341769,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-evasion.png",
       "icon_fit": "flat"
     },
@@ -341761,6 +341848,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-evasion.png",
       "icon_fit": "flat"
     },
@@ -341827,6 +341915,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-spiked.png",
       "icon_fit": "flat"
     },
@@ -341890,7 +341979,8 @@
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -341952,6 +342042,7 @@
         "Offense"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-spiked.png",
       "icon_fit": "flat"
     },
@@ -342013,7 +342104,8 @@
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -342076,6 +342168,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-spiked.png",
       "icon_fit": "flat"
     },
@@ -342139,6 +342232,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-evasion-2.png",
       "icon_fit": "flat"
     },
@@ -342202,7 +342296,8 @@
       "categories": [
         "Support"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -342249,7 +342344,8 @@
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -342311,7 +342407,8 @@
       "categories": [
         "Support"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -342373,7 +342470,8 @@
       "categories": [
         "Support"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -342420,7 +342518,8 @@
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -342467,7 +342566,8 @@
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -342531,7 +342631,8 @@
       "categories": [
         "Support"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -342595,7 +342696,8 @@
       "categories": [
         "Support"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -342721,6 +342823,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-guard.png",
       "icon_fit": "flat"
     },
@@ -342805,6 +342908,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-guard.png",
       "icon_fit": "flat"
     },
@@ -342852,6 +342956,7 @@
         "Defense"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-guard.png",
       "icon_fit": "flat"
     },
@@ -342956,6 +343061,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-evasion-2.png",
       "icon_fit": "flat"
     },
@@ -343019,6 +343125,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-evasion-2.png",
       "icon_fit": "flat"
     },
@@ -343083,6 +343190,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-spiked.png",
       "icon_fit": "flat"
     },
@@ -343146,6 +343254,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-evasion-2.png",
       "icon_fit": "flat"
     },
@@ -343209,6 +343318,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-guard.png",
       "icon_fit": "flat"
     },
@@ -343287,7 +343397,8 @@
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -343349,6 +343460,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-guard.png",
       "icon_fit": "flat"
     },
@@ -343408,7 +343520,8 @@
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -343470,7 +343583,8 @@
       "categories": [
         "Support"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -343532,7 +343646,8 @@
       "categories": [
         "Support"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -343595,6 +343710,7 @@
         "Support"
       ],
       "is_perk": false,
+      "unofficial": true,
       "icon_file": "skills-icon/effects/ic-shield-spiked.png",
       "icon_fit": "flat"
     },
@@ -343643,7 +343759,8 @@
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     },
     {
       "kind": "aura",
@@ -343701,7 +343818,8 @@
       "categories": [
         "Offense"
       ],
-      "is_perk": false
+      "is_perk": false,
+      "unofficial": true
     }
   ],
   "world_skills": [
