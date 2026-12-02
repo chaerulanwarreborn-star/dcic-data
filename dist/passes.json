@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-02T09:04:17.523623Z",
+  "generated_at": "2026-12-02T10:27:18.738090Z",
   "source_file": "side_events_config.json",
   "archive_enabled": false,
   "data_scope": "all_passes_present_in_side_events_source",
@@ -746959,11 +746959,11 @@
               },
               {
                 "order": 8,
-                "id": 361026,
+                "id": 361027,
                 "points": 140,
                 "requirements": [
                   {
-                    "id": 361026,
+                    "id": 361027,
                     "type": "EARN_CURRENCY",
                     "amount": 140,
                     "rules": {
@@ -746973,7 +746973,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361026,
+                  "reward_id": 361027,
                   "name": "High Robo Dragon Orbs",
                   "amount": 50,
                   "kind": "dragon_orbs",
@@ -747021,11 +747021,11 @@
               },
               {
                 "order": 9,
-                "id": 361030,
+                "id": 361031,
                 "points": 160,
                 "requirements": [
                   {
-                    "id": 361030,
+                    "id": 361031,
                     "type": "EARN_CURRENCY",
                     "amount": 160,
                     "rules": {
@@ -747035,7 +747035,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361030,
+                  "reward_id": 361031,
                   "name": "High Robo Dragon Orbs",
                   "amount": 70,
                   "kind": "dragon_orbs",
@@ -747083,11 +747083,11 @@
               },
               {
                 "order": 10,
-                "id": 361034,
+                "id": 361035,
                 "points": 180,
                 "requirements": [
                   {
-                    "id": 361034,
+                    "id": 361035,
                     "type": "EARN_CURRENCY",
                     "amount": 180,
                     "rules": {
@@ -747097,7 +747097,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361034,
+                  "reward_id": 361035,
                   "name": "High Robo Dragon",
                   "amount": 1,
                   "kind": "dragon",
@@ -747284,30 +747284,26 @@
                 ],
                 "reward": {
                   "reward_id": 361013,
-                  "name": "Legendary Treasure Key",
-                  "amount": 20,
+                  "name": "Hollow Tickets",
+                  "amount": 200,
                   "kind": "resource",
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png",
                   "popup": {},
                   "rarity": "",
                   "items": [
                     {
                       "kind": "resource",
-                      "type": "treasure_key",
-                      "resource": "treasure_key",
-                      "key": "permanent_gacha.legendary",
-                      "name": "Legendary Treasure Key",
-                      "amount": 20,
-                      "subtype": "legendary",
-                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
-                      "image_candidates": [
-                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png"
-                      ]
+                      "type": "hollow_ticket",
+                      "resource": "hollow_ticket",
+                      "key": "gacha_event_tickets",
+                      "name": "Hollow Tickets",
+                      "amount": 200,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
                     }
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.legendary": 20
+                      "gacha_event_tickets": 200
                     }
                   ]
                 },
@@ -747436,11 +747432,11 @@
               },
               {
                 "order": 6,
-                "id": 361024,
+                "id": 361025,
                 "points": 130,
                 "requirements": [
                   {
-                    "id": 361024,
+                    "id": 361025,
                     "type": "EARN_CURRENCY",
                     "amount": 130,
                     "rules": {
@@ -747450,9 +747446,9 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361024,
+                  "reward_id": 361025,
                   "name": "Legendary Treasure Key",
-                  "amount": 20,
+                  "amount": 50,
                   "kind": "resource",
                   "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
                   "popup": {},
@@ -747464,7 +747460,7 @@
                       "resource": "treasure_key",
                       "key": "permanent_gacha.legendary",
                       "name": "Legendary Treasure Key",
-                      "amount": 20,
+                      "amount": 50,
                       "subtype": "legendary",
                       "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
                       "image_candidates": [
@@ -747474,7 +747470,7 @@
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.legendary": 20
+                      "permanent_gacha.legendary": 50
                     }
                   ]
                 },
@@ -747482,11 +747478,11 @@
               },
               {
                 "order": 7,
-                "id": 361028,
+                "id": 361029,
                 "points": 150,
                 "requirements": [
                   {
-                    "id": 361028,
+                    "id": 361029,
                     "type": "EARN_CURRENCY",
                     "amount": 150,
                     "rules": {
@@ -747496,7 +747492,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361028,
+                  "reward_id": 361029,
                   "name": "Mythical Treasure Key",
                   "amount": 10,
                   "kind": "resource",
@@ -747528,11 +747524,11 @@
               },
               {
                 "order": 8,
-                "id": 361032,
+                "id": 361033,
                 "points": 170,
                 "requirements": [
                   {
-                    "id": 361032,
+                    "id": 361033,
                     "type": "EARN_CURRENCY",
                     "amount": 170,
                     "rules": {
@@ -747542,7 +747538,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361032,
+                  "reward_id": 361033,
                   "name": "Mythical Joker Orbs",
                   "amount": 30,
                   "kind": "resource",
@@ -747576,11 +747572,11 @@
               },
               {
                 "order": 9,
-                "id": 361036,
+                "id": 361037,
                 "points": 190,
                 "requirements": [
                   {
-                    "id": 361036,
+                    "id": 361037,
                     "type": "EARN_CURRENCY",
                     "amount": 190,
                     "rules": {
@@ -747590,7 +747586,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361036,
+                  "reward_id": 361037,
                   "name": "Ragnarök Dragon",
                   "amount": 1,
                   "kind": "dragon",
@@ -747721,30 +747717,26 @@
                 ],
                 "reward": {
                   "reward_id": 361002,
-                  "name": "Legendary Treasure Key",
-                  "amount": 10,
+                  "name": "Hollow Tickets",
+                  "amount": 100,
                   "kind": "resource",
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png",
                   "popup": {},
                   "rarity": "",
                   "items": [
                     {
                       "kind": "resource",
-                      "type": "treasure_key",
-                      "resource": "treasure_key",
-                      "key": "permanent_gacha.legendary",
-                      "name": "Legendary Treasure Key",
-                      "amount": 10,
-                      "subtype": "legendary",
-                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
-                      "image_candidates": [
-                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png"
-                      ]
+                      "type": "hollow_ticket",
+                      "resource": "hollow_ticket",
+                      "key": "gacha_event_tickets",
+                      "name": "Hollow Tickets",
+                      "amount": 100,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
                     }
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.legendary": 10
+                      "gacha_event_tickets": 100
                     }
                   ]
                 },
@@ -748325,11 +748317,53 @@
               },
               {
                 "order": 13,
-                "id": 361025,
+                "id": 361024,
+                "points": 130,
+                "requirements": [
+                  {
+                    "id": 361024,
+                    "type": "EARN_CURRENCY",
+                    "amount": 130,
+                    "rules": {
+                      "currency_id": "arena_pass_points.20261224"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 361024,
+                  "name": "Hollow Tickets",
+                  "amount": 100,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "hollow_ticket",
+                      "resource": "hollow_ticket",
+                      "key": "gacha_event_tickets",
+                      "name": "Hollow Tickets",
+                      "amount": 100,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gacha_event_tickets": 100
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 14,
+                "id": 361026,
                 "points": 140,
                 "requirements": [
                   {
-                    "id": 361025,
+                    "id": 361026,
                     "type": "EARN_CURRENCY",
                     "amount": 140,
                     "rules": {
@@ -748339,7 +748373,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361025,
+                  "reward_id": 361026,
                   "name": "Joker Orbs Chest",
                   "amount": 1,
                   "kind": "chest",
@@ -748389,12 +748423,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 14,
-                "id": 361027,
+                "order": 15,
+                "id": 361028,
                 "points": 150,
                 "requirements": [
                   {
-                    "id": 361027,
+                    "id": 361028,
                     "type": "EARN_CURRENCY",
                     "amount": 150,
                     "rules": {
@@ -748404,7 +748438,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361027,
+                  "reward_id": 361028,
                   "name": "Small Shiny Sticker Pack",
                   "amount": 1,
                   "kind": "chest",
@@ -748454,12 +748488,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 15,
-                "id": 361029,
+                "order": 16,
+                "id": 361030,
                 "points": 160,
                 "requirements": [
                   {
-                    "id": 361029,
+                    "id": 361030,
                     "type": "EARN_CURRENCY",
                     "amount": 160,
                     "rules": {
@@ -748469,7 +748503,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361029,
+                  "reward_id": 361030,
                   "name": "Arena Chest",
                   "amount": 1,
                   "kind": "chest",
@@ -748519,12 +748553,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 16,
-                "id": 361031,
+                "order": 17,
+                "id": 361032,
                 "points": 170,
                 "requirements": [
                   {
-                    "id": 361031,
+                    "id": 361032,
                     "type": "EARN_CURRENCY",
                     "amount": 170,
                     "rules": {
@@ -748534,9 +748568,9 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361031,
+                  "reward_id": 361032,
                   "name": "Mythical Treasure Key",
-                  "amount": 10,
+                  "amount": 5,
                   "kind": "resource",
                   "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png",
                   "popup": {},
@@ -748548,7 +748582,7 @@
                       "resource": "treasure_key",
                       "key": "permanent_gacha.mythical",
                       "name": "Mythical Treasure Key",
-                      "amount": 10,
+                      "amount": 5,
                       "subtype": "mythical",
                       "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png",
                       "image_candidates": [
@@ -748558,19 +748592,19 @@
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.mythical": 10
+                      "permanent_gacha.mythical": 5
                     }
                   ]
                 },
                 "claim_limit": 1
               },
               {
-                "order": 17,
-                "id": 361033,
+                "order": 18,
+                "id": 361034,
                 "points": 180,
                 "requirements": [
                   {
-                    "id": 361033,
+                    "id": 361034,
                     "type": "EARN_CURRENCY",
                     "amount": 180,
                     "rules": {
@@ -748580,7 +748614,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361033,
+                  "reward_id": 361034,
                   "name": "Arena Chest",
                   "amount": 1,
                   "kind": "chest",
@@ -748630,12 +748664,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 18,
-                "id": 361035,
+                "order": 19,
+                "id": 361036,
                 "points": 190,
                 "requirements": [
                   {
-                    "id": 361035,
+                    "id": 361036,
                     "type": "EARN_CURRENCY",
                     "amount": 190,
                     "rules": {
@@ -748645,7 +748679,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 361035,
+                  "reward_id": 361036,
                   "name": "Joker Orbs Chest",
                   "amount": 1,
                   "kind": "chest",
@@ -749923,11 +749957,11 @@
               },
               {
                 "order": 8,
-                "id": 362026,
+                "id": 362027,
                 "points": 140,
                 "requirements": [
                   {
-                    "id": 362026,
+                    "id": 362027,
                     "type": "EARN_CURRENCY",
                     "amount": 140,
                     "rules": {
@@ -749937,7 +749971,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362026,
+                  "reward_id": 362027,
                   "name": "High Sacredwing Dragon Orbs",
                   "amount": 50,
                   "kind": "dragon_orbs",
@@ -749985,11 +750019,11 @@
               },
               {
                 "order": 9,
-                "id": 362030,
+                "id": 362031,
                 "points": 160,
                 "requirements": [
                   {
-                    "id": 362030,
+                    "id": 362031,
                     "type": "EARN_CURRENCY",
                     "amount": 160,
                     "rules": {
@@ -749999,7 +750033,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362030,
+                  "reward_id": 362031,
                   "name": "High Sacredwing Dragon Orbs",
                   "amount": 70,
                   "kind": "dragon_orbs",
@@ -750047,11 +750081,11 @@
               },
               {
                 "order": 10,
-                "id": 362034,
+                "id": 362035,
                 "points": 180,
                 "requirements": [
                   {
-                    "id": 362034,
+                    "id": 362035,
                     "type": "EARN_CURRENCY",
                     "amount": 180,
                     "rules": {
@@ -750061,7 +750095,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362034,
+                  "reward_id": 362035,
                   "name": "High Sacredwing Dragon",
                   "amount": 1,
                   "kind": "dragon",
@@ -750248,30 +750282,26 @@
                 ],
                 "reward": {
                   "reward_id": 362013,
-                  "name": "Legendary Treasure Key",
-                  "amount": 20,
+                  "name": "Hollow Tickets",
+                  "amount": 200,
                   "kind": "resource",
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png",
                   "popup": {},
                   "rarity": "",
                   "items": [
                     {
                       "kind": "resource",
-                      "type": "treasure_key",
-                      "resource": "treasure_key",
-                      "key": "permanent_gacha.legendary",
-                      "name": "Legendary Treasure Key",
-                      "amount": 20,
-                      "subtype": "legendary",
-                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
-                      "image_candidates": [
-                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png"
-                      ]
+                      "type": "hollow_ticket",
+                      "resource": "hollow_ticket",
+                      "key": "gacha_event_tickets",
+                      "name": "Hollow Tickets",
+                      "amount": 200,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
                     }
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.legendary": 20
+                      "gacha_event_tickets": 200
                     }
                   ]
                 },
@@ -750400,11 +750430,11 @@
               },
               {
                 "order": 6,
-                "id": 362024,
+                "id": 362025,
                 "points": 130,
                 "requirements": [
                   {
-                    "id": 362024,
+                    "id": 362025,
                     "type": "EARN_CURRENCY",
                     "amount": 130,
                     "rules": {
@@ -750414,7 +750444,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362024,
+                  "reward_id": 362025,
                   "name": "Legendary Treasure Key",
                   "amount": 20,
                   "kind": "resource",
@@ -750446,11 +750476,11 @@
               },
               {
                 "order": 7,
-                "id": 362028,
+                "id": 362029,
                 "points": 150,
                 "requirements": [
                   {
-                    "id": 362028,
+                    "id": 362029,
                     "type": "EARN_CURRENCY",
                     "amount": 150,
                     "rules": {
@@ -750460,7 +750490,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362028,
+                  "reward_id": 362029,
                   "name": "Mythical Treasure Key",
                   "amount": 10,
                   "kind": "resource",
@@ -750492,11 +750522,11 @@
               },
               {
                 "order": 8,
-                "id": 362032,
+                "id": 362033,
                 "points": 170,
                 "requirements": [
                   {
-                    "id": 362032,
+                    "id": 362033,
                     "type": "EARN_CURRENCY",
                     "amount": 170,
                     "rules": {
@@ -750506,7 +750536,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362032,
+                  "reward_id": 362033,
                   "name": "Mythical Joker Orbs",
                   "amount": 30,
                   "kind": "resource",
@@ -750540,11 +750570,11 @@
               },
               {
                 "order": 9,
-                "id": 362036,
+                "id": 362037,
                 "points": 190,
                 "requirements": [
                   {
-                    "id": 362036,
+                    "id": 362037,
                     "type": "EARN_CURRENCY",
                     "amount": 190,
                     "rules": {
@@ -750554,7 +750584,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362036,
+                  "reward_id": 362037,
                   "name": "Forest God Dragon",
                   "amount": 1,
                   "kind": "dragon",
@@ -750685,30 +750715,26 @@
                 ],
                 "reward": {
                   "reward_id": 362002,
-                  "name": "Legendary Treasure Key",
-                  "amount": 10,
+                  "name": "Hollow Tickets",
+                  "amount": 100,
                   "kind": "resource",
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png",
                   "popup": {},
                   "rarity": "",
                   "items": [
                     {
                       "kind": "resource",
-                      "type": "treasure_key",
-                      "resource": "treasure_key",
-                      "key": "permanent_gacha.legendary",
-                      "name": "Legendary Treasure Key",
-                      "amount": 10,
-                      "subtype": "legendary",
-                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
-                      "image_candidates": [
-                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png"
-                      ]
+                      "type": "hollow_ticket",
+                      "resource": "hollow_ticket",
+                      "key": "gacha_event_tickets",
+                      "name": "Hollow Tickets",
+                      "amount": 100,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
                     }
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.legendary": 10
+                      "gacha_event_tickets": 100
                     }
                   ]
                 },
@@ -751289,11 +751315,53 @@
               },
               {
                 "order": 13,
-                "id": 362025,
+                "id": 362024,
+                "points": 130,
+                "requirements": [
+                  {
+                    "id": 362024,
+                    "type": "EARN_CURRENCY",
+                    "amount": 130,
+                    "rules": {
+                      "currency_id": "arena_pass_points.20261231"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 362024,
+                  "name": "Hollow Tickets",
+                  "amount": 100,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "hollow_ticket",
+                      "resource": "hollow_ticket",
+                      "key": "gacha_event_tickets",
+                      "name": "Hollow Tickets",
+                      "amount": 100,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gacha_event_tickets": 100
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 14,
+                "id": 362026,
                 "points": 140,
                 "requirements": [
                   {
-                    "id": 362025,
+                    "id": 362026,
                     "type": "EARN_CURRENCY",
                     "amount": 140,
                     "rules": {
@@ -751303,7 +751371,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362025,
+                  "reward_id": 362026,
                   "name": "Joker Orbs Chest",
                   "amount": 1,
                   "kind": "chest",
@@ -751353,12 +751421,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 14,
-                "id": 362027,
+                "order": 15,
+                "id": 362028,
                 "points": 150,
                 "requirements": [
                   {
-                    "id": 362027,
+                    "id": 362028,
                     "type": "EARN_CURRENCY",
                     "amount": 150,
                     "rules": {
@@ -751368,7 +751436,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362027,
+                  "reward_id": 362028,
                   "name": "Small Shiny Sticker Pack",
                   "amount": 1,
                   "kind": "chest",
@@ -751418,12 +751486,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 15,
-                "id": 362029,
+                "order": 16,
+                "id": 362030,
                 "points": 160,
                 "requirements": [
                   {
-                    "id": 362029,
+                    "id": 362030,
                     "type": "EARN_CURRENCY",
                     "amount": 160,
                     "rules": {
@@ -751433,7 +751501,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362029,
+                  "reward_id": 362030,
                   "name": "Arena Chest",
                   "amount": 1,
                   "kind": "chest",
@@ -751483,12 +751551,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 16,
-                "id": 362031,
+                "order": 17,
+                "id": 362032,
                 "points": 170,
                 "requirements": [
                   {
-                    "id": 362031,
+                    "id": 362032,
                     "type": "EARN_CURRENCY",
                     "amount": 170,
                     "rules": {
@@ -751498,7 +751566,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362031,
+                  "reward_id": 362032,
                   "name": "Mythical Treasure Key",
                   "amount": 5,
                   "kind": "resource",
@@ -751529,12 +751597,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 17,
-                "id": 362033,
+                "order": 18,
+                "id": 362034,
                 "points": 180,
                 "requirements": [
                   {
-                    "id": 362033,
+                    "id": 362034,
                     "type": "EARN_CURRENCY",
                     "amount": 180,
                     "rules": {
@@ -751544,7 +751612,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362033,
+                  "reward_id": 362034,
                   "name": "Arena Chest",
                   "amount": 1,
                   "kind": "chest",
@@ -751594,12 +751662,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 18,
-                "id": 362035,
+                "order": 19,
+                "id": 362036,
                 "points": 190,
                 "requirements": [
                   {
-                    "id": 362035,
+                    "id": 362036,
                     "type": "EARN_CURRENCY",
                     "amount": 190,
                     "rules": {
@@ -751609,7 +751677,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 362035,
+                  "reward_id": 362036,
                   "name": "Joker Orbs Chest",
                   "amount": 1,
                   "kind": "chest",
@@ -752533,11 +752601,11 @@
               },
               {
                 "order": 3,
-                "id": 366008,
+                "id": 366009,
                 "points": 75,
                 "requirements": [
                   {
-                    "id": 366008,
+                    "id": 366009,
                     "type": "EARN_CURRENCY",
                     "amount": 75,
                     "rules": {
@@ -752547,31 +752615,53 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366008,
-                  "name": "Mythical Treasure Key",
-                  "amount": 20,
-                  "kind": "resource",
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png",
-                  "popup": {},
+                  "reward_id": 366009,
+                  "name": "Mythical and Legendary Treasure Keys",
+                  "amount": 1,
+                  "kind": "chest",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_gachakey_gold_silver_b@2x.png",
+                  "popup": {
+                    "kind": "chest",
+                    "id": 14959,
+                    "type": "generic"
+                  },
                   "rarity": "",
                   "items": [
                     {
-                      "kind": "resource",
-                      "type": "treasure_key",
-                      "resource": "treasure_key",
-                      "key": "permanent_gacha.mythical",
-                      "name": "Mythical Treasure Key",
-                      "amount": 20,
-                      "subtype": "mythical",
-                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png",
+                      "kind": "chest",
+                      "type": "chest",
+                      "asset_kind": "chest",
+                      "id": 14959,
+                      "chest_id": 14959,
+                      "source_chest_id": 14959,
+                      "source_chest_img_name": "",
+                      "img_name": "",
+                      "chest_type": "generic",
+                      "chest_key": "generic:14959",
+                      "detail_file": "generic/47.json",
+                      "name": "Mythical and Legendary Treasure Keys",
+                      "amount": 1,
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_gachakey_gold_silver_b@2x.png",
                       "image_candidates": [
-                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png"
-                      ]
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_gachakey_gold_silver_b@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_chest_gachakey_gold_silver_b@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/chest_gachakey_gold_silver_b@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_gachakey_gold_silver@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_chest_gachakey_gold_silver@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/chest_gachakey_gold_silver@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/chest_gachakey_gold_silver.png",
+                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+                      ],
+                      "popup": {
+                        "kind": "chest",
+                        "id": 14959,
+                        "type": "generic"
+                      }
                     }
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.mythical": 20
+                      "chest": 14959
                     }
                   ]
                 },
@@ -752579,11 +752669,11 @@
               },
               {
                 "order": 4,
-                "id": 366014,
+                "id": 366015,
                 "points": 120,
                 "requirements": [
                   {
-                    "id": 366014,
+                    "id": 366015,
                     "type": "EARN_CURRENCY",
                     "amount": 120,
                     "rules": {
@@ -752593,14 +752683,14 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366014,
-                  "name": "Perfect Aim Dragon Orbs",
+                  "reward_id": 366015,
+                  "name": "Golden Light Dragon Orbs",
                   "amount": 100,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3200_dragon_perfectaim_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2533_dragon_goldenlight_b_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
-                    "id": 3200
+                    "id": 2533
                   },
                   "rarity": "",
                   "items": [
@@ -752608,21 +752698,21 @@
                       "kind": "dragon_orbs",
                       "type": "dragon_orbs",
                       "asset_kind": "dragon_orbs",
-                      "id": 3200,
-                      "dragon_id": 3200,
-                      "name": "Perfect Aim Dragon Orbs",
+                      "id": 2533,
+                      "dragon_id": 2533,
+                      "name": "Golden Light Dragon Orbs",
                       "amount": 100,
                       "dragon_rarity": "M",
-                      "img_name_mobile": "3200_dragon_perfectaim",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3200_dragon_perfectaim_3.png",
+                      "img_name_mobile": "2533_dragon_goldenlight_b",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2533_dragon_goldenlight_b_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3200_dragon_perfectaim_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2533_dragon_goldenlight_b_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3200_dragon_perfectaim_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2533_dragon_goldenlight_b_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-m-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
-                        "id": 3200
+                        "id": 2533
                       }
                     }
                   ],
@@ -752630,7 +752720,7 @@
                     {
                       "seeds": [
                         {
-                          "id": 3200,
+                          "id": 2533,
                           "amount": 100
                         }
                       ]
@@ -752641,11 +752731,11 @@
               },
               {
                 "order": 5,
-                "id": 366018,
+                "id": 366019,
                 "points": 150,
                 "requirements": [
                   {
-                    "id": 366018,
+                    "id": 366019,
                     "type": "EARN_CURRENCY",
                     "amount": 150,
                     "rules": {
@@ -752655,14 +752745,14 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366018,
-                  "name": "Perfect Aim Dragon Orbs",
+                  "reward_id": 366019,
+                  "name": "Golden Light Dragon Orbs",
                   "amount": 250,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3200_dragon_perfectaim_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2533_dragon_goldenlight_b_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
-                    "id": 3200
+                    "id": 2533
                   },
                   "rarity": "",
                   "items": [
@@ -752670,21 +752760,21 @@
                       "kind": "dragon_orbs",
                       "type": "dragon_orbs",
                       "asset_kind": "dragon_orbs",
-                      "id": 3200,
-                      "dragon_id": 3200,
-                      "name": "Perfect Aim Dragon Orbs",
+                      "id": 2533,
+                      "dragon_id": 2533,
+                      "name": "Golden Light Dragon Orbs",
                       "amount": 250,
                       "dragon_rarity": "M",
-                      "img_name_mobile": "3200_dragon_perfectaim",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3200_dragon_perfectaim_3.png",
+                      "img_name_mobile": "2533_dragon_goldenlight_b",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2533_dragon_goldenlight_b_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3200_dragon_perfectaim_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2533_dragon_goldenlight_b_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3200_dragon_perfectaim_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2533_dragon_goldenlight_b_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-m-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
-                        "id": 3200
+                        "id": 2533
                       }
                     }
                   ],
@@ -752692,7 +752782,7 @@
                     {
                       "seeds": [
                         {
-                          "id": 3200,
+                          "id": 2533,
                           "amount": 250
                         }
                       ]
@@ -752703,11 +752793,11 @@
               },
               {
                 "order": 6,
-                "id": 366022,
+                "id": 366023,
                 "points": 180,
                 "requirements": [
                   {
-                    "id": 366022,
+                    "id": 366023,
                     "type": "EARN_CURRENCY",
                     "amount": 180,
                     "rules": {
@@ -752717,14 +752807,14 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366022,
-                  "name": "Perfect Aim Dragon Orbs",
+                  "reward_id": 366023,
+                  "name": "Golden Light Dragon Orbs",
                   "amount": 350,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3200_dragon_perfectaim_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2533_dragon_goldenlight_b_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
-                    "id": 3200
+                    "id": 2533
                   },
                   "rarity": "",
                   "items": [
@@ -752732,21 +752822,21 @@
                       "kind": "dragon_orbs",
                       "type": "dragon_orbs",
                       "asset_kind": "dragon_orbs",
-                      "id": 3200,
-                      "dragon_id": 3200,
-                      "name": "Perfect Aim Dragon Orbs",
+                      "id": 2533,
+                      "dragon_id": 2533,
+                      "name": "Golden Light Dragon Orbs",
                       "amount": 350,
                       "dragon_rarity": "M",
-                      "img_name_mobile": "3200_dragon_perfectaim",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3200_dragon_perfectaim_3.png",
+                      "img_name_mobile": "2533_dragon_goldenlight_b",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2533_dragon_goldenlight_b_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3200_dragon_perfectaim_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2533_dragon_goldenlight_b_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3200_dragon_perfectaim_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2533_dragon_goldenlight_b_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-m-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
-                        "id": 3200
+                        "id": 2533
                       }
                     }
                   ],
@@ -752754,7 +752844,7 @@
                     {
                       "seeds": [
                         {
-                          "id": 3200,
+                          "id": 2533,
                           "amount": 350
                         }
                       ]
@@ -752765,11 +752855,11 @@
               },
               {
                 "order": 7,
-                "id": 366026,
+                "id": 366027,
                 "points": 210,
                 "requirements": [
                   {
-                    "id": 366026,
+                    "id": 366027,
                     "type": "EARN_CURRENCY",
                     "amount": 210,
                     "rules": {
@@ -752779,14 +752869,14 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366026,
-                  "name": "High Telekinetic Dragon Orbs",
+                  "reward_id": 366027,
+                  "name": "High Sacredwing Dragon Orbs",
                   "amount": 100,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3220_dragon_hightelekinetic_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2809_dragon_highsacredwing_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
-                    "id": 3220
+                    "id": 2809
                   },
                   "rarity": "",
                   "items": [
@@ -752794,21 +752884,21 @@
                       "kind": "dragon_orbs",
                       "type": "dragon_orbs",
                       "asset_kind": "dragon_orbs",
-                      "id": 3220,
-                      "dragon_id": 3220,
-                      "name": "High Telekinetic Dragon Orbs",
+                      "id": 2809,
+                      "dragon_id": 2809,
+                      "name": "High Sacredwing Dragon Orbs",
                       "amount": 100,
                       "dragon_rarity": "H",
-                      "img_name_mobile": "3220_dragon_hightelekinetic",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3220_dragon_hightelekinetic_3.png",
+                      "img_name_mobile": "2809_dragon_highsacredwing",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2809_dragon_highsacredwing_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3220_dragon_hightelekinetic_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2809_dragon_highsacredwing_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3220_dragon_hightelekinetic_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2809_dragon_highsacredwing_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-h-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
-                        "id": 3220
+                        "id": 2809
                       }
                     }
                   ],
@@ -752816,7 +752906,7 @@
                     {
                       "seeds": [
                         {
-                          "id": 3220,
+                          "id": 2809,
                           "amount": 100
                         }
                       ]
@@ -752827,11 +752917,11 @@
               },
               {
                 "order": 8,
-                "id": 366030,
+                "id": 366031,
                 "points": 240,
                 "requirements": [
                   {
-                    "id": 366030,
+                    "id": 366031,
                     "type": "EARN_CURRENCY",
                     "amount": 240,
                     "rules": {
@@ -752841,14 +752931,14 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366030,
-                  "name": "High Telekinetic Dragon Orbs",
+                  "reward_id": 366031,
+                  "name": "High Sacredwing Dragon Orbs",
                   "amount": 150,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3220_dragon_hightelekinetic_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2809_dragon_highsacredwing_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
-                    "id": 3220
+                    "id": 2809
                   },
                   "rarity": "",
                   "items": [
@@ -752856,21 +752946,21 @@
                       "kind": "dragon_orbs",
                       "type": "dragon_orbs",
                       "asset_kind": "dragon_orbs",
-                      "id": 3220,
-                      "dragon_id": 3220,
-                      "name": "High Telekinetic Dragon Orbs",
+                      "id": 2809,
+                      "dragon_id": 2809,
+                      "name": "High Sacredwing Dragon Orbs",
                       "amount": 150,
                       "dragon_rarity": "H",
-                      "img_name_mobile": "3220_dragon_hightelekinetic",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3220_dragon_hightelekinetic_3.png",
+                      "img_name_mobile": "2809_dragon_highsacredwing",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2809_dragon_highsacredwing_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3220_dragon_hightelekinetic_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2809_dragon_highsacredwing_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3220_dragon_hightelekinetic_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2809_dragon_highsacredwing_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-h-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
-                        "id": 3220
+                        "id": 2809
                       }
                     }
                   ],
@@ -752878,7 +752968,7 @@
                     {
                       "seeds": [
                         {
-                          "id": 3220,
+                          "id": 2809,
                           "amount": 150
                         }
                       ]
@@ -752889,11 +752979,11 @@
               },
               {
                 "order": 9,
-                "id": 366034,
+                "id": 366035,
                 "points": 270,
                 "requirements": [
                   {
-                    "id": 366034,
+                    "id": 366035,
                     "type": "EARN_CURRENCY",
                     "amount": 270,
                     "rules": {
@@ -752903,14 +752993,14 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366034,
-                  "name": "High Telekinetic Dragon Orbs",
+                  "reward_id": 366035,
+                  "name": "High Sacredwing Dragon Orbs",
                   "amount": 300,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3220_dragon_hightelekinetic_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2809_dragon_highsacredwing_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
-                    "id": 3220
+                    "id": 2809
                   },
                   "rarity": "",
                   "items": [
@@ -752918,21 +753008,21 @@
                       "kind": "dragon_orbs",
                       "type": "dragon_orbs",
                       "asset_kind": "dragon_orbs",
-                      "id": 3220,
-                      "dragon_id": 3220,
-                      "name": "High Telekinetic Dragon Orbs",
+                      "id": 2809,
+                      "dragon_id": 2809,
+                      "name": "High Sacredwing Dragon Orbs",
                       "amount": 300,
                       "dragon_rarity": "H",
-                      "img_name_mobile": "3220_dragon_hightelekinetic",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3220_dragon_hightelekinetic_3.png",
+                      "img_name_mobile": "2809_dragon_highsacredwing",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2809_dragon_highsacredwing_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3220_dragon_hightelekinetic_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2809_dragon_highsacredwing_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3220_dragon_hightelekinetic_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2809_dragon_highsacredwing_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-h-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
-                        "id": 3220
+                        "id": 2809
                       }
                     }
                   ],
@@ -752940,7 +753030,7 @@
                     {
                       "seeds": [
                         {
-                          "id": 3220,
+                          "id": 2809,
                           "amount": 300
                         }
                       ]
@@ -753005,13 +753095,13 @@
               },
               {
                 "order": 2,
-                "id": 366010,
-                "points": 90,
+                "id": 366007,
+                "points": 60,
                 "requirements": [
                   {
-                    "id": 366010,
+                    "id": 366007,
                     "type": "EARN_CURRENCY",
-                    "amount": 90,
+                    "amount": 60,
                     "rules": {
                       "currency_id": "master_arena_pass_points.20261231_seg81"
                     },
@@ -753019,14 +753109,14 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366010,
-                  "name": "Culture Dragon Orbs",
-                  "amount": 300,
+                  "reward_id": 366007,
+                  "name": "Glorious Dragon Orbs",
+                  "amount": 200,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3057_dragon_culture_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2049_dragon_animic_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
-                    "id": 3057
+                    "id": 2049
                   },
                   "rarity": "",
                   "items": [
@@ -753034,21 +753124,21 @@
                       "kind": "dragon_orbs",
                       "type": "dragon_orbs",
                       "asset_kind": "dragon_orbs",
-                      "id": 3057,
-                      "dragon_id": 3057,
-                      "name": "Culture Dragon Orbs",
-                      "amount": 300,
+                      "id": 2049,
+                      "dragon_id": 2049,
+                      "name": "Glorious Dragon Orbs",
+                      "amount": 200,
                       "dragon_rarity": "L",
-                      "img_name_mobile": "3057_dragon_culture",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3057_dragon_culture_3.png",
+                      "img_name_mobile": "2049_dragon_animic",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2049_dragon_animic_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3057_dragon_culture_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2049_dragon_animic_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3057_dragon_culture_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2049_dragon_animic_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-l-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
-                        "id": 3057
+                        "id": 2049
                       }
                     }
                   ],
@@ -753056,8 +753146,8 @@
                     {
                       "seeds": [
                         {
-                          "id": 3057,
-                          "amount": 300
+                          "id": 2049,
+                          "amount": 200
                         }
                       ]
                     }
@@ -753067,11 +753157,73 @@
               },
               {
                 "order": 3,
-                "id": 366012,
+                "id": 366011,
+                "points": 90,
+                "requirements": [
+                  {
+                    "id": 366011,
+                    "type": "EARN_CURRENCY",
+                    "amount": 90,
+                    "rules": {
+                      "currency_id": "master_arena_pass_points.20261231_seg81"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 366011,
+                  "name": "Glorious Dragon Orbs",
+                  "amount": 300,
+                  "kind": "dragon_orbs",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2049_dragon_animic_3.png",
+                  "popup": {
+                    "kind": "dragon_orbs",
+                    "id": 2049
+                  },
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "dragon_orbs",
+                      "type": "dragon_orbs",
+                      "asset_kind": "dragon_orbs",
+                      "id": 2049,
+                      "dragon_id": 2049,
+                      "name": "Glorious Dragon Orbs",
+                      "amount": 300,
+                      "dragon_rarity": "L",
+                      "img_name_mobile": "2049_dragon_animic",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2049_dragon_animic_3.png",
+                      "thumbnail_candidates": [
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2049_dragon_animic_3.png"
+                      ],
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2049_dragon_animic_3.png",
+                      "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-l-mid-shadow.png",
+                      "popup": {
+                        "kind": "dragon_orbs",
+                        "id": 2049
+                      }
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "seeds": [
+                        {
+                          "id": 2049,
+                          "amount": 300
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 4,
+                "id": 366013,
                 "points": 105,
                 "requirements": [
                   {
-                    "id": 366012,
+                    "id": 366013,
                     "type": "EARN_CURRENCY",
                     "amount": 105,
                     "rules": {
@@ -753081,7 +753233,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366012,
+                  "reward_id": 366013,
                   "name": "Legendary Treasure Key",
                   "amount": 20,
                   "kind": "resource",
@@ -753112,12 +753264,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 4,
-                "id": 366016,
+                "order": 5,
+                "id": 366017,
                 "points": 135,
                 "requirements": [
                   {
-                    "id": 366016,
+                    "id": 366017,
                     "type": "EARN_CURRENCY",
                     "amount": 135,
                     "rules": {
@@ -753127,7 +753279,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366016,
+                  "reward_id": 366017,
                   "name": "Shiny Sticker Pack",
                   "amount": 1,
                   "kind": "resource",
@@ -753157,12 +753309,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 5,
-                "id": 366020,
+                "order": 6,
+                "id": 366021,
                 "points": 165,
                 "requirements": [
                   {
-                    "id": 366020,
+                    "id": 366021,
                     "type": "EARN_CURRENCY",
                     "amount": 165,
                     "rules": {
@@ -753172,14 +753324,14 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366020,
-                  "name": "Silhouette Dragon Orbs",
+                  "reward_id": 366021,
+                  "name": "Golden Hand Dragon Orbs",
                   "amount": 200,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3029_dragon_silhouette_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1556_dragon_goldenhand_b_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
-                    "id": 3029
+                    "id": 1556
                   },
                   "rarity": "",
                   "items": [
@@ -753187,21 +753339,21 @@
                       "kind": "dragon_orbs",
                       "type": "dragon_orbs",
                       "asset_kind": "dragon_orbs",
-                      "id": 3029,
-                      "dragon_id": 3029,
-                      "name": "Silhouette Dragon Orbs",
+                      "id": 1556,
+                      "dragon_id": 1556,
+                      "name": "Golden Hand Dragon Orbs",
                       "amount": 200,
                       "dragon_rarity": "L",
-                      "img_name_mobile": "3029_dragon_silhouette",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3029_dragon_silhouette_3.png",
+                      "img_name_mobile": "1556_dragon_goldenhand_b",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1556_dragon_goldenhand_b_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3029_dragon_silhouette_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1556_dragon_goldenhand_b_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3029_dragon_silhouette_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1556_dragon_goldenhand_b_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-l-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
-                        "id": 3029
+                        "id": 1556
                       }
                     }
                   ],
@@ -753209,7 +753361,7 @@
                     {
                       "seeds": [
                         {
-                          "id": 3029,
+                          "id": 1556,
                           "amount": 200
                         }
                       ]
@@ -753219,12 +753371,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 6,
-                "id": 366024,
+                "order": 7,
+                "id": 366025,
                 "points": 195,
                 "requirements": [
                   {
-                    "id": 366024,
+                    "id": 366025,
                     "type": "EARN_CURRENCY",
                     "amount": 195,
                     "rules": {
@@ -753234,14 +753386,14 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366024,
-                  "name": "Silhouette Dragon Orbs",
+                  "reward_id": 366025,
+                  "name": "Golden Hand Dragon Orbs",
                   "amount": 300,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3029_dragon_silhouette_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1556_dragon_goldenhand_b_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
-                    "id": 3029
+                    "id": 1556
                   },
                   "rarity": "",
                   "items": [
@@ -753249,21 +753401,21 @@
                       "kind": "dragon_orbs",
                       "type": "dragon_orbs",
                       "asset_kind": "dragon_orbs",
-                      "id": 3029,
-                      "dragon_id": 3029,
-                      "name": "Silhouette Dragon Orbs",
+                      "id": 1556,
+                      "dragon_id": 1556,
+                      "name": "Golden Hand Dragon Orbs",
                       "amount": 300,
                       "dragon_rarity": "L",
-                      "img_name_mobile": "3029_dragon_silhouette",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3029_dragon_silhouette_3.png",
+                      "img_name_mobile": "1556_dragon_goldenhand_b",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1556_dragon_goldenhand_b_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3029_dragon_silhouette_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1556_dragon_goldenhand_b_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3029_dragon_silhouette_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1556_dragon_goldenhand_b_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-l-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
-                        "id": 3029
+                        "id": 1556
                       }
                     }
                   ],
@@ -753271,7 +753423,7 @@
                     {
                       "seeds": [
                         {
-                          "id": 3029,
+                          "id": 1556,
                           "amount": 300
                         }
                       ]
@@ -753281,12 +753433,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 7,
-                "id": 366028,
+                "order": 8,
+                "id": 366029,
                 "points": 225,
                 "requirements": [
                   {
-                    "id": 366028,
+                    "id": 366029,
                     "type": "EARN_CURRENCY",
                     "amount": 225,
                     "rules": {
@@ -753296,7 +753448,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366028,
+                  "reward_id": 366029,
                   "name": "Mythical Treasure Key",
                   "amount": 10,
                   "kind": "resource",
@@ -753327,12 +753479,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 8,
-                "id": 366032,
+                "order": 9,
+                "id": 366033,
                 "points": 255,
                 "requirements": [
                   {
-                    "id": 366032,
+                    "id": 366033,
                     "type": "EARN_CURRENCY",
                     "amount": 255,
                     "rules": {
@@ -753342,14 +753494,14 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366032,
-                  "name": "Puppet Master Dragon Orbs",
+                  "reward_id": 366033,
+                  "name": "Forest God Dragon Orbs",
                   "amount": 150,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3112_dragon_puppetmaster_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2567_dragon_hiddenforestspirit_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
-                    "id": 3112
+                    "id": 2567
                   },
                   "rarity": "",
                   "items": [
@@ -753357,21 +753509,21 @@
                       "kind": "dragon_orbs",
                       "type": "dragon_orbs",
                       "asset_kind": "dragon_orbs",
-                      "id": 3112,
-                      "dragon_id": 3112,
-                      "name": "Puppet Master Dragon Orbs",
+                      "id": 2567,
+                      "dragon_id": 2567,
+                      "name": "Forest God Dragon Orbs",
                       "amount": 150,
                       "dragon_rarity": "M",
-                      "img_name_mobile": "3112_dragon_puppetmaster",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3112_dragon_puppetmaster_3.png",
+                      "img_name_mobile": "2567_dragon_hiddenforestspirit",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2567_dragon_hiddenforestspirit_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3112_dragon_puppetmaster_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2567_dragon_hiddenforestspirit_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3112_dragon_puppetmaster_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2567_dragon_hiddenforestspirit_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-m-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
-                        "id": 3112
+                        "id": 2567
                       }
                     }
                   ],
@@ -753379,7 +753531,7 @@
                     {
                       "seeds": [
                         {
-                          "id": 3112,
+                          "id": 2567,
                           "amount": 150
                         }
                       ]
@@ -753389,12 +753541,12 @@
                 "claim_limit": 1
               },
               {
-                "order": 9,
-                "id": 366036,
+                "order": 10,
+                "id": 366037,
                 "points": 285,
                 "requirements": [
                   {
-                    "id": 366036,
+                    "id": 366037,
                     "type": "EARN_CURRENCY",
                     "amount": 285,
                     "rules": {
@@ -753404,14 +753556,14 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366036,
-                  "name": "Puppet Master Dragon Orbs",
+                  "reward_id": 366037,
+                  "name": "Forest God Dragon Orbs",
                   "amount": 300,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3112_dragon_puppetmaster_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2567_dragon_hiddenforestspirit_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
-                    "id": 3112
+                    "id": 2567
                   },
                   "rarity": "",
                   "items": [
@@ -753419,21 +753571,21 @@
                       "kind": "dragon_orbs",
                       "type": "dragon_orbs",
                       "asset_kind": "dragon_orbs",
-                      "id": 3112,
-                      "dragon_id": 3112,
-                      "name": "Puppet Master Dragon Orbs",
+                      "id": 2567,
+                      "dragon_id": 2567,
+                      "name": "Forest God Dragon Orbs",
                       "amount": 300,
                       "dragon_rarity": "M",
-                      "img_name_mobile": "3112_dragon_puppetmaster",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3112_dragon_puppetmaster_3.png",
+                      "img_name_mobile": "2567_dragon_hiddenforestspirit",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2567_dragon_hiddenforestspirit_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3112_dragon_puppetmaster_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2567_dragon_hiddenforestspirit_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3112_dragon_puppetmaster_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2567_dragon_hiddenforestspirit_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-m-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
-                        "id": 3112
+                        "id": 2567
                       }
                     }
                   ],
@@ -753441,7 +753593,7 @@
                     {
                       "seeds": [
                         {
-                          "id": 3112,
+                          "id": 2567,
                           "amount": 300
                         }
                       ]
@@ -753683,11 +753835,11 @@
               },
               {
                 "order": 5,
-                "id": 366007,
+                "id": 366008,
                 "points": 75,
                 "requirements": [
                   {
-                    "id": 366007,
+                    "id": 366008,
                     "type": "EARN_CURRENCY",
                     "amount": 75,
                     "rules": {
@@ -753697,7 +753849,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366007,
+                  "reward_id": 366008,
                   "name": "Snack Box",
                   "amount": 1,
                   "kind": "chest",
@@ -753748,11 +753900,11 @@
               },
               {
                 "order": 6,
-                "id": 366009,
+                "id": 366010,
                 "points": 90,
                 "requirements": [
                   {
-                    "id": 366009,
+                    "id": 366010,
                     "type": "EARN_CURRENCY",
                     "amount": 90,
                     "rules": {
@@ -753762,7 +753914,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366009,
+                  "reward_id": 366010,
                   "name": "Legendary Treasure Key",
                   "amount": 5,
                   "kind": "resource",
@@ -753794,11 +753946,11 @@
               },
               {
                 "order": 7,
-                "id": 366011,
+                "id": 366012,
                 "points": 105,
                 "requirements": [
                   {
-                    "id": 366011,
+                    "id": 366012,
                     "type": "EARN_CURRENCY",
                     "amount": 105,
                     "rules": {
@@ -753808,7 +753960,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366011,
+                  "reward_id": 366012,
                   "name": "Legendary Rank Up Coin",
                   "amount": 50,
                   "kind": "resource",
@@ -753840,11 +753992,11 @@
               },
               {
                 "order": 8,
-                "id": 366013,
+                "id": 366014,
                 "points": 120,
                 "requirements": [
                   {
-                    "id": 366013,
+                    "id": 366014,
                     "type": "EARN_CURRENCY",
                     "amount": 120,
                     "rules": {
@@ -753854,7 +754006,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366013,
+                  "reward_id": 366014,
                   "name": "Legendary Treasure Key",
                   "amount": 5,
                   "kind": "resource",
@@ -753886,11 +754038,11 @@
               },
               {
                 "order": 9,
-                "id": 366015,
+                "id": 366016,
                 "points": 135,
                 "requirements": [
                   {
-                    "id": 366015,
+                    "id": 366016,
                     "type": "EARN_CURRENCY",
                     "amount": 135,
                     "rules": {
@@ -753900,7 +754052,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366015,
+                  "reward_id": 366016,
                   "name": "Mythical Rank Up Coin",
                   "amount": 40,
                   "kind": "resource",
@@ -753932,11 +754084,11 @@
               },
               {
                 "order": 10,
-                "id": 366017,
+                "id": 366018,
                 "points": 150,
                 "requirements": [
                   {
-                    "id": 366017,
+                    "id": 366018,
                     "type": "EARN_CURRENCY",
                     "amount": 150,
                     "rules": {
@@ -753946,7 +754098,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366017,
+                  "reward_id": 366018,
                   "name": "Legendary Treasure Key",
                   "amount": 10,
                   "kind": "resource",
@@ -753978,11 +754130,11 @@
               },
               {
                 "order": 11,
-                "id": 366019,
+                "id": 366020,
                 "points": 165,
                 "requirements": [
                   {
-                    "id": 366019,
+                    "id": 366020,
                     "type": "EARN_CURRENCY",
                     "amount": 165,
                     "rules": {
@@ -753992,7 +754144,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366019,
+                  "reward_id": 366020,
                   "name": "Mythical Rank Up Coin",
                   "amount": 30,
                   "kind": "resource",
@@ -754024,11 +754176,11 @@
               },
               {
                 "order": 12,
-                "id": 366021,
+                "id": 366022,
                 "points": 180,
                 "requirements": [
                   {
-                    "id": 366021,
+                    "id": 366022,
                     "type": "EARN_CURRENCY",
                     "amount": 180,
                     "rules": {
@@ -754038,7 +754190,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366021,
+                  "reward_id": 366022,
                   "name": "Large Sticker Pack",
                   "amount": 1,
                   "kind": "chest",
@@ -754089,11 +754241,11 @@
               },
               {
                 "order": 13,
-                "id": 366023,
+                "id": 366024,
                 "points": 195,
                 "requirements": [
                   {
-                    "id": 366023,
+                    "id": 366024,
                     "type": "EARN_CURRENCY",
                     "amount": 195,
                     "rules": {
@@ -754103,7 +754255,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366023,
+                  "reward_id": 366024,
                   "name": "Legendary Trade Essences",
                   "amount": 15,
                   "kind": "resource",
@@ -754141,11 +754293,11 @@
               },
               {
                 "order": 14,
-                "id": 366025,
+                "id": 366026,
                 "points": 210,
                 "requirements": [
                   {
-                    "id": 366025,
+                    "id": 366026,
                     "type": "EARN_CURRENCY",
                     "amount": 210,
                     "rules": {
@@ -754155,7 +754307,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366025,
+                  "reward_id": 366026,
                   "name": "Mythical Treasure Key",
                   "amount": 5,
                   "kind": "resource",
@@ -754187,11 +754339,11 @@
               },
               {
                 "order": 15,
-                "id": 366027,
+                "id": 366028,
                 "points": 225,
                 "requirements": [
                   {
-                    "id": 366027,
+                    "id": 366028,
                     "type": "EARN_CURRENCY",
                     "amount": 225,
                     "rules": {
@@ -754201,7 +754353,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366027,
+                  "reward_id": 366028,
                   "name": "Mythical Trade Essences",
                   "amount": 10,
                   "kind": "resource",
@@ -754239,11 +754391,11 @@
               },
               {
                 "order": 16,
-                "id": 366029,
+                "id": 366030,
                 "points": 240,
                 "requirements": [
                   {
-                    "id": 366029,
+                    "id": 366030,
                     "type": "EARN_CURRENCY",
                     "amount": 240,
                     "rules": {
@@ -754253,7 +754405,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366029,
+                  "reward_id": 366030,
                   "name": "Mythical Treasure Key",
                   "amount": 5,
                   "kind": "resource",
@@ -754285,11 +754437,11 @@
               },
               {
                 "order": 17,
-                "id": 366031,
+                "id": 366032,
                 "points": 255,
                 "requirements": [
                   {
-                    "id": 366031,
+                    "id": 366032,
                     "type": "EARN_CURRENCY",
                     "amount": 255,
                     "rules": {
@@ -754299,7 +754451,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366031,
+                  "reward_id": 366032,
                   "name": "Heroic Trade Essences",
                   "amount": 7,
                   "kind": "resource",
@@ -754337,11 +754489,11 @@
               },
               {
                 "order": 18,
-                "id": 366033,
+                "id": 366034,
                 "points": 270,
                 "requirements": [
                   {
-                    "id": 366033,
+                    "id": 366034,
                     "type": "EARN_CURRENCY",
                     "amount": 270,
                     "rules": {
@@ -754351,7 +754503,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366033,
+                  "reward_id": 366034,
                   "name": "Perks",
                   "amount": 1,
                   "kind": "resource",
@@ -754390,11 +754542,11 @@
               },
               {
                 "order": 19,
-                "id": 366035,
+                "id": 366036,
                 "points": 285,
                 "requirements": [
                   {
-                    "id": 366035,
+                    "id": 366036,
                     "type": "EARN_CURRENCY",
                     "amount": 285,
                     "rules": {
@@ -754404,7 +754556,7 @@
                   }
                 ],
                 "reward": {
-                  "reward_id": 366035,
+                  "reward_id": 366036,
                   "name": "Small Shiny Sticker Pack",
                   "amount": 1,
                   "kind": "chest",

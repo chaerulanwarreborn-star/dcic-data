@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T09:04:19.301141Z",
+  "generated_at": "2026-12-02T10:27:20.713626Z",
   "source_file": "game_config.json",
-  "event_count": 94,
+  "event_count": 95,
   "events": [
     {
       "key": "event_island:1",
@@ -4260,6 +4260,57 @@
       "building_id": 10033,
       "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_10033_arctic_island@2x.png",
       "asset_zip": "/mobile/ui/fog_islands/fi_arctic.zip"
+    },
+    {
+      "key": "heroic_race:324",
+      "id": 324,
+      "type": "heroic_race",
+      "variant": "heroic_race",
+      "type_label": "Heroic Race",
+      "title": "Pterasoul Heroic Race",
+      "subtitle": "",
+      "start_ts": 1798110000,
+      "end_ts": 1799060400,
+      "start_iso": "2026-12-24T11:00:00Z",
+      "end_iso": "2027-01-04T11:00:00Z",
+      "guide": "/p/heroic-race-guide.html?id=324",
+      "schedule_source": "game_config",
+      "source_section": "heroic_races",
+      "featured_dragons": [
+        {
+          "id": 3209,
+          "name": "Pterasoul Dragon",
+          "rarity": "M",
+          "img_name": "3209_dragon_pterasoul",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3209_dragon_pterasoul_3.png"
+        },
+        {
+          "id": 2971,
+          "name": "Orca Dragon",
+          "rarity": "L",
+          "img_name": "2971_dragon_orca",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2971_dragon_orca_3.png"
+        },
+        {
+          "id": 2959,
+          "name": "Pixie Wyvern Dragon",
+          "rarity": "L",
+          "img_name": "2959_dragon_pixiewyvern",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2959_dragon_pixiewyvern_3.png"
+        },
+        {
+          "id": 2468,
+          "name": "Frostscale Dragon",
+          "rarity": "E",
+          "img_name": "2468_dragon_frostscale_b",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2468_dragon_frostscale_b_3.png"
+        }
+      ],
+      "featured_dragon_count": 4,
+      "building_id": 11088,
+      "building_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/items/buildings/0837_heroic_island_generic.png",
+      "featured_dragon_id": 3209,
+      "asset_zip": "/mobile/ui/heroicraces_islands/mr_111_mythical_pterasoul.zip"
     }
   ],
   "warnings": [

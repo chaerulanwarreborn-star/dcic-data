@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-02T09:04:38Z",
+  "generated_at": "2026-12-02T10:27:49Z",
   "box_assets": {
     "regular": {
       "sq": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-regular-gift-sq.png",
@@ -21,7 +21,7 @@
       "normal": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-claimed-gift.png"
     }
   },
-  "event_count": 194,
+  "event_count": 195,
   "events": [
     {
       "id": 148,
@@ -109498,6 +109498,558 @@
       "news_asset": "news_royaldraw_generic",
       "bundle_name": "dragonverse-draw-royal",
       "show_event_button_reward_id": 142
+    },
+    {
+      "id": 227,
+      "name": "Dragonverse Draw #227",
+      "start_ts": 1798110000,
+      "end_ts": 1801738800,
+      "start_iso": "2026-12-24T11:00:00Z",
+      "end_iso": "2027-02-04T11:00:00Z",
+      "status": "upcoming",
+      "reward_count": 11,
+      "rewards": [
+        {
+          "position": 1,
+          "reward_weight_id": 296,
+          "reward_id": 257,
+          "weight_id": 46,
+          "weight": 60,
+          "ui_style": "LOW_VALUE",
+          "box_tier": "regular",
+          "box_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-regular-gift-sq.png",
+          "reward": {
+            "kind": "chest",
+            "id": 10711,
+            "name": "Lunch Box",
+            "amount": 1,
+            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_348_chest_tomato_m@2x.png",
+            "image_candidates": [
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_348_chest_tomato_m@2x.png",
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_348_chest_tomato_m@2x.png",
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/348_chest_tomato_m@2x.png",
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/348_chest_tomato_m.png",
+              "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+            ],
+            "popup": {
+              "kind": "chest",
+              "id": 10711,
+              "type": "generic"
+            }
+          },
+          "items": [
+            {
+              "kind": "chest",
+              "id": 10711,
+              "name": "Lunch Box",
+              "amount": 1,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_348_chest_tomato_m@2x.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_348_chest_tomato_m@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_348_chest_tomato_m@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/348_chest_tomato_m@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/348_chest_tomato_m.png",
+                "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+              ],
+              "popup": {
+                "kind": "chest",
+                "id": 10711,
+                "type": "generic"
+              }
+            }
+          ],
+          "probability": 3.4286
+        },
+        {
+          "position": 2,
+          "reward_weight_id": 297,
+          "reward_id": 258,
+          "weight_id": 47,
+          "weight": 120,
+          "ui_style": "LOW_VALUE",
+          "box_tier": "regular",
+          "box_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-regular-gift-sq.png",
+          "reward": {
+            "kind": "chest",
+            "id": 10710,
+            "name": "Snack Box",
+            "amount": 1,
+            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_349_chest_tomato_s@2x.png",
+            "image_candidates": [
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_349_chest_tomato_s@2x.png",
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_349_chest_tomato_s@2x.png",
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/349_chest_tomato_s@2x.png",
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/349_chest_tomato_s.png",
+              "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+            ],
+            "popup": {
+              "kind": "chest",
+              "id": 10710,
+              "type": "generic"
+            }
+          },
+          "items": [
+            {
+              "kind": "chest",
+              "id": 10710,
+              "name": "Snack Box",
+              "amount": 1,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_349_chest_tomato_s@2x.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_349_chest_tomato_s@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_349_chest_tomato_s@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/349_chest_tomato_s@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/349_chest_tomato_s.png",
+                "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+              ],
+              "popup": {
+                "kind": "chest",
+                "id": 10710,
+                "type": "generic"
+              }
+            }
+          ],
+          "probability": 6.8571
+        },
+        {
+          "position": 3,
+          "reward_weight_id": 298,
+          "reward_id": 259,
+          "weight_id": 48,
+          "weight": 50,
+          "ui_style": "LOW_VALUE",
+          "box_tier": "regular",
+          "box_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-regular-gift-sq.png",
+          "reward": {
+            "id": 3400,
+            "name": "Tidal Armored Orbs",
+            "rarity": "L",
+            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3400_dragon_tidalarmored_3.png",
+            "image_candidates": [
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3400_dragon_tidalarmored_3.png",
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3400_dragon_tidalarmored_3@2x.png",
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3400_dragon_tidalarmored_1@2x.png"
+            ],
+            "popup": {
+              "kind": "dragon",
+              "id": 3400
+            },
+            "kind": "dragon_orbs",
+            "amount": 15
+          },
+          "items": [
+            {
+              "id": 3400,
+              "name": "Tidal Armored Orbs",
+              "rarity": "L",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3400_dragon_tidalarmored_3.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3400_dragon_tidalarmored_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3400_dragon_tidalarmored_3@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3400_dragon_tidalarmored_1@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 3400
+              },
+              "kind": "dragon_orbs",
+              "amount": 15
+            }
+          ],
+          "probability": 2.8571
+        },
+        {
+          "position": 4,
+          "reward_weight_id": 303,
+          "reward_id": 264,
+          "weight_id": 53,
+          "weight": 400,
+          "ui_style": "MIDD_VALUE",
+          "box_tier": "mid",
+          "box_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-mid-gift-sq.png",
+          "reward": {
+            "kind": "resource",
+            "type": "gacha_ticket",
+            "key": "gacha_event_tickets",
+            "name": "Hollow Tickets",
+            "amount": 50,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
+          },
+          "items": [
+            {
+              "kind": "resource",
+              "type": "gacha_ticket",
+              "key": "gacha_event_tickets",
+              "name": "Hollow Tickets",
+              "amount": 50,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
+            }
+          ],
+          "probability": 22.8571
+        },
+        {
+          "position": 5,
+          "reward_weight_id": 305,
+          "reward_id": 266,
+          "weight_id": 55,
+          "weight": 220,
+          "ui_style": "MIDD_VALUE",
+          "box_tier": "mid",
+          "box_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-mid-gift-sq.png",
+          "reward": {
+            "kind": "resource",
+            "type": "gacha_ticket",
+            "key": "gacha_event_tickets",
+            "name": "Hollow Tickets",
+            "amount": 100,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
+          },
+          "items": [
+            {
+              "kind": "resource",
+              "type": "gacha_ticket",
+              "key": "gacha_event_tickets",
+              "name": "Hollow Tickets",
+              "amount": 100,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
+            }
+          ],
+          "probability": 12.5714
+        },
+        {
+          "position": 6,
+          "reward_weight_id": 306,
+          "reward_id": 267,
+          "weight_id": 56,
+          "weight": 110,
+          "ui_style": "HIGH_VALUE",
+          "box_tier": "best",
+          "box_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-best-gift-sq.png",
+          "reward": {
+            "kind": "resource",
+            "type": "gacha_ticket",
+            "key": "gacha_event_tickets",
+            "name": "Hollow Tickets",
+            "amount": 150,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
+          },
+          "items": [
+            {
+              "kind": "resource",
+              "type": "gacha_ticket",
+              "key": "gacha_event_tickets",
+              "name": "Hollow Tickets",
+              "amount": 150,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
+            }
+          ],
+          "probability": 6.2857
+        },
+        {
+          "position": 7,
+          "reward_weight_id": 304,
+          "reward_id": 265,
+          "weight_id": 54,
+          "weight": 320,
+          "ui_style": "MIDD_VALUE",
+          "box_tier": "mid",
+          "box_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-mid-gift-sq.png",
+          "reward": {
+            "kind": "resource",
+            "type": "gacha_ticket",
+            "key": "gacha_event_tickets",
+            "name": "Hollow Tickets",
+            "amount": 70,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
+          },
+          "items": [
+            {
+              "kind": "resource",
+              "type": "gacha_ticket",
+              "key": "gacha_event_tickets",
+              "name": "Hollow Tickets",
+              "amount": 70,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic_ic_hollow_crown_massive.png"
+            }
+          ],
+          "probability": 18.2857
+        },
+        {
+          "position": 8,
+          "reward_weight_id": 299,
+          "reward_id": 260,
+          "weight_id": 49,
+          "weight": 110,
+          "ui_style": "LOW_VALUE",
+          "box_tier": "regular",
+          "box_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-regular-gift-sq.png",
+          "reward": {
+            "id": 3400,
+            "name": "Tidal Armored Orbs",
+            "rarity": "L",
+            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3400_dragon_tidalarmored_3.png",
+            "image_candidates": [
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3400_dragon_tidalarmored_3.png",
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3400_dragon_tidalarmored_3@2x.png",
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3400_dragon_tidalarmored_1@2x.png"
+            ],
+            "popup": {
+              "kind": "dragon",
+              "id": 3400
+            },
+            "kind": "dragon_orbs",
+            "amount": 10
+          },
+          "items": [
+            {
+              "id": 3400,
+              "name": "Tidal Armored Orbs",
+              "rarity": "L",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3400_dragon_tidalarmored_3.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3400_dragon_tidalarmored_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3400_dragon_tidalarmored_3@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3400_dragon_tidalarmored_1@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 3400
+              },
+              "kind": "dragon_orbs",
+              "amount": 10
+            }
+          ],
+          "probability": 6.2857
+        },
+        {
+          "position": 9,
+          "reward_weight_id": 300,
+          "reward_id": 261,
+          "weight_id": 50,
+          "weight": 180,
+          "ui_style": "LOW_VALUE",
+          "box_tier": "regular",
+          "box_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-regular-gift-sq.png",
+          "reward": {
+            "id": 3400,
+            "name": "Tidal Armored Orbs",
+            "rarity": "L",
+            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3400_dragon_tidalarmored_3.png",
+            "image_candidates": [
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3400_dragon_tidalarmored_3.png",
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3400_dragon_tidalarmored_3@2x.png",
+              "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3400_dragon_tidalarmored_1@2x.png"
+            ],
+            "popup": {
+              "kind": "dragon",
+              "id": 3400
+            },
+            "kind": "dragon_orbs",
+            "amount": 5
+          },
+          "items": [
+            {
+              "id": 3400,
+              "name": "Tidal Armored Orbs",
+              "rarity": "L",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3400_dragon_tidalarmored_3.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3400_dragon_tidalarmored_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3400_dragon_tidalarmored_3@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3400_dragon_tidalarmored_1@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 3400
+              },
+              "kind": "dragon_orbs",
+              "amount": 5
+            }
+          ],
+          "probability": 10.2857
+        },
+        {
+          "position": 10,
+          "reward_weight_id": 301,
+          "reward_id": 262,
+          "weight_id": 51,
+          "weight": 60,
+          "ui_style": "LOW_VALUE",
+          "box_tier": "regular",
+          "box_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-regular-gift-sq.png",
+          "reward": {
+            "kind": "rank_up_coin",
+            "rarity": "mythical",
+            "name": "Mythical Rank Up Coin",
+            "amount": 30,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/rank-up-coins/ic-rank-up-coin-mythical.png"
+          },
+          "items": [
+            {
+              "kind": "rank_up_coin",
+              "rarity": "mythical",
+              "name": "Mythical Rank Up Coin",
+              "amount": 30,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/rank-up-coins/ic-rank-up-coin-mythical.png"
+            }
+          ],
+          "probability": 3.4286
+        },
+        {
+          "position": 11,
+          "reward_weight_id": 302,
+          "reward_id": 263,
+          "weight_id": 52,
+          "weight": 120,
+          "ui_style": "LOW_VALUE",
+          "box_tier": "regular",
+          "box_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dragonverse-draw/gr-regular-gift-sq.png",
+          "reward": {
+            "kind": "trade_essence",
+            "rarity": "M",
+            "name": "Mythical Trade Essences",
+            "amount": 5,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-trade-orb-big-m.png"
+          },
+          "items": [
+            {
+              "kind": "trade_essence",
+              "rarity": "M",
+              "name": "Mythical Trade Essences",
+              "amount": 5,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-trade-orb-big-m.png"
+            }
+          ],
+          "probability": 6.8571
+        }
+      ],
+      "draw_prices": [
+        {
+          "draw": 1,
+          "cost": {
+            "kind": "resource",
+            "type": "gems",
+            "key": "c",
+            "name": "Gems",
+            "amount": 0,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+          }
+        },
+        {
+          "draw": 2,
+          "cost": {
+            "kind": "resource",
+            "type": "gems",
+            "key": "c",
+            "name": "Gems",
+            "amount": 5,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+          }
+        },
+        {
+          "draw": 3,
+          "cost": {
+            "kind": "resource",
+            "type": "gems",
+            "key": "c",
+            "name": "Gems",
+            "amount": 10,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+          }
+        },
+        {
+          "draw": 4,
+          "cost": {
+            "kind": "resource",
+            "type": "gems",
+            "key": "c",
+            "name": "Gems",
+            "amount": 15,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+          }
+        },
+        {
+          "draw": 5,
+          "cost": {
+            "kind": "resource",
+            "type": "gems",
+            "key": "c",
+            "name": "Gems",
+            "amount": 20,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+          }
+        },
+        {
+          "draw": 6,
+          "cost": {
+            "kind": "resource",
+            "type": "gems",
+            "key": "c",
+            "name": "Gems",
+            "amount": 30,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+          }
+        },
+        {
+          "draw": 7,
+          "cost": {
+            "kind": "resource",
+            "type": "gems",
+            "key": "c",
+            "name": "Gems",
+            "amount": 40,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+          }
+        },
+        {
+          "draw": 8,
+          "cost": {
+            "kind": "resource",
+            "type": "gems",
+            "key": "c",
+            "name": "Gems",
+            "amount": 60,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+          }
+        },
+        {
+          "draw": 9,
+          "cost": {
+            "kind": "resource",
+            "type": "gems",
+            "key": "c",
+            "name": "Gems",
+            "amount": 80,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+          }
+        },
+        {
+          "draw": 10,
+          "cost": {
+            "kind": "resource",
+            "type": "gems",
+            "key": "c",
+            "name": "Gems",
+            "amount": 100,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+          }
+        },
+        {
+          "draw": 11,
+          "cost": {
+            "kind": "resource",
+            "type": "gems",
+            "key": "c",
+            "name": "Gems",
+            "amount": 150,
+            "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+          }
+        }
+      ],
+      "ui_config_id": 69,
+      "news_asset": "news_royaldraw_generic",
+      "bundle_name": "dragonverse-draw-royal",
+      "show_event_button_reward_id": 267
     }
   ]
 }

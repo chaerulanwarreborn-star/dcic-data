@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T09:04:53Z",
+  "generated_at": "2026-12-02T10:28:04Z",
   "source": {
     "titan_config": "net_featuredata.json -> titan.config",
     "schedule": "game_config.json -> unlock_system.unlocks (UTC)"
@@ -203,7 +203,8 @@
       "local": "ui/features/titans/ic-titan-pass.png"
     },
     "ENABLE_AUTO_PLAY_BATTLEBOOST": true,
-    "EXTRA_DRAFT_TOOLTIP_TID": "tid_titans_extra_draft_tooltip"
+    "EXTRA_DRAFT_TOOLTIP_TID": "tid_titans_extra_draft_tooltip",
+    "END_BATTLE_DAMAGE_LIMIT_ENFORCED": true
   },
   "formula": {
     "health": "round(base_life * initial_health_modifier / 50) + 10",
@@ -3942,135 +3943,135 @@
       "background_asset": "bg_battle_titans_terra_b",
       "stats": {
         "raw": {
-          "health": 1035000,
+          "health": 1125000,
           "damage": 40000
         }
       },
-      "base_life": 1035000,
+      "base_life": 1125000,
       "base_attack": 40000,
       "tier_stats": {
         "1": {
-          "health": 20710,
+          "health": 22510,
           "attack": 2400,
           "attack_estimated": true
         },
         "2": {
-          "health": 41410,
+          "health": 45010,
           "attack": 4800,
           "attack_estimated": true
         },
         "3": {
-          "health": 62110,
+          "health": 67510,
           "attack": 7200,
           "attack_estimated": true
         },
         "4": {
-          "health": 82810,
+          "health": 90010,
           "attack": 9600,
           "attack_estimated": true
         },
         "5": {
-          "health": 103510,
+          "health": 112510,
           "attack": 12000,
           "attack_estimated": true
         },
         "6": {
-          "health": 124210,
+          "health": 135010,
           "attack": 14400,
           "attack_estimated": true
         },
         "7": {
-          "health": 144910,
+          "health": 157510,
           "attack": 16800,
           "attack_estimated": true
         },
         "8": {
-          "health": 165610,
+          "health": 180010,
           "attack": 19200,
           "attack_estimated": true
         },
         "9": {
-          "health": 186310,
+          "health": 202510,
           "attack": 21600,
           "attack_estimated": true
         },
         "10": {
-          "health": 207010,
+          "health": 225010,
           "attack": 24000,
           "attack_estimated": true
         },
         "11": {
-          "health": 227710,
+          "health": 247510,
           "attack": 26400,
           "attack_estimated": true
         },
         "12": {
-          "health": 248410,
+          "health": 270010,
           "attack": 28800,
           "attack_estimated": true
         },
         "13": {
-          "health": 269110,
+          "health": 292510,
           "attack": 31200,
           "attack_estimated": true
         },
         "14": {
-          "health": 289810,
+          "health": 315010,
           "attack": 33600,
           "attack_estimated": true
         },
         "15": {
-          "health": 310510,
+          "health": 337510,
           "attack": 36000,
           "attack_estimated": true
         },
         "16": {
-          "health": 372610,
+          "health": 405010,
           "attack": 43200,
           "attack_estimated": true
         },
         "17": {
-          "health": 455410,
+          "health": 495010,
           "attack": 52800,
           "attack_estimated": true
         },
         "18": {
-          "health": 538210,
+          "health": 585010,
           "attack": 62400,
           "attack_estimated": true
         },
         "19": {
-          "health": 621010,
+          "health": 675010,
           "attack": 72000,
           "attack_estimated": true
         },
         "20": {
-          "health": 724510,
+          "health": 787510,
           "attack": 84000,
           "attack_estimated": true
         },
         "21": {
-          "health": 869410,
+          "health": 945010,
           "attack": 100800,
           "attack_estimated": true
         },
         "22": {
-          "health": 1035010,
+          "health": 1125010,
           "attack": 120000,
           "attack_estimated": true
         },
         "23": {
-          "health": 1200610,
+          "health": 1305010,
           "attack": 139200,
           "attack_estimated": true
         },
         "24": {
-          "health": 1407610,
+          "health": 1530010,
           "attack": 163200,
           "attack_estimated": true
         },
         "25": {
-          "health": 1614610,
+          "health": 1755010,
           "attack": 187200,
           "attack_estimated": true
         }
@@ -4253,135 +4254,135 @@
       "background_asset": "bg_battle_titans_fire",
       "stats": {
         "raw": {
-          "health": 1150000,
+          "health": 1250000,
           "damage": 40000
         }
       },
-      "base_life": 1150000,
+      "base_life": 1250000,
       "base_attack": 40000,
       "tier_stats": {
         "1": {
-          "health": 23010,
+          "health": 25010,
           "attack": 2400,
           "attack_estimated": true
         },
         "2": {
-          "health": 46010,
+          "health": 50010,
           "attack": 4800,
           "attack_estimated": true
         },
         "3": {
-          "health": 69010,
+          "health": 75010,
           "attack": 7200,
           "attack_estimated": true
         },
         "4": {
-          "health": 92010,
+          "health": 100010,
           "attack": 9600,
           "attack_estimated": true
         },
         "5": {
-          "health": 115010,
+          "health": 125010,
           "attack": 12000,
           "attack_estimated": true
         },
         "6": {
-          "health": 138010,
+          "health": 150010,
           "attack": 14400,
           "attack_estimated": true
         },
         "7": {
-          "health": 161010,
+          "health": 175010,
           "attack": 16800,
           "attack_estimated": true
         },
         "8": {
-          "health": 184010,
+          "health": 200010,
           "attack": 19200,
           "attack_estimated": true
         },
         "9": {
-          "health": 207010,
+          "health": 225010,
           "attack": 21600,
           "attack_estimated": true
         },
         "10": {
-          "health": 230010,
+          "health": 250010,
           "attack": 24000,
           "attack_estimated": true
         },
         "11": {
-          "health": 253010,
+          "health": 275010,
           "attack": 26400,
           "attack_estimated": true
         },
         "12": {
-          "health": 276010,
+          "health": 300010,
           "attack": 28800,
           "attack_estimated": true
         },
         "13": {
-          "health": 299010,
+          "health": 325010,
           "attack": 31200,
           "attack_estimated": true
         },
         "14": {
-          "health": 322010,
+          "health": 350010,
           "attack": 33600,
           "attack_estimated": true
         },
         "15": {
-          "health": 345010,
+          "health": 375010,
           "attack": 36000,
           "attack_estimated": true
         },
         "16": {
-          "health": 414010,
+          "health": 450010,
           "attack": 43200,
           "attack_estimated": true
         },
         "17": {
-          "health": 506010,
+          "health": 550010,
           "attack": 52800,
           "attack_estimated": true
         },
         "18": {
-          "health": 598010,
+          "health": 650010,
           "attack": 62400,
           "attack_estimated": true
         },
         "19": {
-          "health": 690010,
+          "health": 750010,
           "attack": 72000,
           "attack_estimated": true
         },
         "20": {
-          "health": 805010,
+          "health": 875010,
           "attack": 84000,
           "attack_estimated": true
         },
         "21": {
-          "health": 966010,
+          "health": 1050010,
           "attack": 100800,
           "attack_estimated": true
         },
         "22": {
-          "health": 1150010,
+          "health": 1250010,
           "attack": 120000,
           "attack_estimated": true
         },
         "23": {
-          "health": 1334010,
+          "health": 1450010,
           "attack": 139200,
           "attack_estimated": true
         },
         "24": {
-          "health": 1564010,
+          "health": 1700010,
           "attack": 163200,
           "attack_estimated": true
         },
         "25": {
-          "health": 1794010,
+          "health": 1950010,
           "attack": 187200,
           "attack_estimated": true
         }
@@ -5469,135 +5470,135 @@
       "background_asset": "bg_battle_titans_ice",
       "stats": {
         "raw": {
-          "health": 1150000,
+          "health": 1250000,
           "damage": 40000
         }
       },
-      "base_life": 1150000,
+      "base_life": 1250000,
       "base_attack": 40000,
       "tier_stats": {
         "1": {
-          "health": 23010,
+          "health": 25010,
           "attack": 2400,
           "attack_estimated": true
         },
         "2": {
-          "health": 46010,
+          "health": 50010,
           "attack": 4800,
           "attack_estimated": true
         },
         "3": {
-          "health": 69010,
+          "health": 75010,
           "attack": 7200,
           "attack_estimated": true
         },
         "4": {
-          "health": 92010,
+          "health": 100010,
           "attack": 9600,
           "attack_estimated": true
         },
         "5": {
-          "health": 115010,
+          "health": 125010,
           "attack": 12000,
           "attack_estimated": true
         },
         "6": {
-          "health": 138010,
+          "health": 150010,
           "attack": 14400,
           "attack_estimated": true
         },
         "7": {
-          "health": 161010,
+          "health": 175010,
           "attack": 16800,
           "attack_estimated": true
         },
         "8": {
-          "health": 184010,
+          "health": 200010,
           "attack": 19200,
           "attack_estimated": true
         },
         "9": {
-          "health": 207010,
+          "health": 225010,
           "attack": 21600,
           "attack_estimated": true
         },
         "10": {
-          "health": 230010,
+          "health": 250010,
           "attack": 24000,
           "attack_estimated": true
         },
         "11": {
-          "health": 253010,
+          "health": 275010,
           "attack": 26400,
           "attack_estimated": true
         },
         "12": {
-          "health": 276010,
+          "health": 300010,
           "attack": 28800,
           "attack_estimated": true
         },
         "13": {
-          "health": 299010,
+          "health": 325010,
           "attack": 31200,
           "attack_estimated": true
         },
         "14": {
-          "health": 322010,
+          "health": 350010,
           "attack": 33600,
           "attack_estimated": true
         },
         "15": {
-          "health": 345010,
+          "health": 375010,
           "attack": 36000,
           "attack_estimated": true
         },
         "16": {
-          "health": 414010,
+          "health": 450010,
           "attack": 43200,
           "attack_estimated": true
         },
         "17": {
-          "health": 506010,
+          "health": 550010,
           "attack": 52800,
           "attack_estimated": true
         },
         "18": {
-          "health": 598010,
+          "health": 650010,
           "attack": 62400,
           "attack_estimated": true
         },
         "19": {
-          "health": 690010,
+          "health": 750010,
           "attack": 72000,
           "attack_estimated": true
         },
         "20": {
-          "health": 805010,
+          "health": 875010,
           "attack": 84000,
           "attack_estimated": true
         },
         "21": {
-          "health": 966010,
+          "health": 1050010,
           "attack": 100800,
           "attack_estimated": true
         },
         "22": {
-          "health": 1150010,
+          "health": 1250010,
           "attack": 120000,
           "attack_estimated": true
         },
         "23": {
-          "health": 1334010,
+          "health": 1450010,
           "attack": 139200,
           "attack_estimated": true
         },
         "24": {
-          "health": 1564010,
+          "health": 1700010,
           "attack": 163200,
           "attack_estimated": true
         },
         "25": {
-          "health": 1794010,
+          "health": 1950010,
           "attack": 187200,
           "attack_estimated": true
         }
@@ -5778,135 +5779,135 @@
       "background_asset": "bg_battle_titans_metal",
       "stats": {
         "raw": {
-          "health": 1200000,
+          "health": 1300000,
           "damage": 40000
         }
       },
-      "base_life": 1200000,
+      "base_life": 1300000,
       "base_attack": 40000,
       "tier_stats": {
         "1": {
-          "health": 24010,
+          "health": 26010,
           "attack": 2400,
           "attack_estimated": true
         },
         "2": {
-          "health": 48010,
+          "health": 52010,
           "attack": 4800,
           "attack_estimated": true
         },
         "3": {
-          "health": 72010,
+          "health": 78010,
           "attack": 7200,
           "attack_estimated": true
         },
         "4": {
-          "health": 96010,
+          "health": 104010,
           "attack": 9600,
           "attack_estimated": true
         },
         "5": {
-          "health": 120010,
+          "health": 130010,
           "attack": 12000,
           "attack_estimated": true
         },
         "6": {
-          "health": 144010,
+          "health": 156010,
           "attack": 14400,
           "attack_estimated": true
         },
         "7": {
-          "health": 168010,
+          "health": 182010,
           "attack": 16800,
           "attack_estimated": true
         },
         "8": {
-          "health": 192010,
+          "health": 208010,
           "attack": 19200,
           "attack_estimated": true
         },
         "9": {
-          "health": 216010,
+          "health": 234010,
           "attack": 21600,
           "attack_estimated": true
         },
         "10": {
-          "health": 240010,
+          "health": 260010,
           "attack": 24000,
           "attack_estimated": true
         },
         "11": {
-          "health": 264010,
+          "health": 286010,
           "attack": 26400,
           "attack_estimated": true
         },
         "12": {
-          "health": 288010,
+          "health": 312010,
           "attack": 28800,
           "attack_estimated": true
         },
         "13": {
-          "health": 312010,
+          "health": 338010,
           "attack": 31200,
           "attack_estimated": true
         },
         "14": {
-          "health": 336010,
+          "health": 364010,
           "attack": 33600,
           "attack_estimated": true
         },
         "15": {
-          "health": 360010,
+          "health": 390010,
           "attack": 36000,
           "attack_estimated": true
         },
         "16": {
-          "health": 432010,
+          "health": 468010,
           "attack": 43200,
           "attack_estimated": true
         },
         "17": {
-          "health": 528010,
+          "health": 572010,
           "attack": 52800,
           "attack_estimated": true
         },
         "18": {
-          "health": 624010,
+          "health": 676010,
           "attack": 62400,
           "attack_estimated": true
         },
         "19": {
-          "health": 720010,
+          "health": 780010,
           "attack": 72000,
           "attack_estimated": true
         },
         "20": {
-          "health": 840010,
+          "health": 910010,
           "attack": 84000,
           "attack_estimated": true
         },
         "21": {
-          "health": 1008010,
+          "health": 1092010,
           "attack": 100800,
           "attack_estimated": true
         },
         "22": {
-          "health": 1200010,
+          "health": 1300010,
           "attack": 120000,
           "attack_estimated": true
         },
         "23": {
-          "health": 1392010,
+          "health": 1508010,
           "attack": 139200,
           "attack_estimated": true
         },
         "24": {
-          "health": 1632010,
+          "health": 1768010,
           "attack": 163200,
           "attack_estimated": true
         },
         "25": {
-          "health": 1872010,
+          "health": 2028010,
           "attack": 187200,
           "attack_estimated": true
         }
@@ -6085,135 +6086,135 @@
       "background_asset": "bg_battle_titans_dark",
       "stats": {
         "raw": {
-          "health": 1050000,
+          "health": 1150000,
           "damage": 40000
         }
       },
-      "base_life": 1050000,
+      "base_life": 1150000,
       "base_attack": 40000,
       "tier_stats": {
         "1": {
-          "health": 21010,
+          "health": 23010,
           "attack": 2400,
           "attack_estimated": true
         },
         "2": {
-          "health": 42010,
+          "health": 46010,
           "attack": 4800,
           "attack_estimated": true
         },
         "3": {
-          "health": 63010,
+          "health": 69010,
           "attack": 7200,
           "attack_estimated": true
         },
         "4": {
-          "health": 84010,
+          "health": 92010,
           "attack": 9600,
           "attack_estimated": true
         },
         "5": {
-          "health": 105010,
+          "health": 115010,
           "attack": 12000,
           "attack_estimated": true
         },
         "6": {
-          "health": 126010,
+          "health": 138010,
           "attack": 14400,
           "attack_estimated": true
         },
         "7": {
-          "health": 147010,
+          "health": 161010,
           "attack": 16800,
           "attack_estimated": true
         },
         "8": {
-          "health": 168010,
+          "health": 184010,
           "attack": 19200,
           "attack_estimated": true
         },
         "9": {
-          "health": 189010,
+          "health": 207010,
           "attack": 21600,
           "attack_estimated": true
         },
         "10": {
-          "health": 210010,
+          "health": 230010,
           "attack": 24000,
           "attack_estimated": true
         },
         "11": {
-          "health": 231010,
+          "health": 253010,
           "attack": 26400,
           "attack_estimated": true
         },
         "12": {
-          "health": 252010,
+          "health": 276010,
           "attack": 28800,
           "attack_estimated": true
         },
         "13": {
-          "health": 273010,
+          "health": 299010,
           "attack": 31200,
           "attack_estimated": true
         },
         "14": {
-          "health": 294010,
+          "health": 322010,
           "attack": 33600,
           "attack_estimated": true
         },
         "15": {
-          "health": 315010,
+          "health": 345010,
           "attack": 36000,
           "attack_estimated": true
         },
         "16": {
-          "health": 378010,
+          "health": 414010,
           "attack": 43200,
           "attack_estimated": true
         },
         "17": {
-          "health": 462010,
+          "health": 506010,
           "attack": 52800,
           "attack_estimated": true
         },
         "18": {
-          "health": 546010,
+          "health": 598010,
           "attack": 62400,
           "attack_estimated": true
         },
         "19": {
-          "health": 630010,
+          "health": 690010,
           "attack": 72000,
           "attack_estimated": true
         },
         "20": {
-          "health": 735010,
+          "health": 805010,
           "attack": 84000,
           "attack_estimated": true
         },
         "21": {
-          "health": 882010,
+          "health": 966010,
           "attack": 100800,
           "attack_estimated": true
         },
         "22": {
-          "health": 1050010,
+          "health": 1150010,
           "attack": 120000,
           "attack_estimated": true
         },
         "23": {
-          "health": 1218010,
+          "health": 1334010,
           "attack": 139200,
           "attack_estimated": true
         },
         "24": {
-          "health": 1428010,
+          "health": 1564010,
           "attack": 163200,
           "attack_estimated": true
         },
         "25": {
-          "health": 1638010,
+          "health": 1794010,
           "attack": 187200,
           "attack_estimated": true
         }
@@ -6696,135 +6697,135 @@
       "background_asset": "bg_battle_titans_war",
       "stats": {
         "raw": {
-          "health": 1200000,
+          "health": 1300000,
           "damage": 40000
         }
       },
-      "base_life": 1200000,
+      "base_life": 1300000,
       "base_attack": 40000,
       "tier_stats": {
         "1": {
-          "health": 24010,
+          "health": 26010,
           "attack": 2400,
           "attack_estimated": true
         },
         "2": {
-          "health": 48010,
+          "health": 52010,
           "attack": 4800,
           "attack_estimated": true
         },
         "3": {
-          "health": 72010,
+          "health": 78010,
           "attack": 7200,
           "attack_estimated": true
         },
         "4": {
-          "health": 96010,
+          "health": 104010,
           "attack": 9600,
           "attack_estimated": true
         },
         "5": {
-          "health": 120010,
+          "health": 130010,
           "attack": 12000,
           "attack_estimated": true
         },
         "6": {
-          "health": 144010,
+          "health": 156010,
           "attack": 14400,
           "attack_estimated": true
         },
         "7": {
-          "health": 168010,
+          "health": 182010,
           "attack": 16800,
           "attack_estimated": true
         },
         "8": {
-          "health": 192010,
+          "health": 208010,
           "attack": 19200,
           "attack_estimated": true
         },
         "9": {
-          "health": 216010,
+          "health": 234010,
           "attack": 21600,
           "attack_estimated": true
         },
         "10": {
-          "health": 240010,
+          "health": 260010,
           "attack": 24000,
           "attack_estimated": true
         },
         "11": {
-          "health": 264010,
+          "health": 286010,
           "attack": 26400,
           "attack_estimated": true
         },
         "12": {
-          "health": 288010,
+          "health": 312010,
           "attack": 28800,
           "attack_estimated": true
         },
         "13": {
-          "health": 312010,
+          "health": 338010,
           "attack": 31200,
           "attack_estimated": true
         },
         "14": {
-          "health": 336010,
+          "health": 364010,
           "attack": 33600,
           "attack_estimated": true
         },
         "15": {
-          "health": 360010,
+          "health": 390010,
           "attack": 36000,
           "attack_estimated": true
         },
         "16": {
-          "health": 432010,
+          "health": 468010,
           "attack": 43200,
           "attack_estimated": true
         },
         "17": {
-          "health": 528010,
+          "health": 572010,
           "attack": 52800,
           "attack_estimated": true
         },
         "18": {
-          "health": 624010,
+          "health": 676010,
           "attack": 62400,
           "attack_estimated": true
         },
         "19": {
-          "health": 720010,
+          "health": 780010,
           "attack": 72000,
           "attack_estimated": true
         },
         "20": {
-          "health": 840010,
+          "health": 910010,
           "attack": 84000,
           "attack_estimated": true
         },
         "21": {
-          "health": 1008010,
+          "health": 1092010,
           "attack": 100800,
           "attack_estimated": true
         },
         "22": {
-          "health": 1200010,
+          "health": 1300010,
           "attack": 120000,
           "attack_estimated": true
         },
         "23": {
-          "health": 1392010,
+          "health": 1508010,
           "attack": 139200,
           "attack_estimated": true
         },
         "24": {
-          "health": 1632010,
+          "health": 1768010,
           "attack": 163200,
           "attack_estimated": true
         },
         "25": {
-          "health": 1872010,
+          "health": 2028010,
           "attack": 187200,
           "attack_estimated": true
         }
@@ -7882,135 +7883,135 @@
       "background_asset": "bg_battle_titans_wind",
       "stats": {
         "raw": {
-          "health": 1080000,
+          "health": 1170000,
           "damage": 40000
         }
       },
-      "base_life": 1080000,
+      "base_life": 1170000,
       "base_attack": 40000,
       "tier_stats": {
         "1": {
-          "health": 21610,
+          "health": 23410,
           "attack": 2400,
           "attack_estimated": true
         },
         "2": {
-          "health": 43210,
+          "health": 46810,
           "attack": 4800,
           "attack_estimated": true
         },
         "3": {
-          "health": 64810,
+          "health": 70210,
           "attack": 7200,
           "attack_estimated": true
         },
         "4": {
-          "health": 86410,
+          "health": 93610,
           "attack": 9600,
           "attack_estimated": true
         },
         "5": {
-          "health": 108010,
+          "health": 117010,
           "attack": 12000,
           "attack_estimated": true
         },
         "6": {
-          "health": 129610,
+          "health": 140410,
           "attack": 14400,
           "attack_estimated": true
         },
         "7": {
-          "health": 151210,
+          "health": 163810,
           "attack": 16800,
           "attack_estimated": true
         },
         "8": {
-          "health": 172810,
+          "health": 187210,
           "attack": 19200,
           "attack_estimated": true
         },
         "9": {
-          "health": 194410,
+          "health": 210610,
           "attack": 21600,
           "attack_estimated": true
         },
         "10": {
-          "health": 216010,
+          "health": 234010,
           "attack": 24000,
           "attack_estimated": true
         },
         "11": {
-          "health": 237610,
+          "health": 257410,
           "attack": 26400,
           "attack_estimated": true
         },
         "12": {
-          "health": 259210,
+          "health": 280810,
           "attack": 28800,
           "attack_estimated": true
         },
         "13": {
-          "health": 280810,
+          "health": 304210,
           "attack": 31200,
           "attack_estimated": true
         },
         "14": {
-          "health": 302410,
+          "health": 327610,
           "attack": 33600,
           "attack_estimated": true
         },
         "15": {
-          "health": 324010,
+          "health": 351010,
           "attack": 36000,
           "attack_estimated": true
         },
         "16": {
-          "health": 388810,
+          "health": 421210,
           "attack": 43200,
           "attack_estimated": true
         },
         "17": {
-          "health": 475210,
+          "health": 514810,
           "attack": 52800,
           "attack_estimated": true
         },
         "18": {
-          "health": 561610,
+          "health": 608410,
           "attack": 62400,
           "attack_estimated": true
         },
         "19": {
-          "health": 648010,
+          "health": 702010,
           "attack": 72000,
           "attack_estimated": true
         },
         "20": {
-          "health": 756010,
+          "health": 819010,
           "attack": 84000,
           "attack_estimated": true
         },
         "21": {
-          "health": 907210,
+          "health": 982810,
           "attack": 100800,
           "attack_estimated": true
         },
         "22": {
-          "health": 1080010,
+          "health": 1170010,
           "attack": 120000,
           "attack_estimated": true
         },
         "23": {
-          "health": 1252810,
+          "health": 1357210,
           "attack": 139200,
           "attack_estimated": true
         },
         "24": {
-          "health": 1468810,
+          "health": 1591210,
           "attack": 163200,
           "attack_estimated": true
         },
         "25": {
-          "health": 1684810,
+          "health": 1825210,
           "attack": 187200,
           "attack_estimated": true
         }
@@ -8190,135 +8191,135 @@
       "background_asset": "bg_battle_titans_time",
       "stats": {
         "raw": {
-          "health": 1050000,
+          "health": 1150000,
           "damage": 40000
         }
       },
-      "base_life": 1050000,
+      "base_life": 1150000,
       "base_attack": 40000,
       "tier_stats": {
         "1": {
-          "health": 21010,
+          "health": 23010,
           "attack": 2400,
           "attack_estimated": true
         },
         "2": {
-          "health": 42010,
+          "health": 46010,
           "attack": 4800,
           "attack_estimated": true
         },
         "3": {
-          "health": 63010,
+          "health": 69010,
           "attack": 7200,
           "attack_estimated": true
         },
         "4": {
-          "health": 84010,
+          "health": 92010,
           "attack": 9600,
           "attack_estimated": true
         },
         "5": {
-          "health": 105010,
+          "health": 115010,
           "attack": 12000,
           "attack_estimated": true
         },
         "6": {
-          "health": 126010,
+          "health": 138010,
           "attack": 14400,
           "attack_estimated": true
         },
         "7": {
-          "health": 147010,
+          "health": 161010,
           "attack": 16800,
           "attack_estimated": true
         },
         "8": {
-          "health": 168010,
+          "health": 184010,
           "attack": 19200,
           "attack_estimated": true
         },
         "9": {
-          "health": 189010,
+          "health": 207010,
           "attack": 21600,
           "attack_estimated": true
         },
         "10": {
-          "health": 210010,
+          "health": 230010,
           "attack": 24000,
           "attack_estimated": true
         },
         "11": {
-          "health": 231010,
+          "health": 253010,
           "attack": 26400,
           "attack_estimated": true
         },
         "12": {
-          "health": 252010,
+          "health": 276010,
           "attack": 28800,
           "attack_estimated": true
         },
         "13": {
-          "health": 273010,
+          "health": 299010,
           "attack": 31200,
           "attack_estimated": true
         },
         "14": {
-          "health": 294010,
+          "health": 322010,
           "attack": 33600,
           "attack_estimated": true
         },
         "15": {
-          "health": 315010,
+          "health": 345010,
           "attack": 36000,
           "attack_estimated": true
         },
         "16": {
-          "health": 378010,
+          "health": 414010,
           "attack": 43200,
           "attack_estimated": true
         },
         "17": {
-          "health": 462010,
+          "health": 506010,
           "attack": 52800,
           "attack_estimated": true
         },
         "18": {
-          "health": 546010,
+          "health": 598010,
           "attack": 62400,
           "attack_estimated": true
         },
         "19": {
-          "health": 630010,
+          "health": 690010,
           "attack": 72000,
           "attack_estimated": true
         },
         "20": {
-          "health": 735010,
+          "health": 805010,
           "attack": 84000,
           "attack_estimated": true
         },
         "21": {
-          "health": 882010,
+          "health": 966010,
           "attack": 100800,
           "attack_estimated": true
         },
         "22": {
-          "health": 1050010,
+          "health": 1150010,
           "attack": 120000,
           "attack_estimated": true
         },
         "23": {
-          "health": 1218010,
+          "health": 1334010,
           "attack": 139200,
           "attack_estimated": true
         },
         "24": {
-          "health": 1428010,
+          "health": 1564010,
           "attack": 163200,
           "attack_estimated": true
         },
         "25": {
-          "health": 1638010,
+          "health": 1794010,
           "attack": 187200,
           "attack_estimated": true
         }
