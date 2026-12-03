@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-03T09:11:33.837909Z",
+  "generated_at": "2026-12-03T11:17:55.440817Z",
   "source_file": "side_events_config.json",
   "archive_enabled": false,
   "data_scope": "all_passes_present_in_side_events_source",
@@ -680263,7 +680263,7 @@
                     "amount": 5,
                     "rules": {
                       "all_of_elements": [
-                        "ti"
+                        "p"
                       ]
                     },
                     "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-arenas.png"
@@ -738893,10 +738893,10 @@
                 ],
                 "reward": {
                   "reward_id": 369019,
-                  "name": "Skin #3407",
+                  "name": "Armor of the Black Chaos",
                   "amount": 1,
                   "kind": "skin",
-                  "image_url": "",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3501_dragon_shieldmaiden_skin1_3.png",
                   "popup": {
                     "kind": "skin",
                     "id": 3407
@@ -738909,12 +738909,15 @@
                       "asset_kind": "skin",
                       "id": 3407,
                       "skin_id": 3407,
-                      "name": "Skin #3407",
+                      "name": "Armor of the Black Chaos",
                       "amount": 1,
-                      "thumbnail": "",
-                      "skin_thumbnail": "",
-                      "thumbnail_candidates": [],
-                      "image_url": "",
+                      "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3501_dragon_shieldmaiden_skin1_3.png",
+                      "skin_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3501_dragon_shieldmaiden_skin1_3.png",
+                      "thumbnail_candidates": [
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3501_dragon_shieldmaiden_skin1_3.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3501_dragon_shieldmaiden_skin1_3@2x.png"
+                      ],
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3501_dragon_shieldmaiden_skin1_3.png",
                       "image_candidates": [],
                       "popup": {
                         "kind": "skin",
