@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T08:27:11.990206Z",
+  "generated_at": "2026-12-03T09:11:35.334677Z",
   "source_file": "game_config.json",
   "event_count": 97,
   "events": [
@@ -3888,7 +3888,7 @@
       "type": "maze_island",
       "variant": "maze_island",
       "type_label": "Maze Island",
-      "title": "Winter Wardens Maze Island",
+      "title": "Covens Hatching Maze Island",
       "subtitle": "",
       "start_ts": 1795172400,
       "end_ts": 1795690800,
@@ -3970,7 +3970,7 @@
         }
       ],
       "featured_dragon_count": 10,
-      "event_season": "Winter Wardens",
+      "event_season": "Covens Hatching",
       "building_id": 10003,
       "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_0502_halloween_island_b@2x.png",
       "asset_zip": "/mobile/ui/maze_islands/mi_halloween25.zip"
@@ -4039,7 +4039,7 @@
       "type": "tower_island",
       "variant": "tower_island",
       "type_label": "Tower Island",
-      "title": "Norse Gods Tower Island",
+      "title": "Hollow Winter Tower Island",
       "subtitle": "",
       "start_ts": 1796295600,
       "end_ts": 1796554800,
@@ -4086,6 +4086,7 @@
         }
       ],
       "featured_dragon_count": 5,
+      "event_season": "Hollow Winter",
       "building_id": 399,
       "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_0399_tower_island_glacial_c@2x.png",
       "asset_zip": "/mobile/ui/tower_islands/ti_norsegods.zip"
@@ -4271,7 +4272,7 @@
       "type": "tower_island",
       "variant": "tower_island",
       "type_label": "Tower Island",
-      "title": "Hollow Winter Tower Island",
+      "title": "Winter Wardens Tower Island",
       "subtitle": "",
       "start_ts": 1797246000,
       "end_ts": 1797505140,
@@ -4318,7 +4319,7 @@
         }
       ],
       "featured_dragon_count": 5,
-      "event_season": "Hollow Winter",
+      "event_season": "Winter Wardens",
       "building_id": 10177,
       "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_10177_glacial_secondary_island@2x.png",
       "asset_zip": "/mobile/ui/tower_islands/ti_norsegods_b.zip"
@@ -4439,6 +4440,7 @@
         }
       ],
       "featured_dragon_count": 14,
+      "event_season": "Winter Wardens",
       "building_id": 12174,
       "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_12152_hollow_winter_island@2x.png",
       "asset_zip": "/mobile/ui/maze_islands/mi_christmas.zip"
@@ -4496,12 +4498,10 @@
     }
   ],
   "warnings": [
-    "maze_island:327 is listed in seasons 'Covens Hatching' and 'Winter Wardens'; using 'Winter Wardens'.",
     "Skipped event_island:37: incomplete schedule start=0, end=1.",
     "Skipped event_island:38: incomplete schedule start=0, end=1.",
     "Skipped event_island:39: incomplete schedule start=0, end=1.",
     "Skipped event_island:41: incomplete schedule start=0, end=1.",
-    "Skipped event_island:42: incomplete schedule start=0, end=1.",
-    "Season Winter Wardens: tower_island:328 does not exist in game_config."
+    "Skipped event_island:42: incomplete schedule start=0, end=1."
   ]
 }
