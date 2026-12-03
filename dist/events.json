@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T23:21:55.671181Z",
+  "generated_at": "2026-12-03T06:17:12.243368Z",
   "source_file": "game_config.json",
   "event_count": 97,
   "events": [
@@ -4442,9 +4442,9 @@
       "key": "heroic_race:324",
       "id": 324,
       "type": "heroic_race",
-      "variant": "heroic_race",
-      "type_label": "Heroic Race",
-      "title": "Pterasoul Heroic Race",
+      "variant": "mythical_race",
+      "type_label": "Mythical Race",
+      "title": "Pterasoul Mythical Race",
       "subtitle": "",
       "start_ts": 1798110000,
       "end_ts": 1799060400,
