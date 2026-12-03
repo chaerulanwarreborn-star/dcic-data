@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T11:17:56.746580Z",
+  "generated_at": "2026-12-03T13:05:16.485024Z",
   "source_file": "game_config.json",
-  "event_count": 97,
+  "event_count": 93,
   "events": [
     {
       "key": "event_island:1",
@@ -2142,57 +2142,6 @@
       "asset_zip": "/mobile/ui/tower_islands/ti_wooden_tower_c.zip"
     },
     {
-      "key": "heroic_race:318",
-      "id": 318,
-      "type": "heroic_race",
-      "variant": "heroic_race",
-      "type_label": "Heroic Race",
-      "title": "High Falalute Heroic Race",
-      "subtitle": "",
-      "start_ts": 1785405600,
-      "end_ts": 1786355940,
-      "start_iso": "2026-07-30T10:00:00Z",
-      "end_iso": "2026-08-10T09:59:00Z",
-      "guide": "/p/heroic-race-guide.html?id=318",
-      "schedule_source": "game_config",
-      "source_section": "heroic_races",
-      "featured_dragons": [
-        {
-          "id": 3499,
-          "name": "High Falalute Dragon",
-          "rarity": "H",
-          "img_name": "3499_dragon_highfalalute",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3499_dragon_highfalalute_3.png"
-        },
-        {
-          "id": 3330,
-          "name": "Coin Holder Dragon",
-          "rarity": "L",
-          "img_name": "3330_dragon_coinholder",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3330_dragon_coinholder_3.png"
-        },
-        {
-          "id": 2450,
-          "name": "Flame Virago Dragon",
-          "rarity": "E",
-          "img_name": "2450_dragon_firevirago_b",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2450_dragon_firevirago_b_3.png"
-        },
-        {
-          "id": 2353,
-          "name": "Dwarf Dragon",
-          "rarity": "V",
-          "img_name": "2353_dragon_dwarf",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2353_dragon_dwarf_3.png"
-        }
-      ],
-      "featured_dragon_count": 4,
-      "building_id": 837,
-      "building_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/items/buildings/0837_heroic_island_generic.png",
-      "featured_dragon_id": 3499,
-      "asset_zip": "/mobile/ui/heroicraces_islands/hr_medievalholidays.zip"
-    },
-    {
       "key": "fog_island:320",
       "id": 320,
       "type": "fog_island",
@@ -2425,57 +2374,6 @@
       "building_id": 10650,
       "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_10195_seavsterra_secondary_island_b@2x.png",
       "asset_zip": "/mobile/ui/maze_islands/mi_mystery_in_paradise.zip"
-    },
-    {
-      "key": "heroic_race:315",
-      "id": 315,
-      "type": "heroic_race",
-      "variant": "mythical_race",
-      "type_label": "Mythical Race",
-      "title": "Gel Barrier Mythical Race",
-      "subtitle": "",
-      "start_ts": 1787220000,
-      "end_ts": 1788170400,
-      "start_iso": "2026-08-20T10:00:00Z",
-      "end_iso": "2026-08-31T10:00:00Z",
-      "guide": "/p/heroic-race-guide.html?id=315",
-      "schedule_source": "game_config",
-      "source_section": "heroic_races",
-      "featured_dragons": [
-        {
-          "id": 2143,
-          "name": "Gel Barrier Dragon",
-          "rarity": "M",
-          "img_name": "2143_dragon_gelbarrier",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2143_dragon_gelbarrier_3.png"
-        },
-        {
-          "id": 3298,
-          "name": "Glass Angel Dragon",
-          "rarity": "L",
-          "img_name": "3298_dragon_glassangel",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3298_dragon_glassangel_3.png"
-        },
-        {
-          "id": 2691,
-          "name": "Genemancer Dragon",
-          "rarity": "L",
-          "img_name": "2691_dragon_genemancer",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2691_dragon_genemancer_3.png"
-        },
-        {
-          "id": 2111,
-          "name": "Gelatin Dragon",
-          "rarity": "E",
-          "img_name": "2111_dragon_gelatin",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2111_dragon_gelatin_3.png"
-        }
-      ],
-      "featured_dragon_count": 4,
-      "building_id": 11127,
-      "building_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/items/buildings/0837_heroic_island_generic.png",
-      "featured_dragon_id": 2143,
-      "asset_zip": "/mobile/ui/heroicraces_islands/mr_108_mythical_gelbarrier.zip"
     },
     {
       "key": "fog_island:316",
@@ -2748,58 +2646,6 @@
       "building_id": 10177,
       "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_10177_glacial_secondary_island@2x.png",
       "asset_zip": "/mobile/ui/tower_islands/ti_norsegods_b.zip"
-    },
-    {
-      "key": "heroic_race:319",
-      "id": 319,
-      "type": "heroic_race",
-      "variant": "heroic_race",
-      "type_label": "Heroic Race",
-      "title": "Flight of the North Heroic Race: High Jotunn",
-      "subtitle": "",
-      "start_ts": 1789034400,
-      "end_ts": 1789984800,
-      "start_iso": "2026-09-10T10:00:00Z",
-      "end_iso": "2026-09-21T10:00:00Z",
-      "guide": "/p/heroic-race-guide.html?id=319",
-      "schedule_source": "game_config",
-      "source_section": "heroic_races",
-      "featured_dragons": [
-        {
-          "id": 3503,
-          "name": "High Jotunn Dragon",
-          "rarity": "H",
-          "img_name": "3503_dragon_highjotunn",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3503_dragon_highjotunn_3.png"
-        },
-        {
-          "id": 3277,
-          "name": "Screaming Traitor Dragon",
-          "rarity": "L",
-          "img_name": "3277_dragon_screamingtraitor",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3277_dragon_screamingtraitor_3.png"
-        },
-        {
-          "id": 2283,
-          "name": "Abnormal Dragon",
-          "rarity": "E",
-          "img_name": "2283_dragon_abnormal",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2283_dragon_abnormal_3.png"
-        },
-        {
-          "id": 1713,
-          "name": "Slugabed Dragon",
-          "rarity": "V",
-          "img_name": "1713_dragon_slugabed",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1713_dragon_slugabed_3.png"
-        }
-      ],
-      "featured_dragon_count": 4,
-      "event_season": "Flight of the North",
-      "building_id": 837,
-      "building_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/items/buildings/0837_heroic_island_generic.png",
-      "featured_dragon_id": 3503,
-      "asset_zip": "/mobile/ui/heroicraces_islands/hr_clashofthenorth.zip"
     },
     {
       "key": "maze_island:321",
@@ -3100,57 +2946,6 @@
       "building_id": 11606,
       "building_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/items/islands/academytrials_island.png",
       "asset_zip": "/mobile/ui/maze_islands/mi_dragon_academy.zip"
-    },
-    {
-      "key": "heroic_race:320",
-      "id": 320,
-      "type": "heroic_race",
-      "variant": "mythical_race",
-      "type_label": "Mythical Race",
-      "title": "Porpoise Mythical Race",
-      "subtitle": "",
-      "start_ts": 1790848800,
-      "end_ts": 1791799140,
-      "start_iso": "2026-10-01T10:00:00Z",
-      "end_iso": "2026-10-12T09:59:00Z",
-      "guide": "/p/heroic-race-guide.html?id=320",
-      "schedule_source": "game_config",
-      "source_section": "heroic_races",
-      "featured_dragons": [
-        {
-          "id": 3008,
-          "name": "Porpoise Dragon",
-          "rarity": "M",
-          "img_name": "3008_dragon_porpoise",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3008_dragon_porpoise_3.png"
-        },
-        {
-          "id": 3019,
-          "name": "Eggsile Dragon",
-          "rarity": "L",
-          "img_name": "3019_dragon_eggsile",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3019_dragon_eggsile_3.png"
-        },
-        {
-          "id": 2550,
-          "name": "Magmatricity Dragon",
-          "rarity": "L",
-          "img_name": "2550_dragon_magmatricity",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2550_dragon_magmatricity_3.png"
-        },
-        {
-          "id": 2160,
-          "name": "Zephyrus Dragon",
-          "rarity": "E",
-          "img_name": "2160_dragon_zephyrus",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2160_dragon_zephyrus_3.png"
-        }
-      ],
-      "featured_dragon_count": 4,
-      "building_id": 11088,
-      "building_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/items/buildings/0837_heroic_island_generic.png",
-      "featured_dragon_id": 3008,
-      "asset_zip": "/mobile/ui/heroicraces_islands/mr_109_mythical_porpoise.zip"
     },
     {
       "key": "fog_island:322",
@@ -4502,6 +4297,7 @@
     "Skipped event_island:38: incomplete schedule start=0, end=1.",
     "Skipped event_island:39: incomplete schedule start=0, end=1.",
     "Skipped event_island:41: incomplete schedule start=0, end=1.",
-    "Skipped event_island:42: incomplete schedule start=0, end=1."
+    "Skipped event_island:42: incomplete schedule start=0, end=1.",
+    "Season Flight of the North: heroic_race:319 does not exist in game_config."
   ]
 }

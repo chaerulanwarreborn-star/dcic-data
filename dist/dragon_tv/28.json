@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:18:25Z",
+  "generated_at": "2026-12-03T13:05:43Z",
   "collections": [
     {
       "id": 3004,
@@ -47332,14 +47332,22 @@
               "reward_id": 909,
               "rewards": [
                 {
-                  "kind": "item",
-                  "id": 12002,
-                  "name": "Spooky Cookies",
+                  "kind": "chest",
+                  "id": 11334,
+                  "name": "Roulette Chest",
                   "amount": 1,
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/decorations/ui_12002_deco_spookycookies@2x.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_169_chest_tokenseav2@2x.png",
+                  "image_candidates": [
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_169_chest_tokenseav2@2x.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_169_chest_tokenseav2@2x.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/169_chest_tokenseav2@2x.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/169_chest_tokenseav2.png",
+                    "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+                  ],
                   "popup": {
-                    "kind": "item",
-                    "id": 12002
+                    "kind": "chest",
+                    "id": 11334,
+                    "type": "generic"
                   }
                 }
               ]
