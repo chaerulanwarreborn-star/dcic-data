@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:29:38Z",
+  "generated_at": "2026-12-04T09:25:40Z",
   "collections": [
     {
       "id": 3004,
@@ -49547,27 +49547,7 @@
             {
               "position": 19,
               "reward_id": 996,
-              "rewards": [
-                {
-                  "kind": "chest",
-                  "id": 17565,
-                  "name": "Evil nutcracker",
-                  "amount": 1,
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_evilnutcracker@2x.png",
-                  "image_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_evilnutcracker@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_chest_evilnutcracker@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/chest_evilnutcracker@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/chest_evilnutcracker.png",
-                    "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
-                  ],
-                  "popup": {
-                    "kind": "chest",
-                    "id": 17565,
-                    "type": "generic"
-                  }
-                }
-              ]
+              "rewards": []
             },
             {
               "position": 20,
