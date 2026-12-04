@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T09:49:19Z",
+  "generated_at": "2026-12-04T15:28:14Z",
   "count": 2571,
   "detail_shards": 32,
   "collections": [
@@ -40583,12 +40583,12 @@
     {
       "id": 2455,
       "time_pool_id": 2455,
-      "status": "current",
+      "status": "past",
       "start_ts": 1796295600,
       "end_ts": 1796382000,
       "start_iso": "2026-12-03T11:00:00Z",
       "end_iso": "2026-12-04T11:00:00Z",
-      "tooltip_icon_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragontvroulette/icons/HD/ic-dragon-tv-joker-chest-tokens-small.png",
+      "tooltip_icon_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragontvroulette/icons/HD/ic-dragon-tv-chest-tarnished-bell-small.png",
       "error_building_image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/dtv-and-ads/dtv_error.png",
       "has_rewards": true,
       "tier_count": 3,
@@ -40599,7 +40599,7 @@
     {
       "id": 2456,
       "time_pool_id": 2456,
-      "status": "upcoming",
+      "status": "current",
       "start_ts": 1796382000,
       "end_ts": 1796468400,
       "start_iso": "2026-12-04T11:00:00Z",
