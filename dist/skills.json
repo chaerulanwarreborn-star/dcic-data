@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:53:28Z",
+  "generated_at": "2026-12-05T15:28:12Z",
   "schema_version": 3,
   "count": 653,
   "linked_count": 342,
@@ -435,7 +435,19 @@
       "ARMOR": {
         "percentageValue": "Armor Points"
       }
-    }
+    },
+    "key_like": [
+      "vfx",
+      "bg_vfx",
+      "fg_vfx",
+      "bg_vfx_node_name",
+      "fg_vfx_node_name",
+      "fg_vfx_screen_effectname",
+      "vfx_text_effectname",
+      "effectName",
+      "playerEffectName",
+      "counterAttackEffectName"
+    ]
   },
   "effect_chance": {
     "labels": {
@@ -62834,12 +62846,12 @@
       "skins": [
         [
           3306,
-          "b",
+          "t",
           1334
         ],
         [
           3306,
-          "t",
+          "b",
           1334
         ]
       ],
@@ -69163,12 +69175,12 @@
       "skins": [
         [
           4000,
-          "b",
+          "t",
           347605
         ],
         [
           4000,
-          "t",
+          "b",
           347605
         ]
       ],
@@ -255848,11 +255860,11 @@
       "skins": [
         [
           3306,
-          "b"
+          "t"
         ],
         [
           3306,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -263663,11 +263675,11 @@
       "skins": [
         [
           4000,
-          "b"
+          "t"
         ],
         [
           4000,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
