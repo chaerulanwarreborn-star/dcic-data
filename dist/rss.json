@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T15:47:41Z",
-  "count": 2378,
+  "generated_at": "2026-12-07T09:41:21Z",
+  "count": 2386,
   "resources": [
     {
       "key": "album14.sticker.*",
@@ -11770,6 +11770,13 @@
       "family": "master_arena_pass"
     },
     {
+      "key": "master_arena_pass_points.20270107_seg81",
+      "name": "master_arena_pass_points.20270107_seg81",
+      "type": "currency",
+      "image_url": "",
+      "family": "master_arena_pass"
+    },
+    {
       "key": "not_owned_sticker_rarity_1",
       "name": "not_owned_sticker_rarity_1",
       "type": "currency",
@@ -12036,6 +12043,13 @@
       "family": "pet_food"
     },
     {
+      "key": "pet_food.10",
+      "name": "pet_food.10",
+      "type": "currency",
+      "image_url": "",
+      "family": "pet_food"
+    },
+    {
       "key": "pet_food.s1",
       "name": "pet_food.s1",
       "type": "currency",
@@ -12211,6 +12225,13 @@
       "family": "pet_food_pass"
     },
     {
+      "key": "pet_food_pass_points.20261224",
+      "name": "pet_food_pass_points.20261224",
+      "type": "currency",
+      "image_url": "",
+      "family": "pet_food_pass"
+    },
+    {
       "key": "pet_food_pass_points.20360122",
       "name": "pet_food_pass_points.20360122",
       "type": "currency",
@@ -12234,6 +12255,13 @@
     {
       "key": "pet_points.*",
       "name": "pet_points.*",
+      "type": "currency",
+      "image_url": "",
+      "family": "pet"
+    },
+    {
+      "key": "pet_points.10",
+      "name": "pet_points.10",
       "type": "currency",
       "image_url": "",
       "family": "pet"
@@ -16549,6 +16577,34 @@
       "type": "currency",
       "image_url": "",
       "family": "temporary_sticker_set_pass"
+    },
+    {
+      "key": "titan_draft_extra_card_token.*",
+      "name": "titan_draft_extra_card_token.*",
+      "type": "currency",
+      "image_url": "",
+      "family": "titan_draft_extra_card_token"
+    },
+    {
+      "key": "titan_draft_extra_card_token.s1",
+      "name": "titan_draft_extra_card_token.s1",
+      "type": "currency",
+      "image_url": "",
+      "family": "titan_draft_extra_card_token"
+    },
+    {
+      "key": "titan_pass_points.*",
+      "name": "titan_pass_points.*",
+      "type": "currency",
+      "image_url": "",
+      "family": "titan_pass"
+    },
+    {
+      "key": "titan_pass_points.20261214",
+      "name": "titan_pass_points.20261214",
+      "type": "currency",
+      "image_url": "",
+      "family": "titan_pass"
     },
     {
       "key": "tree_of_life_pass_points.*",

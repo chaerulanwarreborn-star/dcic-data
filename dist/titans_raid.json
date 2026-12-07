@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:47:38Z",
+  "generated_at": "2026-12-07T09:41:17Z",
   "source": {
     "titan_config": "net_featuredata.json -> titan.config",
     "schedule": "game_config.json -> unlock_system.unlocks (UTC)"
   },
   "meta": {
     "titan_count": 21,
-    "event_count": 40,
+    "event_count": 223,
     "tier_count": 30,
     "event_tier_ids": [
       1,
@@ -204,7 +204,9 @@
     },
     "ENABLE_AUTO_PLAY_BATTLEBOOST": true,
     "EXTRA_DRAFT_TOOLTIP_TID": "tid_titans_extra_draft_tooltip",
-    "END_BATTLE_DAMAGE_LIMIT_ENFORCED": true
+    "END_BATTLE_DAMAGE_LIMIT_ENFORCED": true,
+    "EXTRA_DRAFT_BENEFIT_ID": "titan_draft_extra_card",
+    "PASS_EXTRA_DRAFT_CURRENCY_ID": "titan_draft_extra_card_token"
   },
   "formula": {
     "health": "round(base_life * initial_health_modifier / 50) + 10",
@@ -4091,7 +4093,33 @@
         14,
         22,
         30,
-        38
+        38,
+        46,
+        53,
+        60,
+        67,
+        74,
+        81,
+        88,
+        95,
+        102,
+        109,
+        116,
+        123,
+        130,
+        137,
+        144,
+        151,
+        158,
+        165,
+        172,
+        179,
+        186,
+        193,
+        200,
+        207,
+        214,
+        221
       ],
       "skills": {
         "passive": [
@@ -4401,7 +4429,33 @@
         6,
         18,
         26,
-        34
+        34,
+        42,
+        49,
+        56,
+        63,
+        70,
+        77,
+        84,
+        91,
+        98,
+        105,
+        112,
+        119,
+        126,
+        133,
+        140,
+        147,
+        154,
+        161,
+        168,
+        175,
+        182,
+        189,
+        196,
+        203,
+        210,
+        217
       ],
       "skills": {
         "passive": [
@@ -5617,7 +5671,33 @@
         11,
         19,
         27,
-        35
+        35,
+        43,
+        50,
+        57,
+        64,
+        71,
+        78,
+        85,
+        92,
+        99,
+        106,
+        113,
+        120,
+        127,
+        134,
+        141,
+        148,
+        155,
+        162,
+        169,
+        176,
+        183,
+        190,
+        197,
+        204,
+        211,
+        218
       ],
       "skills": {
         "passive": [
@@ -6233,7 +6313,33 @@
         15,
         23,
         31,
-        39
+        39,
+        47,
+        54,
+        61,
+        68,
+        75,
+        82,
+        89,
+        96,
+        103,
+        110,
+        117,
+        124,
+        131,
+        138,
+        145,
+        152,
+        159,
+        166,
+        173,
+        180,
+        187,
+        194,
+        201,
+        208,
+        215,
+        222
       ],
       "skills": {
         "passive": [
@@ -6842,7 +6948,33 @@
         12,
         20,
         28,
-        36
+        36,
+        44,
+        51,
+        58,
+        65,
+        72,
+        79,
+        86,
+        93,
+        100,
+        107,
+        114,
+        121,
+        128,
+        135,
+        142,
+        149,
+        156,
+        163,
+        170,
+        177,
+        184,
+        191,
+        198,
+        205,
+        212,
+        219
       ],
       "skills": {
         "passive": [
@@ -8028,7 +8160,33 @@
         13,
         21,
         29,
-        37
+        37,
+        45,
+        52,
+        59,
+        66,
+        73,
+        80,
+        87,
+        94,
+        101,
+        108,
+        115,
+        122,
+        129,
+        136,
+        143,
+        150,
+        157,
+        164,
+        171,
+        178,
+        185,
+        192,
+        199,
+        206,
+        213,
+        220
       ],
       "skills": {
         "passive": [
@@ -8335,7 +8493,34 @@
       "event_ids": [
         17,
         25,
-        33
+        33,
+        41,
+        48,
+        55,
+        62,
+        69,
+        76,
+        83,
+        90,
+        97,
+        104,
+        111,
+        118,
+        125,
+        132,
+        139,
+        146,
+        153,
+        160,
+        167,
+        174,
+        181,
+        188,
+        195,
+        202,
+        209,
+        216,
+        223
       ],
       "skills": {
         "passive": [
@@ -12493,6 +12678,10071 @@
       "boosters": {
         "common_pool_id": 100,
         "titan_pool_id": 7
+      }
+    },
+    {
+      "id": 41,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_1",
+      "titan_id": 15,
+      "start_ts": 1798801200,
+      "end_ts": 1798966800,
+      "windows": [
+        {
+          "start_ts": 1798801200,
+          "end_ts": 1798966800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 42,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_2",
+      "titan_id": 2,
+      "start_ts": 1798974000,
+      "end_ts": 1799139600,
+      "windows": [
+        {
+          "start_ts": 1798974000,
+          "end_ts": 1799139600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 43,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_3",
+      "titan_id": 6,
+      "start_ts": 1799146800,
+      "end_ts": 1799312400,
+      "windows": [
+        {
+          "start_ts": 1799146800,
+          "end_ts": 1799312400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 44,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_4",
+      "titan_id": 10,
+      "start_ts": 1799319600,
+      "end_ts": 1799485200,
+      "windows": [
+        {
+          "start_ts": 1799319600,
+          "end_ts": 1799485200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 45,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_5",
+      "titan_id": 14,
+      "start_ts": 1799492400,
+      "end_ts": 1799658000,
+      "windows": [
+        {
+          "start_ts": 1799492400,
+          "end_ts": 1799658000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 46,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_6",
+      "titan_id": 1,
+      "start_ts": 1799665200,
+      "end_ts": 1799830800,
+      "windows": [
+        {
+          "start_ts": 1799665200,
+          "end_ts": 1799830800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 47,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_7",
+      "titan_id": 8,
+      "start_ts": 1799838000,
+      "end_ts": 1800003600,
+      "windows": [
+        {
+          "start_ts": 1799838000,
+          "end_ts": 1800003600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 48,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_8",
+      "titan_id": 15,
+      "start_ts": 1800010800,
+      "end_ts": 1800176400,
+      "windows": [
+        {
+          "start_ts": 1800010800,
+          "end_ts": 1800176400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 49,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_9",
+      "titan_id": 2,
+      "start_ts": 1800183600,
+      "end_ts": 1800349200,
+      "windows": [
+        {
+          "start_ts": 1800183600,
+          "end_ts": 1800349200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 50,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_10",
+      "titan_id": 6,
+      "start_ts": 1800356400,
+      "end_ts": 1800522000,
+      "windows": [
+        {
+          "start_ts": 1800356400,
+          "end_ts": 1800522000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 51,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_11",
+      "titan_id": 10,
+      "start_ts": 1800529200,
+      "end_ts": 1800694800,
+      "windows": [
+        {
+          "start_ts": 1800529200,
+          "end_ts": 1800694800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 52,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_12",
+      "titan_id": 14,
+      "start_ts": 1800702000,
+      "end_ts": 1800867600,
+      "windows": [
+        {
+          "start_ts": 1800702000,
+          "end_ts": 1800867600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 53,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_13",
+      "titan_id": 1,
+      "start_ts": 1800874800,
+      "end_ts": 1801040400,
+      "windows": [
+        {
+          "start_ts": 1800874800,
+          "end_ts": 1801040400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 54,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_14",
+      "titan_id": 8,
+      "start_ts": 1801047600,
+      "end_ts": 1801213200,
+      "windows": [
+        {
+          "start_ts": 1801047600,
+          "end_ts": 1801213200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 55,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_15",
+      "titan_id": 15,
+      "start_ts": 1801220400,
+      "end_ts": 1801386000,
+      "windows": [
+        {
+          "start_ts": 1801220400,
+          "end_ts": 1801386000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 56,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_16",
+      "titan_id": 2,
+      "start_ts": 1801393200,
+      "end_ts": 1801558800,
+      "windows": [
+        {
+          "start_ts": 1801393200,
+          "end_ts": 1801558800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 57,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_17",
+      "titan_id": 6,
+      "start_ts": 1801566000,
+      "end_ts": 1801731600,
+      "windows": [
+        {
+          "start_ts": 1801566000,
+          "end_ts": 1801731600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 58,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_18",
+      "titan_id": 10,
+      "start_ts": 1801738800,
+      "end_ts": 1801904400,
+      "windows": [
+        {
+          "start_ts": 1801738800,
+          "end_ts": 1801904400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 59,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_19",
+      "titan_id": 14,
+      "start_ts": 1801911600,
+      "end_ts": 1802077200,
+      "windows": [
+        {
+          "start_ts": 1801911600,
+          "end_ts": 1802077200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 60,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_20",
+      "titan_id": 1,
+      "start_ts": 1802084400,
+      "end_ts": 1802250000,
+      "windows": [
+        {
+          "start_ts": 1802084400,
+          "end_ts": 1802250000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 61,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_21",
+      "titan_id": 8,
+      "start_ts": 1802257200,
+      "end_ts": 1802422800,
+      "windows": [
+        {
+          "start_ts": 1802257200,
+          "end_ts": 1802422800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 62,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_22",
+      "titan_id": 15,
+      "start_ts": 1802430000,
+      "end_ts": 1802595600,
+      "windows": [
+        {
+          "start_ts": 1802430000,
+          "end_ts": 1802595600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 63,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_23",
+      "titan_id": 2,
+      "start_ts": 1802602800,
+      "end_ts": 1802768400,
+      "windows": [
+        {
+          "start_ts": 1802602800,
+          "end_ts": 1802768400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 64,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_24",
+      "titan_id": 6,
+      "start_ts": 1802775600,
+      "end_ts": 1802941200,
+      "windows": [
+        {
+          "start_ts": 1802775600,
+          "end_ts": 1802941200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 65,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_25",
+      "titan_id": 10,
+      "start_ts": 1802948400,
+      "end_ts": 1803114000,
+      "windows": [
+        {
+          "start_ts": 1802948400,
+          "end_ts": 1803114000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 66,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_26",
+      "titan_id": 14,
+      "start_ts": 1803121200,
+      "end_ts": 1803286800,
+      "windows": [
+        {
+          "start_ts": 1803121200,
+          "end_ts": 1803286800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 67,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_27",
+      "titan_id": 1,
+      "start_ts": 1803294000,
+      "end_ts": 1803459600,
+      "windows": [
+        {
+          "start_ts": 1803294000,
+          "end_ts": 1803459600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 68,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_28",
+      "titan_id": 8,
+      "start_ts": 1803466800,
+      "end_ts": 1803632400,
+      "windows": [
+        {
+          "start_ts": 1803466800,
+          "end_ts": 1803632400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 69,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_29",
+      "titan_id": 15,
+      "start_ts": 1803639600,
+      "end_ts": 1803805200,
+      "windows": [
+        {
+          "start_ts": 1803639600,
+          "end_ts": 1803805200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 70,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_30",
+      "titan_id": 2,
+      "start_ts": 1803812400,
+      "end_ts": 1803978000,
+      "windows": [
+        {
+          "start_ts": 1803812400,
+          "end_ts": 1803978000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 71,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_31",
+      "titan_id": 6,
+      "start_ts": 1803985200,
+      "end_ts": 1804150800,
+      "windows": [
+        {
+          "start_ts": 1803985200,
+          "end_ts": 1804150800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 72,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_32",
+      "titan_id": 10,
+      "start_ts": 1804158000,
+      "end_ts": 1804323600,
+      "windows": [
+        {
+          "start_ts": 1804158000,
+          "end_ts": 1804323600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 73,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_33",
+      "titan_id": 14,
+      "start_ts": 1804330800,
+      "end_ts": 1804496400,
+      "windows": [
+        {
+          "start_ts": 1804330800,
+          "end_ts": 1804496400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 74,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_34",
+      "titan_id": 1,
+      "start_ts": 1804503600,
+      "end_ts": 1804669200,
+      "windows": [
+        {
+          "start_ts": 1804503600,
+          "end_ts": 1804669200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 75,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_35",
+      "titan_id": 8,
+      "start_ts": 1804676400,
+      "end_ts": 1804842000,
+      "windows": [
+        {
+          "start_ts": 1804676400,
+          "end_ts": 1804842000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 76,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_36",
+      "titan_id": 15,
+      "start_ts": 1804849200,
+      "end_ts": 1805014800,
+      "windows": [
+        {
+          "start_ts": 1804849200,
+          "end_ts": 1805014800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 77,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_37",
+      "titan_id": 2,
+      "start_ts": 1805022000,
+      "end_ts": 1805187600,
+      "windows": [
+        {
+          "start_ts": 1805022000,
+          "end_ts": 1805187600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 78,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_38",
+      "titan_id": 6,
+      "start_ts": 1805194800,
+      "end_ts": 1805360400,
+      "windows": [
+        {
+          "start_ts": 1805194800,
+          "end_ts": 1805360400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 79,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_39",
+      "titan_id": 10,
+      "start_ts": 1805367600,
+      "end_ts": 1805533200,
+      "windows": [
+        {
+          "start_ts": 1805367600,
+          "end_ts": 1805533200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 80,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_40",
+      "titan_id": 14,
+      "start_ts": 1805540400,
+      "end_ts": 1805706000,
+      "windows": [
+        {
+          "start_ts": 1805540400,
+          "end_ts": 1805706000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 81,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_41",
+      "titan_id": 1,
+      "start_ts": 1805713200,
+      "end_ts": 1805878800,
+      "windows": [
+        {
+          "start_ts": 1805713200,
+          "end_ts": 1805878800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 82,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_42",
+      "titan_id": 8,
+      "start_ts": 1805886000,
+      "end_ts": 1806051600,
+      "windows": [
+        {
+          "start_ts": 1805886000,
+          "end_ts": 1806051600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 83,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_43",
+      "titan_id": 15,
+      "start_ts": 1806058800,
+      "end_ts": 1806220800,
+      "windows": [
+        {
+          "start_ts": 1806058800,
+          "end_ts": 1806220800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 84,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_44",
+      "titan_id": 2,
+      "start_ts": 1806228000,
+      "end_ts": 1806393600,
+      "windows": [
+        {
+          "start_ts": 1806228000,
+          "end_ts": 1806393600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 85,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_45",
+      "titan_id": 6,
+      "start_ts": 1806400800,
+      "end_ts": 1806566400,
+      "windows": [
+        {
+          "start_ts": 1806400800,
+          "end_ts": 1806566400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 86,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_46",
+      "titan_id": 10,
+      "start_ts": 1806573600,
+      "end_ts": 1806739200,
+      "windows": [
+        {
+          "start_ts": 1806573600,
+          "end_ts": 1806739200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 87,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_47",
+      "titan_id": 14,
+      "start_ts": 1806746400,
+      "end_ts": 1806912000,
+      "windows": [
+        {
+          "start_ts": 1806746400,
+          "end_ts": 1806912000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 88,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_48",
+      "titan_id": 1,
+      "start_ts": 1806919200,
+      "end_ts": 1807084800,
+      "windows": [
+        {
+          "start_ts": 1806919200,
+          "end_ts": 1807084800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 89,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_49",
+      "titan_id": 8,
+      "start_ts": 1807092000,
+      "end_ts": 1807257600,
+      "windows": [
+        {
+          "start_ts": 1807092000,
+          "end_ts": 1807257600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 90,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_50",
+      "titan_id": 15,
+      "start_ts": 1807264800,
+      "end_ts": 1807430400,
+      "windows": [
+        {
+          "start_ts": 1807264800,
+          "end_ts": 1807430400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 91,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_51",
+      "titan_id": 2,
+      "start_ts": 1807437600,
+      "end_ts": 1807603200,
+      "windows": [
+        {
+          "start_ts": 1807437600,
+          "end_ts": 1807603200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 92,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_52",
+      "titan_id": 6,
+      "start_ts": 1807610400,
+      "end_ts": 1807776000,
+      "windows": [
+        {
+          "start_ts": 1807610400,
+          "end_ts": 1807776000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 93,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_53",
+      "titan_id": 10,
+      "start_ts": 1807783200,
+      "end_ts": 1807948800,
+      "windows": [
+        {
+          "start_ts": 1807783200,
+          "end_ts": 1807948800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 94,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_54",
+      "titan_id": 14,
+      "start_ts": 1807956000,
+      "end_ts": 1808121600,
+      "windows": [
+        {
+          "start_ts": 1807956000,
+          "end_ts": 1808121600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 95,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_55",
+      "titan_id": 1,
+      "start_ts": 1808128800,
+      "end_ts": 1808294400,
+      "windows": [
+        {
+          "start_ts": 1808128800,
+          "end_ts": 1808294400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 96,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_56",
+      "titan_id": 8,
+      "start_ts": 1808301600,
+      "end_ts": 1808467200,
+      "windows": [
+        {
+          "start_ts": 1808301600,
+          "end_ts": 1808467200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 97,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_57",
+      "titan_id": 15,
+      "start_ts": 1808474400,
+      "end_ts": 1808640000,
+      "windows": [
+        {
+          "start_ts": 1808474400,
+          "end_ts": 1808640000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 98,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_58",
+      "titan_id": 2,
+      "start_ts": 1808647200,
+      "end_ts": 1808812800,
+      "windows": [
+        {
+          "start_ts": 1808647200,
+          "end_ts": 1808812800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 99,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_59",
+      "titan_id": 6,
+      "start_ts": 1808820000,
+      "end_ts": 1808985600,
+      "windows": [
+        {
+          "start_ts": 1808820000,
+          "end_ts": 1808985600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 100,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_60",
+      "titan_id": 10,
+      "start_ts": 1808992800,
+      "end_ts": 1809158400,
+      "windows": [
+        {
+          "start_ts": 1808992800,
+          "end_ts": 1809158400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 101,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_61",
+      "titan_id": 14,
+      "start_ts": 1809165600,
+      "end_ts": 1809331200,
+      "windows": [
+        {
+          "start_ts": 1809165600,
+          "end_ts": 1809331200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 102,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_62",
+      "titan_id": 1,
+      "start_ts": 1809338400,
+      "end_ts": 1809504000,
+      "windows": [
+        {
+          "start_ts": 1809338400,
+          "end_ts": 1809504000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 103,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_63",
+      "titan_id": 8,
+      "start_ts": 1809511200,
+      "end_ts": 1809676800,
+      "windows": [
+        {
+          "start_ts": 1809511200,
+          "end_ts": 1809676800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 104,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_64",
+      "titan_id": 15,
+      "start_ts": 1809684000,
+      "end_ts": 1809849600,
+      "windows": [
+        {
+          "start_ts": 1809684000,
+          "end_ts": 1809849600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 105,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_65",
+      "titan_id": 2,
+      "start_ts": 1809856800,
+      "end_ts": 1810022400,
+      "windows": [
+        {
+          "start_ts": 1809856800,
+          "end_ts": 1810022400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 106,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_66",
+      "titan_id": 6,
+      "start_ts": 1810029600,
+      "end_ts": 1810195200,
+      "windows": [
+        {
+          "start_ts": 1810029600,
+          "end_ts": 1810195200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 107,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_67",
+      "titan_id": 10,
+      "start_ts": 1810202400,
+      "end_ts": 1810368000,
+      "windows": [
+        {
+          "start_ts": 1810202400,
+          "end_ts": 1810368000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 108,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_68",
+      "titan_id": 14,
+      "start_ts": 1810375200,
+      "end_ts": 1810540800,
+      "windows": [
+        {
+          "start_ts": 1810375200,
+          "end_ts": 1810540800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 109,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_69",
+      "titan_id": 1,
+      "start_ts": 1810548000,
+      "end_ts": 1810713600,
+      "windows": [
+        {
+          "start_ts": 1810548000,
+          "end_ts": 1810713600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 110,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_70",
+      "titan_id": 8,
+      "start_ts": 1810720800,
+      "end_ts": 1810886400,
+      "windows": [
+        {
+          "start_ts": 1810720800,
+          "end_ts": 1810886400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 111,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_71",
+      "titan_id": 15,
+      "start_ts": 1810893600,
+      "end_ts": 1811059200,
+      "windows": [
+        {
+          "start_ts": 1810893600,
+          "end_ts": 1811059200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 112,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_72",
+      "titan_id": 2,
+      "start_ts": 1811066400,
+      "end_ts": 1811232000,
+      "windows": [
+        {
+          "start_ts": 1811066400,
+          "end_ts": 1811232000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 113,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_73",
+      "titan_id": 6,
+      "start_ts": 1811239200,
+      "end_ts": 1811404800,
+      "windows": [
+        {
+          "start_ts": 1811239200,
+          "end_ts": 1811404800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 114,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_74",
+      "titan_id": 10,
+      "start_ts": 1811412000,
+      "end_ts": 1811577600,
+      "windows": [
+        {
+          "start_ts": 1811412000,
+          "end_ts": 1811577600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 115,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_75",
+      "titan_id": 14,
+      "start_ts": 1811584800,
+      "end_ts": 1811750400,
+      "windows": [
+        {
+          "start_ts": 1811584800,
+          "end_ts": 1811750400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 116,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_76",
+      "titan_id": 1,
+      "start_ts": 1811757600,
+      "end_ts": 1811923200,
+      "windows": [
+        {
+          "start_ts": 1811757600,
+          "end_ts": 1811923200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 117,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_77",
+      "titan_id": 8,
+      "start_ts": 1811930400,
+      "end_ts": 1812096000,
+      "windows": [
+        {
+          "start_ts": 1811930400,
+          "end_ts": 1812096000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 118,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_78",
+      "titan_id": 15,
+      "start_ts": 1812103200,
+      "end_ts": 1812268800,
+      "windows": [
+        {
+          "start_ts": 1812103200,
+          "end_ts": 1812268800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 119,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_79",
+      "titan_id": 2,
+      "start_ts": 1812276000,
+      "end_ts": 1812441600,
+      "windows": [
+        {
+          "start_ts": 1812276000,
+          "end_ts": 1812441600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 120,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_80",
+      "titan_id": 6,
+      "start_ts": 1812448800,
+      "end_ts": 1812614400,
+      "windows": [
+        {
+          "start_ts": 1812448800,
+          "end_ts": 1812614400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 121,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_81",
+      "titan_id": 10,
+      "start_ts": 1812621600,
+      "end_ts": 1812787200,
+      "windows": [
+        {
+          "start_ts": 1812621600,
+          "end_ts": 1812787200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 122,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_82",
+      "titan_id": 14,
+      "start_ts": 1812794400,
+      "end_ts": 1812960000,
+      "windows": [
+        {
+          "start_ts": 1812794400,
+          "end_ts": 1812960000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 123,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_83",
+      "titan_id": 1,
+      "start_ts": 1812967200,
+      "end_ts": 1813132800,
+      "windows": [
+        {
+          "start_ts": 1812967200,
+          "end_ts": 1813132800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 124,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_84",
+      "titan_id": 8,
+      "start_ts": 1813140000,
+      "end_ts": 1813305600,
+      "windows": [
+        {
+          "start_ts": 1813140000,
+          "end_ts": 1813305600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 125,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_85",
+      "titan_id": 15,
+      "start_ts": 1813312800,
+      "end_ts": 1813478400,
+      "windows": [
+        {
+          "start_ts": 1813312800,
+          "end_ts": 1813478400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 126,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_86",
+      "titan_id": 2,
+      "start_ts": 1813485600,
+      "end_ts": 1813651200,
+      "windows": [
+        {
+          "start_ts": 1813485600,
+          "end_ts": 1813651200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 127,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_87",
+      "titan_id": 6,
+      "start_ts": 1813658400,
+      "end_ts": 1813824000,
+      "windows": [
+        {
+          "start_ts": 1813658400,
+          "end_ts": 1813824000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 128,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_88",
+      "titan_id": 10,
+      "start_ts": 1813831200,
+      "end_ts": 1813996800,
+      "windows": [
+        {
+          "start_ts": 1813831200,
+          "end_ts": 1813996800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 129,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_89",
+      "titan_id": 14,
+      "start_ts": 1814004000,
+      "end_ts": 1814169600,
+      "windows": [
+        {
+          "start_ts": 1814004000,
+          "end_ts": 1814169600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 130,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_90",
+      "titan_id": 1,
+      "start_ts": 1814176800,
+      "end_ts": 1814342400,
+      "windows": [
+        {
+          "start_ts": 1814176800,
+          "end_ts": 1814342400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 131,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_91",
+      "titan_id": 8,
+      "start_ts": 1814349600,
+      "end_ts": 1814515200,
+      "windows": [
+        {
+          "start_ts": 1814349600,
+          "end_ts": 1814515200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 132,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_92",
+      "titan_id": 15,
+      "start_ts": 1814522400,
+      "end_ts": 1814688000,
+      "windows": [
+        {
+          "start_ts": 1814522400,
+          "end_ts": 1814688000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 133,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_93",
+      "titan_id": 2,
+      "start_ts": 1814695200,
+      "end_ts": 1814860800,
+      "windows": [
+        {
+          "start_ts": 1814695200,
+          "end_ts": 1814860800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 134,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_94",
+      "titan_id": 6,
+      "start_ts": 1814868000,
+      "end_ts": 1815033600,
+      "windows": [
+        {
+          "start_ts": 1814868000,
+          "end_ts": 1815033600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 135,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_95",
+      "titan_id": 10,
+      "start_ts": 1815040800,
+      "end_ts": 1815206400,
+      "windows": [
+        {
+          "start_ts": 1815040800,
+          "end_ts": 1815206400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 136,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_96",
+      "titan_id": 14,
+      "start_ts": 1815213600,
+      "end_ts": 1815379200,
+      "windows": [
+        {
+          "start_ts": 1815213600,
+          "end_ts": 1815379200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 137,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_97",
+      "titan_id": 1,
+      "start_ts": 1815386400,
+      "end_ts": 1815552000,
+      "windows": [
+        {
+          "start_ts": 1815386400,
+          "end_ts": 1815552000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 138,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_98",
+      "titan_id": 8,
+      "start_ts": 1815559200,
+      "end_ts": 1815724800,
+      "windows": [
+        {
+          "start_ts": 1815559200,
+          "end_ts": 1815724800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 139,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_99",
+      "titan_id": 15,
+      "start_ts": 1815732000,
+      "end_ts": 1815897600,
+      "windows": [
+        {
+          "start_ts": 1815732000,
+          "end_ts": 1815897600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 140,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_100",
+      "titan_id": 2,
+      "start_ts": 1815904800,
+      "end_ts": 1816070400,
+      "windows": [
+        {
+          "start_ts": 1815904800,
+          "end_ts": 1816070400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 141,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_101",
+      "titan_id": 6,
+      "start_ts": 1816077600,
+      "end_ts": 1816243200,
+      "windows": [
+        {
+          "start_ts": 1816077600,
+          "end_ts": 1816243200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 142,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_102",
+      "titan_id": 10,
+      "start_ts": 1816250400,
+      "end_ts": 1816416000,
+      "windows": [
+        {
+          "start_ts": 1816250400,
+          "end_ts": 1816416000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 143,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_103",
+      "titan_id": 14,
+      "start_ts": 1816423200,
+      "end_ts": 1816588800,
+      "windows": [
+        {
+          "start_ts": 1816423200,
+          "end_ts": 1816588800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 144,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_104",
+      "titan_id": 1,
+      "start_ts": 1816596000,
+      "end_ts": 1816761600,
+      "windows": [
+        {
+          "start_ts": 1816596000,
+          "end_ts": 1816761600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 145,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_105",
+      "titan_id": 8,
+      "start_ts": 1816768800,
+      "end_ts": 1816934400,
+      "windows": [
+        {
+          "start_ts": 1816768800,
+          "end_ts": 1816934400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 146,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_106",
+      "titan_id": 15,
+      "start_ts": 1816941600,
+      "end_ts": 1817107200,
+      "windows": [
+        {
+          "start_ts": 1816941600,
+          "end_ts": 1817107200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 147,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_107",
+      "titan_id": 2,
+      "start_ts": 1817114400,
+      "end_ts": 1817280000,
+      "windows": [
+        {
+          "start_ts": 1817114400,
+          "end_ts": 1817280000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 148,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_108",
+      "titan_id": 6,
+      "start_ts": 1817287200,
+      "end_ts": 1817452800,
+      "windows": [
+        {
+          "start_ts": 1817287200,
+          "end_ts": 1817452800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 149,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_109",
+      "titan_id": 10,
+      "start_ts": 1817460000,
+      "end_ts": 1817625600,
+      "windows": [
+        {
+          "start_ts": 1817460000,
+          "end_ts": 1817625600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 150,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_110",
+      "titan_id": 14,
+      "start_ts": 1817632800,
+      "end_ts": 1817798400,
+      "windows": [
+        {
+          "start_ts": 1817632800,
+          "end_ts": 1817798400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 151,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_111",
+      "titan_id": 1,
+      "start_ts": 1817805600,
+      "end_ts": 1817971200,
+      "windows": [
+        {
+          "start_ts": 1817805600,
+          "end_ts": 1817971200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 152,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_112",
+      "titan_id": 8,
+      "start_ts": 1817978400,
+      "end_ts": 1818144000,
+      "windows": [
+        {
+          "start_ts": 1817978400,
+          "end_ts": 1818144000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 153,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_113",
+      "titan_id": 15,
+      "start_ts": 1818151200,
+      "end_ts": 1818316800,
+      "windows": [
+        {
+          "start_ts": 1818151200,
+          "end_ts": 1818316800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 154,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_114",
+      "titan_id": 2,
+      "start_ts": 1818324000,
+      "end_ts": 1818489600,
+      "windows": [
+        {
+          "start_ts": 1818324000,
+          "end_ts": 1818489600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 155,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_115",
+      "titan_id": 6,
+      "start_ts": 1818496800,
+      "end_ts": 1818662400,
+      "windows": [
+        {
+          "start_ts": 1818496800,
+          "end_ts": 1818662400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 156,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_116",
+      "titan_id": 10,
+      "start_ts": 1818669600,
+      "end_ts": 1818835200,
+      "windows": [
+        {
+          "start_ts": 1818669600,
+          "end_ts": 1818835200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 157,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_117",
+      "titan_id": 14,
+      "start_ts": 1818842400,
+      "end_ts": 1819008000,
+      "windows": [
+        {
+          "start_ts": 1818842400,
+          "end_ts": 1819008000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 158,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_118",
+      "titan_id": 1,
+      "start_ts": 1819015200,
+      "end_ts": 1819180800,
+      "windows": [
+        {
+          "start_ts": 1819015200,
+          "end_ts": 1819180800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 159,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_119",
+      "titan_id": 8,
+      "start_ts": 1819188000,
+      "end_ts": 1819353600,
+      "windows": [
+        {
+          "start_ts": 1819188000,
+          "end_ts": 1819353600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 160,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_120",
+      "titan_id": 15,
+      "start_ts": 1819360800,
+      "end_ts": 1819526400,
+      "windows": [
+        {
+          "start_ts": 1819360800,
+          "end_ts": 1819526400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 161,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_121",
+      "titan_id": 2,
+      "start_ts": 1819533600,
+      "end_ts": 1819699200,
+      "windows": [
+        {
+          "start_ts": 1819533600,
+          "end_ts": 1819699200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 162,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_122",
+      "titan_id": 6,
+      "start_ts": 1819706400,
+      "end_ts": 1819872000,
+      "windows": [
+        {
+          "start_ts": 1819706400,
+          "end_ts": 1819872000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 163,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_123",
+      "titan_id": 10,
+      "start_ts": 1819879200,
+      "end_ts": 1820044800,
+      "windows": [
+        {
+          "start_ts": 1819879200,
+          "end_ts": 1820044800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 164,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_124",
+      "titan_id": 14,
+      "start_ts": 1820052000,
+      "end_ts": 1820217600,
+      "windows": [
+        {
+          "start_ts": 1820052000,
+          "end_ts": 1820217600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 165,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_125",
+      "titan_id": 1,
+      "start_ts": 1820224800,
+      "end_ts": 1820390400,
+      "windows": [
+        {
+          "start_ts": 1820224800,
+          "end_ts": 1820390400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 166,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_126",
+      "titan_id": 8,
+      "start_ts": 1820397600,
+      "end_ts": 1820563200,
+      "windows": [
+        {
+          "start_ts": 1820397600,
+          "end_ts": 1820563200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 167,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_127",
+      "titan_id": 15,
+      "start_ts": 1820570400,
+      "end_ts": 1820736000,
+      "windows": [
+        {
+          "start_ts": 1820570400,
+          "end_ts": 1820736000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 168,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_128",
+      "titan_id": 2,
+      "start_ts": 1820743200,
+      "end_ts": 1820908800,
+      "windows": [
+        {
+          "start_ts": 1820743200,
+          "end_ts": 1820908800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 169,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_129",
+      "titan_id": 6,
+      "start_ts": 1820916000,
+      "end_ts": 1821081600,
+      "windows": [
+        {
+          "start_ts": 1820916000,
+          "end_ts": 1821081600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 170,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_130",
+      "titan_id": 10,
+      "start_ts": 1821088800,
+      "end_ts": 1821254400,
+      "windows": [
+        {
+          "start_ts": 1821088800,
+          "end_ts": 1821254400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 171,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_131",
+      "titan_id": 14,
+      "start_ts": 1821261600,
+      "end_ts": 1821427200,
+      "windows": [
+        {
+          "start_ts": 1821261600,
+          "end_ts": 1821427200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 172,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_132",
+      "titan_id": 1,
+      "start_ts": 1821434400,
+      "end_ts": 1821600000,
+      "windows": [
+        {
+          "start_ts": 1821434400,
+          "end_ts": 1821600000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 173,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_133",
+      "titan_id": 8,
+      "start_ts": 1821607200,
+      "end_ts": 1821772800,
+      "windows": [
+        {
+          "start_ts": 1821607200,
+          "end_ts": 1821772800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 174,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_134",
+      "titan_id": 15,
+      "start_ts": 1821780000,
+      "end_ts": 1821945600,
+      "windows": [
+        {
+          "start_ts": 1821780000,
+          "end_ts": 1821945600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 175,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_135",
+      "titan_id": 2,
+      "start_ts": 1821952800,
+      "end_ts": 1822118400,
+      "windows": [
+        {
+          "start_ts": 1821952800,
+          "end_ts": 1822118400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 176,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_136",
+      "titan_id": 6,
+      "start_ts": 1822125600,
+      "end_ts": 1822291200,
+      "windows": [
+        {
+          "start_ts": 1822125600,
+          "end_ts": 1822291200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 177,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_137",
+      "titan_id": 10,
+      "start_ts": 1822298400,
+      "end_ts": 1822464000,
+      "windows": [
+        {
+          "start_ts": 1822298400,
+          "end_ts": 1822464000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 178,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_138",
+      "titan_id": 14,
+      "start_ts": 1822471200,
+      "end_ts": 1822636800,
+      "windows": [
+        {
+          "start_ts": 1822471200,
+          "end_ts": 1822636800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 179,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_139",
+      "titan_id": 1,
+      "start_ts": 1822644000,
+      "end_ts": 1822809600,
+      "windows": [
+        {
+          "start_ts": 1822644000,
+          "end_ts": 1822809600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 180,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_140",
+      "titan_id": 8,
+      "start_ts": 1822816800,
+      "end_ts": 1822982400,
+      "windows": [
+        {
+          "start_ts": 1822816800,
+          "end_ts": 1822982400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 181,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_141",
+      "titan_id": 15,
+      "start_ts": 1822989600,
+      "end_ts": 1823155200,
+      "windows": [
+        {
+          "start_ts": 1822989600,
+          "end_ts": 1823155200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 182,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_142",
+      "titan_id": 2,
+      "start_ts": 1823162400,
+      "end_ts": 1823328000,
+      "windows": [
+        {
+          "start_ts": 1823162400,
+          "end_ts": 1823328000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 183,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_143",
+      "titan_id": 6,
+      "start_ts": 1823335200,
+      "end_ts": 1823500800,
+      "windows": [
+        {
+          "start_ts": 1823335200,
+          "end_ts": 1823500800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 184,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_144",
+      "titan_id": 10,
+      "start_ts": 1823508000,
+      "end_ts": 1823673600,
+      "windows": [
+        {
+          "start_ts": 1823508000,
+          "end_ts": 1823673600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 185,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_145",
+      "titan_id": 14,
+      "start_ts": 1823680800,
+      "end_ts": 1823846400,
+      "windows": [
+        {
+          "start_ts": 1823680800,
+          "end_ts": 1823846400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 186,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_146",
+      "titan_id": 1,
+      "start_ts": 1823853600,
+      "end_ts": 1824019200,
+      "windows": [
+        {
+          "start_ts": 1823853600,
+          "end_ts": 1824019200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 187,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_147",
+      "titan_id": 8,
+      "start_ts": 1824026400,
+      "end_ts": 1824192000,
+      "windows": [
+        {
+          "start_ts": 1824026400,
+          "end_ts": 1824192000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 188,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_148",
+      "titan_id": 15,
+      "start_ts": 1824199200,
+      "end_ts": 1824364800,
+      "windows": [
+        {
+          "start_ts": 1824199200,
+          "end_ts": 1824364800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 189,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_149",
+      "titan_id": 2,
+      "start_ts": 1824372000,
+      "end_ts": 1824537600,
+      "windows": [
+        {
+          "start_ts": 1824372000,
+          "end_ts": 1824537600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 190,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_150",
+      "titan_id": 6,
+      "start_ts": 1824544800,
+      "end_ts": 1824710400,
+      "windows": [
+        {
+          "start_ts": 1824544800,
+          "end_ts": 1824710400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 191,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_151",
+      "titan_id": 10,
+      "start_ts": 1824717600,
+      "end_ts": 1824883200,
+      "windows": [
+        {
+          "start_ts": 1824717600,
+          "end_ts": 1824883200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 192,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_152",
+      "titan_id": 14,
+      "start_ts": 1824890400,
+      "end_ts": 1825059600,
+      "windows": [
+        {
+          "start_ts": 1824890400,
+          "end_ts": 1825059600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 193,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_153",
+      "titan_id": 1,
+      "start_ts": 1825066800,
+      "end_ts": 1825232400,
+      "windows": [
+        {
+          "start_ts": 1825066800,
+          "end_ts": 1825232400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 194,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_154",
+      "titan_id": 8,
+      "start_ts": 1825239600,
+      "end_ts": 1825405200,
+      "windows": [
+        {
+          "start_ts": 1825239600,
+          "end_ts": 1825405200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 195,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_155",
+      "titan_id": 15,
+      "start_ts": 1825412400,
+      "end_ts": 1825578000,
+      "windows": [
+        {
+          "start_ts": 1825412400,
+          "end_ts": 1825578000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 196,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_156",
+      "titan_id": 2,
+      "start_ts": 1825585200,
+      "end_ts": 1825750800,
+      "windows": [
+        {
+          "start_ts": 1825585200,
+          "end_ts": 1825750800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 197,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_157",
+      "titan_id": 6,
+      "start_ts": 1825758000,
+      "end_ts": 1825923600,
+      "windows": [
+        {
+          "start_ts": 1825758000,
+          "end_ts": 1825923600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 198,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_158",
+      "titan_id": 10,
+      "start_ts": 1825930800,
+      "end_ts": 1826096400,
+      "windows": [
+        {
+          "start_ts": 1825930800,
+          "end_ts": 1826096400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 199,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_159",
+      "titan_id": 14,
+      "start_ts": 1826103600,
+      "end_ts": 1826269200,
+      "windows": [
+        {
+          "start_ts": 1826103600,
+          "end_ts": 1826269200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 200,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_160",
+      "titan_id": 1,
+      "start_ts": 1826276400,
+      "end_ts": 1826442000,
+      "windows": [
+        {
+          "start_ts": 1826276400,
+          "end_ts": 1826442000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 201,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_161",
+      "titan_id": 8,
+      "start_ts": 1826449200,
+      "end_ts": 1826614800,
+      "windows": [
+        {
+          "start_ts": 1826449200,
+          "end_ts": 1826614800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 202,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_162",
+      "titan_id": 15,
+      "start_ts": 1826622000,
+      "end_ts": 1826787600,
+      "windows": [
+        {
+          "start_ts": 1826622000,
+          "end_ts": 1826787600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 203,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_163",
+      "titan_id": 2,
+      "start_ts": 1826794800,
+      "end_ts": 1826960400,
+      "windows": [
+        {
+          "start_ts": 1826794800,
+          "end_ts": 1826960400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 204,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_164",
+      "titan_id": 6,
+      "start_ts": 1826967600,
+      "end_ts": 1827133200,
+      "windows": [
+        {
+          "start_ts": 1826967600,
+          "end_ts": 1827133200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 205,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_165",
+      "titan_id": 10,
+      "start_ts": 1827140400,
+      "end_ts": 1827306000,
+      "windows": [
+        {
+          "start_ts": 1827140400,
+          "end_ts": 1827306000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 206,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_166",
+      "titan_id": 14,
+      "start_ts": 1827313200,
+      "end_ts": 1827478800,
+      "windows": [
+        {
+          "start_ts": 1827313200,
+          "end_ts": 1827478800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 207,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_167",
+      "titan_id": 1,
+      "start_ts": 1827486000,
+      "end_ts": 1827651600,
+      "windows": [
+        {
+          "start_ts": 1827486000,
+          "end_ts": 1827651600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 208,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_168",
+      "titan_id": 8,
+      "start_ts": 1827658800,
+      "end_ts": 1827824400,
+      "windows": [
+        {
+          "start_ts": 1827658800,
+          "end_ts": 1827824400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 209,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_169",
+      "titan_id": 15,
+      "start_ts": 1827831600,
+      "end_ts": 1827997200,
+      "windows": [
+        {
+          "start_ts": 1827831600,
+          "end_ts": 1827997200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 210,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_170",
+      "titan_id": 2,
+      "start_ts": 1828004400,
+      "end_ts": 1828170000,
+      "windows": [
+        {
+          "start_ts": 1828004400,
+          "end_ts": 1828170000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 211,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_171",
+      "titan_id": 6,
+      "start_ts": 1828177200,
+      "end_ts": 1828342800,
+      "windows": [
+        {
+          "start_ts": 1828177200,
+          "end_ts": 1828342800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 212,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_172",
+      "titan_id": 10,
+      "start_ts": 1828350000,
+      "end_ts": 1828515600,
+      "windows": [
+        {
+          "start_ts": 1828350000,
+          "end_ts": 1828515600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 213,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_173",
+      "titan_id": 14,
+      "start_ts": 1828522800,
+      "end_ts": 1828688400,
+      "windows": [
+        {
+          "start_ts": 1828522800,
+          "end_ts": 1828688400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 214,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_174",
+      "titan_id": 1,
+      "start_ts": 1828695600,
+      "end_ts": 1828861200,
+      "windows": [
+        {
+          "start_ts": 1828695600,
+          "end_ts": 1828861200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 215,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_175",
+      "titan_id": 8,
+      "start_ts": 1828868400,
+      "end_ts": 1829034000,
+      "windows": [
+        {
+          "start_ts": 1828868400,
+          "end_ts": 1829034000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 216,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_176",
+      "titan_id": 15,
+      "start_ts": 1829041200,
+      "end_ts": 1829206800,
+      "windows": [
+        {
+          "start_ts": 1829041200,
+          "end_ts": 1829206800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
+      }
+    },
+    {
+      "id": 217,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_177",
+      "titan_id": 2,
+      "start_ts": 1829214000,
+      "end_ts": 1829379600,
+      "windows": [
+        {
+          "start_ts": 1829214000,
+          "end_ts": 1829379600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 2
+      }
+    },
+    {
+      "id": 218,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_178",
+      "titan_id": 6,
+      "start_ts": 1829386800,
+      "end_ts": 1829552400,
+      "windows": [
+        {
+          "start_ts": 1829386800,
+          "end_ts": 1829552400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 6
+      }
+    },
+    {
+      "id": 219,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_179",
+      "titan_id": 10,
+      "start_ts": 1829559600,
+      "end_ts": 1829725200,
+      "windows": [
+        {
+          "start_ts": 1829559600,
+          "end_ts": 1829725200
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 10
+      }
+    },
+    {
+      "id": 220,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_180",
+      "titan_id": 14,
+      "start_ts": 1829732400,
+      "end_ts": 1829898000,
+      "windows": [
+        {
+          "start_ts": 1829732400,
+          "end_ts": 1829898000
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 14
+      }
+    },
+    {
+      "id": 221,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_181",
+      "titan_id": 1,
+      "start_ts": 1829905200,
+      "end_ts": 1830070800,
+      "windows": [
+        {
+          "start_ts": 1829905200,
+          "end_ts": 1830070800
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 1
+      }
+    },
+    {
+      "id": 222,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_182",
+      "titan_id": 8,
+      "start_ts": 1830078000,
+      "end_ts": 1830243600,
+      "windows": [
+        {
+          "start_ts": 1830078000,
+          "end_ts": 1830243600
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 8
+      }
+    },
+    {
+      "id": 223,
+      "enabled": true,
+      "unlock_system_id": "2027_Titans_event_183",
+      "titan_id": 15,
+      "start_ts": 1830250800,
+      "end_ts": 1830416400,
+      "windows": [
+        {
+          "start_ts": 1830250800,
+          "end_ts": 1830416400
+        }
+      ],
+      "tier_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "team_size": 6,
+      "type": "single",
+      "attempts": {
+        "raw": "limit 2 refresh every 24h after 2026-09-24 10:00:00",
+        "limit": 2,
+        "refresh_seconds": 86400,
+        "after_ts": 1790244000
+      },
+      "battle_duration_seconds": 270,
+      "defeat_reward_multiplier": 1.5,
+      "boosters": {
+        "common_pool_id": 100,
+        "titan_pool_id": 15
       }
     }
   ]
