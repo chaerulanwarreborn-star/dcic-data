@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T13:11:21.214840Z",
+  "generated_at": "2026-12-10T10:16:02.470836Z",
   "source_file": "game_config.json",
   "localization_file": "the-void/localization/dragon_city_localization_baseline_en.json",
   "display_text_source": "localization",
@@ -143857,6 +143857,21 @@
         ],
         "event_items": [
           {
+            "id": 619,
+            "chest_id": 619,
+            "source_chest_id": 619,
+            "kind": "chest",
+            "asset_kind": "chest",
+            "name": "Winteride Sticker Pack chest",
+            "description": "This chest contains a sticker pack for the Wintertide Set !",
+            "img_name": "chest_stickerpack_wintertide",
+            "source_chest_img_name": "chest_stickerpack_wintertide",
+            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+            "localization_name_key": "tid_chest_name_sticker_wintertide_pack",
+            "localization_description_key": "tid_chest_description_sticker_wintertide_pack",
+            "tile_count": 6
+          },
+          {
             "id": 20011,
             "chest_id": 20011,
             "source_chest_id": 20011,
@@ -144753,29 +144768,29 @@
           "wall": "V",
           "rewards": [
             {
-              "id": 6704,
-              "chest_id": 6704,
-              "source_chest_id": 6704,
+              "id": 619,
+              "chest_id": 619,
+              "source_chest_id": 619,
               "kind": "chest",
               "asset_kind": "chest",
-              "name": "Bamboo Chest",
-              "img_name": "100_bamboo_chest",
-              "source_chest_img_name": "100_bamboo_chest",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_100_bamboo_chest@2x.png",
-              "summary_classification": "excluded_generic_chest"
+              "name": "Winteride Sticker Pack chest",
+              "img_name": "chest_stickerpack_wintertide",
+              "source_chest_img_name": "chest_stickerpack_wintertide",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+              "summary_classification": "event_item"
             }
           ],
           "reward": {
-            "id": 6704,
-            "chest_id": 6704,
-            "source_chest_id": 6704,
+            "id": 619,
+            "chest_id": 619,
+            "source_chest_id": 619,
             "kind": "chest",
             "asset_kind": "chest",
-            "name": "Bamboo Chest",
-            "img_name": "100_bamboo_chest",
-            "source_chest_img_name": "100_bamboo_chest",
-            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_100_bamboo_chest@2x.png",
-            "summary_classification": "excluded_generic_chest"
+            "name": "Winteride Sticker Pack chest",
+            "img_name": "chest_stickerpack_wintertide",
+            "source_chest_img_name": "chest_stickerpack_wintertide",
+            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+            "summary_classification": "event_item"
           }
         },
         {
@@ -145975,29 +145990,29 @@
           "wall": "H+V",
           "rewards": [
             {
-              "id": 6705,
-              "chest_id": 6705,
-              "source_chest_id": 6705,
+              "id": 619,
+              "chest_id": 619,
+              "source_chest_id": 619,
               "kind": "chest",
               "asset_kind": "chest",
-              "name": "Wood Chest",
-              "img_name": "101_wood_chest",
-              "source_chest_img_name": "101_wood_chest",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_101_wood_chest@2x.png",
-              "summary_classification": "excluded_generic_chest"
+              "name": "Winteride Sticker Pack chest",
+              "img_name": "chest_stickerpack_wintertide",
+              "source_chest_img_name": "chest_stickerpack_wintertide",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+              "summary_classification": "event_item"
             }
           ],
           "reward": {
-            "id": 6705,
-            "chest_id": 6705,
-            "source_chest_id": 6705,
+            "id": 619,
+            "chest_id": 619,
+            "source_chest_id": 619,
             "kind": "chest",
             "asset_kind": "chest",
-            "name": "Wood Chest",
-            "img_name": "101_wood_chest",
-            "source_chest_img_name": "101_wood_chest",
-            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_101_wood_chest@2x.png",
-            "summary_classification": "excluded_generic_chest"
+            "name": "Winteride Sticker Pack chest",
+            "img_name": "chest_stickerpack_wintertide",
+            "source_chest_img_name": "chest_stickerpack_wintertide",
+            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+            "summary_classification": "event_item"
           }
         },
         {
@@ -147498,29 +147513,29 @@
           "wall": "H+V",
           "rewards": [
             {
-              "id": 6705,
-              "chest_id": 6705,
-              "source_chest_id": 6705,
+              "id": 619,
+              "chest_id": 619,
+              "source_chest_id": 619,
               "kind": "chest",
               "asset_kind": "chest",
-              "name": "Wood Chest",
-              "img_name": "101_wood_chest",
-              "source_chest_img_name": "101_wood_chest",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_101_wood_chest@2x.png",
-              "summary_classification": "excluded_generic_chest"
+              "name": "Winteride Sticker Pack chest",
+              "img_name": "chest_stickerpack_wintertide",
+              "source_chest_img_name": "chest_stickerpack_wintertide",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+              "summary_classification": "event_item"
             }
           ],
           "reward": {
-            "id": 6705,
-            "chest_id": 6705,
-            "source_chest_id": 6705,
+            "id": 619,
+            "chest_id": 619,
+            "source_chest_id": 619,
             "kind": "chest",
             "asset_kind": "chest",
-            "name": "Wood Chest",
-            "img_name": "101_wood_chest",
-            "source_chest_img_name": "101_wood_chest",
-            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_101_wood_chest@2x.png",
-            "summary_classification": "excluded_generic_chest"
+            "name": "Winteride Sticker Pack chest",
+            "img_name": "chest_stickerpack_wintertide",
+            "source_chest_img_name": "chest_stickerpack_wintertide",
+            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+            "summary_classification": "event_item"
           }
         },
         {
@@ -149131,29 +149146,29 @@
           "wall": "H",
           "rewards": [
             {
-              "id": 6706,
-              "chest_id": 6706,
-              "source_chest_id": 6706,
+              "id": 619,
+              "chest_id": 619,
+              "source_chest_id": 619,
               "kind": "chest",
               "asset_kind": "chest",
-              "name": "Bronze Chest",
-              "img_name": "102_bronze_chest",
-              "source_chest_img_name": "102_bronze_chest",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_102_bronze_chest@2x.png",
-              "summary_classification": "excluded_generic_chest"
+              "name": "Winteride Sticker Pack chest",
+              "img_name": "chest_stickerpack_wintertide",
+              "source_chest_img_name": "chest_stickerpack_wintertide",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+              "summary_classification": "event_item"
             }
           ],
           "reward": {
-            "id": 6706,
-            "chest_id": 6706,
-            "source_chest_id": 6706,
+            "id": 619,
+            "chest_id": 619,
+            "source_chest_id": 619,
             "kind": "chest",
             "asset_kind": "chest",
-            "name": "Bronze Chest",
-            "img_name": "102_bronze_chest",
-            "source_chest_img_name": "102_bronze_chest",
-            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_102_bronze_chest@2x.png",
-            "summary_classification": "excluded_generic_chest"
+            "name": "Winteride Sticker Pack chest",
+            "img_name": "chest_stickerpack_wintertide",
+            "source_chest_img_name": "chest_stickerpack_wintertide",
+            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+            "summary_classification": "event_item"
           }
         },
         {
@@ -150074,29 +150089,29 @@
           "wall": "H",
           "rewards": [
             {
-              "id": 6707,
-              "chest_id": 6707,
-              "source_chest_id": 6707,
+              "id": 619,
+              "chest_id": 619,
+              "source_chest_id": 619,
               "kind": "chest",
               "asset_kind": "chest",
-              "name": "Silver Chest",
-              "img_name": "103_silver_chest",
-              "source_chest_img_name": "103_silver_chest",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_103_silver_chest@2x.png",
-              "summary_classification": "excluded_generic_chest"
+              "name": "Winteride Sticker Pack chest",
+              "img_name": "chest_stickerpack_wintertide",
+              "source_chest_img_name": "chest_stickerpack_wintertide",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+              "summary_classification": "event_item"
             }
           ],
           "reward": {
-            "id": 6707,
-            "chest_id": 6707,
-            "source_chest_id": 6707,
+            "id": 619,
+            "chest_id": 619,
+            "source_chest_id": 619,
             "kind": "chest",
             "asset_kind": "chest",
-            "name": "Silver Chest",
-            "img_name": "103_silver_chest",
-            "source_chest_img_name": "103_silver_chest",
-            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_103_silver_chest@2x.png",
-            "summary_classification": "excluded_generic_chest"
+            "name": "Winteride Sticker Pack chest",
+            "img_name": "chest_stickerpack_wintertide",
+            "source_chest_img_name": "chest_stickerpack_wintertide",
+            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+            "summary_classification": "event_item"
           }
         },
         {
@@ -152481,29 +152496,29 @@
           "wall": "H+V",
           "rewards": [
             {
-              "id": 6708,
-              "chest_id": 6708,
-              "source_chest_id": 6708,
+              "id": 619,
+              "chest_id": 619,
+              "source_chest_id": 619,
               "kind": "chest",
               "asset_kind": "chest",
-              "name": "Gold Chest",
-              "img_name": "104_gold_chest",
-              "source_chest_img_name": "104_gold_chest",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_104_gold_chest@2x.png",
-              "summary_classification": "excluded_generic_chest"
+              "name": "Winteride Sticker Pack chest",
+              "img_name": "chest_stickerpack_wintertide",
+              "source_chest_img_name": "chest_stickerpack_wintertide",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+              "summary_classification": "event_item"
             }
           ],
           "reward": {
-            "id": 6708,
-            "chest_id": 6708,
-            "source_chest_id": 6708,
+            "id": 619,
+            "chest_id": 619,
+            "source_chest_id": 619,
             "kind": "chest",
             "asset_kind": "chest",
-            "name": "Gold Chest",
-            "img_name": "104_gold_chest",
-            "source_chest_img_name": "104_gold_chest",
-            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_104_gold_chest@2x.png",
-            "summary_classification": "excluded_generic_chest"
+            "name": "Winteride Sticker Pack chest",
+            "img_name": "chest_stickerpack_wintertide",
+            "source_chest_img_name": "chest_stickerpack_wintertide",
+            "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_stickerpack_wintertide@2x.png",
+            "summary_classification": "event_item"
           }
         },
         {

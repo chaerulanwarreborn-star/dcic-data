@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T13:11:59Z",
-  "count": 2386,
+  "generated_at": "2026-12-10T10:16:35Z",
+  "count": 2391,
   "resources": [
     {
       "key": "album14.sticker.*",
@@ -11329,6 +11329,27 @@
       "family": "gem_sink_pass"
     },
     {
+      "key": "gem_sink_pass_points.20270107",
+      "name": "gem_sink_pass_points.20270107",
+      "type": "currency",
+      "image_url": "",
+      "family": "gem_sink_pass"
+    },
+    {
+      "key": "gem_sink_pass_points.20270114",
+      "name": "gem_sink_pass_points.20270114",
+      "type": "currency",
+      "image_url": "",
+      "family": "gem_sink_pass"
+    },
+    {
+      "key": "gem_sink_pass_points.20270121",
+      "name": "gem_sink_pass_points.20270121",
+      "type": "currency",
+      "image_url": "",
+      "family": "gem_sink_pass"
+    },
+    {
       "key": "genesis_pass_points.*",
       "name": "genesis_pass_points.*",
       "type": "currency",
@@ -16593,6 +16614,13 @@
       "family": "titan_draft_extra_card_token"
     },
     {
+      "key": "titan_draft_extra_card_token.s2",
+      "name": "titan_draft_extra_card_token.s2",
+      "type": "currency",
+      "image_url": "",
+      "family": "titan_draft_extra_card_token"
+    },
+    {
       "key": "titan_pass_points.*",
       "name": "titan_pass_points.*",
       "type": "currency",
@@ -16602,6 +16630,13 @@
     {
       "key": "titan_pass_points.20261214",
       "name": "titan_pass_points.20261214",
+      "type": "currency",
+      "image_url": "",
+      "family": "titan_pass"
+    },
+    {
+      "key": "titan_pass_points.20261230",
+      "name": "titan_pass_points.20261230",
       "type": "currency",
       "image_url": "",
       "family": "titan_pass"

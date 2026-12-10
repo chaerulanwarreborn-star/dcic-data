@@ -1,12 +1,12 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-09T13:11:17.204342Z",
+  "generated_at": "2026-12-10T10:15:57.678002Z",
   "source_file": "side_events_config.json",
   "archive_enabled": false,
   "data_scope": "all_passes_present_in_side_events_source",
-  "pass_count": 127,
+  "pass_count": 130,
   "divine_pass_count": 95,
-  "progression_pass_count": 32,
+  "progression_pass_count": 35,
   "passes": [
     {
       "key": "divine_pass:3",
@@ -612037,7 +612037,7 @@
                 ],
                 "reward": {
                   "reward_id": 404003,
-                  "name": "Gacha Event 20260730",
+                  "name": "Gacha Event 20261224",
                   "amount": 100,
                   "kind": "resource",
                   "image_url": "",
@@ -612048,15 +612048,15 @@
                       "kind": "resource",
                       "type": "resource",
                       "resource": "resource",
-                      "key": "gacha_event.20260730",
-                      "name": "Gacha Event 20260730",
+                      "key": "gacha_event.20261224",
+                      "name": "Gacha Event 20261224",
                       "amount": 100,
                       "image_url": ""
                     }
                   ],
                   "raw": [
                     {
-                      "gacha_event.20260730": 100
+                      "gacha_event.20261224": 100
                     }
                   ]
                 },
@@ -612126,7 +612126,7 @@
                 ],
                 "reward": {
                   "reward_id": 404008,
-                  "name": "Gacha Event 20260730",
+                  "name": "Gacha Event 20261224",
                   "amount": 100,
                   "kind": "resource",
                   "image_url": "",
@@ -612137,15 +612137,15 @@
                       "kind": "resource",
                       "type": "resource",
                       "resource": "resource",
-                      "key": "gacha_event.20260730",
-                      "name": "Gacha Event 20260730",
+                      "key": "gacha_event.20261224",
+                      "name": "Gacha Event 20261224",
                       "amount": 100,
                       "image_url": ""
                     }
                   ],
                   "raw": [
                     {
-                      "gacha_event.20260730": 100
+                      "gacha_event.20261224": 100
                     }
                   ]
                 },
@@ -612920,7 +612920,7 @@
                 ],
                 "reward": {
                   "reward_id": 404054,
-                  "name": "Gacha Event 20260730",
+                  "name": "Gacha Event 20261224",
                   "amount": 300,
                   "kind": "resource",
                   "image_url": "",
@@ -612931,15 +612931,15 @@
                       "kind": "resource",
                       "type": "resource",
                       "resource": "resource",
-                      "key": "gacha_event.20260730",
-                      "name": "Gacha Event 20260730",
+                      "key": "gacha_event.20261224",
+                      "name": "Gacha Event 20261224",
                       "amount": 300,
                       "image_url": ""
                     }
                   ],
                   "raw": [
                     {
-                      "gacha_event.20260730": 300
+                      "gacha_event.20261224": 300
                     }
                   ]
                 },
@@ -613060,7 +613060,7 @@
                 ],
                 "reward": {
                   "reward_id": 404002,
-                  "name": "Gacha Event 20260730",
+                  "name": "Gacha Event 20261224",
                   "amount": 25,
                   "kind": "resource",
                   "image_url": "",
@@ -613071,15 +613071,15 @@
                       "kind": "resource",
                       "type": "resource",
                       "resource": "resource",
-                      "key": "gacha_event.20260730",
-                      "name": "Gacha Event 20260730",
+                      "key": "gacha_event.20261224",
+                      "name": "Gacha Event 20261224",
                       "amount": 25,
                       "image_url": ""
                     }
                   ],
                   "raw": [
                     {
-                      "gacha_event.20260730": 25
+                      "gacha_event.20261224": 25
                     }
                   ]
                 },
@@ -613214,7 +613214,7 @@
                 ],
                 "reward": {
                   "reward_id": 404009,
-                  "name": "Gacha Event 20260730",
+                  "name": "Gacha Event 20261224",
                   "amount": 50,
                   "kind": "resource",
                   "image_url": "",
@@ -613225,15 +613225,15 @@
                       "kind": "resource",
                       "type": "resource",
                       "resource": "resource",
-                      "key": "gacha_event.20260730",
-                      "name": "Gacha Event 20260730",
+                      "key": "gacha_event.20261224",
+                      "name": "Gacha Event 20261224",
                       "amount": 50,
                       "image_url": ""
                     }
                   ],
                   "raw": [
                     {
-                      "gacha_event.20260730": 50
+                      "gacha_event.20261224": 50
                     }
                   ]
                 },
@@ -613467,7 +613467,7 @@
                 ],
                 "reward": {
                   "reward_id": 404020,
-                  "name": "Gacha Event 20260730",
+                  "name": "Gacha Event 20261224",
                   "amount": 75,
                   "kind": "resource",
                   "image_url": "",
@@ -613478,15 +613478,15 @@
                       "kind": "resource",
                       "type": "resource",
                       "resource": "resource",
-                      "key": "gacha_event.20260730",
-                      "name": "Gacha Event 20260730",
+                      "key": "gacha_event.20261224",
+                      "name": "Gacha Event 20261224",
                       "amount": 75,
                       "image_url": ""
                     }
                   ],
                   "raw": [
                     {
-                      "gacha_event.20260730": 75
+                      "gacha_event.20261224": 75
                     }
                   ]
                 },
@@ -613720,7 +613720,7 @@
                 ],
                 "reward": {
                   "reward_id": 404031,
-                  "name": "Gacha Event 20260730",
+                  "name": "Gacha Event 20261224",
                   "amount": 100,
                   "kind": "resource",
                   "image_url": "",
@@ -613731,15 +613731,15 @@
                       "kind": "resource",
                       "type": "resource",
                       "resource": "resource",
-                      "key": "gacha_event.20260730",
-                      "name": "Gacha Event 20260730",
+                      "key": "gacha_event.20261224",
+                      "name": "Gacha Event 20261224",
                       "amount": 100,
                       "image_url": ""
                     }
                   ],
                   "raw": [
                     {
-                      "gacha_event.20260730": 100
+                      "gacha_event.20261224": 100
                     }
                   ]
                 },
@@ -614254,7 +614254,7 @@
                 ],
                 "reward": {
                   "reward_id": 404057,
-                  "name": "Gacha Event 20260730",
+                  "name": "Gacha Event 20261224",
                   "amount": 150,
                   "kind": "resource",
                   "image_url": "",
@@ -614265,15 +614265,15 @@
                       "kind": "resource",
                       "type": "resource",
                       "resource": "resource",
-                      "key": "gacha_event.20260730",
-                      "name": "Gacha Event 20260730",
+                      "key": "gacha_event.20261224",
+                      "name": "Gacha Event 20261224",
                       "amount": 150,
                       "image_url": ""
                     }
                   ],
                   "raw": [
                     {
-                      "gacha_event.20260730": 150
+                      "gacha_event.20261224": 150
                     }
                   ]
                 },
@@ -625523,7 +625523,7 @@
                 "reward": {
                   "reward_id": 417018,
                   "name": "Legendary Treasure Key",
-                  "amount": 10,
+                  "amount": 5,
                   "kind": "resource",
                   "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
                   "popup": {},
@@ -625535,7 +625535,7 @@
                       "resource": "treasure_key",
                       "key": "permanent_gacha.legendary",
                       "name": "Legendary Treasure Key",
-                      "amount": 10,
+                      "amount": 5,
                       "subtype": "legendary",
                       "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
                       "image_candidates": [
@@ -625545,7 +625545,7 @@
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.legendary": 10
+                      "permanent_gacha.legendary": 5
                     }
                   ]
                 },
@@ -626719,6 +626719,3453 @@
         81
       ],
       "player_segmentation_type": "dynamic"
+    },
+    {
+      "key": "progression_pass:420",
+      "id": 420,
+      "type": "progression_pass",
+      "variant": "gem_sink_pass",
+      "type_label": "Progression Pass",
+      "title": "GEMS PASS",
+      "subtitle": "",
+      "start_ts": 1799319600,
+      "end_ts": 1799924400,
+      "start_iso": "2027-01-07T11:00:00Z",
+      "end_iso": "2027-01-14T11:00:00Z",
+      "details": "/p/progression-pass.html?id=420",
+      "source_section": "progression_milestones.progression_milestones",
+      "unlock_system_availability": "gem_sink_pass.20270107",
+      "featured_dragons": [],
+      "featured_dragon_count": 0,
+      "featured_reward": null,
+      "progression": {
+        "lanes": [
+          {
+            "id": 420002,
+            "key": "platinum",
+            "name": "Platinum Lane",
+            "currency": "gem_sink_pass_points.20270107",
+            "unlock_system_availability": "gem_sink_pass.20270107_platinum",
+            "goals": [
+              {
+                "order": 1,
+                "id": 420002,
+                "points": 20,
+                "requirements": [
+                  {
+                    "id": 420002,
+                    "type": "EARN_CURRENCY",
+                    "amount": 20,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420002,
+                  "name": "tid_chest_name_11988",
+                  "amount": 1,
+                  "kind": "chest",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_571_chest_jewelemgemstatue@2x.png",
+                  "popup": {
+                    "kind": "chest",
+                    "id": 11988,
+                    "type": "generic"
+                  },
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "chest",
+                      "type": "chest",
+                      "asset_kind": "chest",
+                      "id": 11988,
+                      "chest_id": 11988,
+                      "source_chest_id": 11988,
+                      "source_chest_img_name": "",
+                      "img_name": "",
+                      "chest_type": "generic",
+                      "chest_key": "generic:11988",
+                      "detail_file": "generic/20.json",
+                      "name": "tid_chest_name_11988",
+                      "amount": 1,
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_571_chest_jewelemgemstatue@2x.png",
+                      "image_candidates": [
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_571_chest_jewelemgemstatue@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_571_chest_jewelemgemstatue@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/571_chest_jewelemgemstatue@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/571_chest_jewelemgemstatue.png",
+                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+                      ],
+                      "popup": {
+                        "kind": "chest",
+                        "id": 11988,
+                        "type": "generic"
+                      }
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "chest": 11988
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 2,
+                "id": 420005,
+                "points": 40,
+                "requirements": [
+                  {
+                    "id": 420005,
+                    "type": "EARN_CURRENCY",
+                    "amount": 40,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420005,
+                  "name": "Gems",
+                  "amount": 50,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 50,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 50
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 3,
+                "id": 420014,
+                "points": 90,
+                "requirements": [
+                  {
+                    "id": 420014,
+                    "type": "EARN_CURRENCY",
+                    "amount": 90,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420014,
+                  "name": "Gems Chest",
+                  "amount": 1,
+                  "kind": "chest",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_251_chest_gems_b@2x.png",
+                  "popup": {
+                    "kind": "chest",
+                    "id": 19989,
+                    "type": "generic"
+                  },
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "chest",
+                      "type": "chest",
+                      "asset_kind": "chest",
+                      "id": 19989,
+                      "chest_id": 19989,
+                      "source_chest_id": 19989,
+                      "source_chest_img_name": "",
+                      "img_name": "",
+                      "chest_type": "generic",
+                      "chest_key": "generic:19989",
+                      "detail_file": "generic/21.json",
+                      "name": "Gems Chest",
+                      "amount": 1,
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_251_chest_gems_b@2x.png",
+                      "image_candidates": [
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_251_chest_gems_b@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_251_chest_gems_b@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/251_chest_gems_b@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/251_chest_gems_b.png",
+                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+                      ],
+                      "popup": {
+                        "kind": "chest",
+                        "id": 19989,
+                        "type": "generic"
+                      }
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "chest": 19989
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 420001,
+            "key": "golden",
+            "name": "Golden Lane",
+            "currency": "gem_sink_pass_points.20270107",
+            "unlock_system_availability": "gem_sink_pass.20270107_golden",
+            "goals": [
+              {
+                "order": 1,
+                "id": 420001,
+                "points": 10,
+                "requirements": [
+                  {
+                    "id": 420001,
+                    "type": "EARN_CURRENCY",
+                    "amount": 10,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420001,
+                  "name": "Gems",
+                  "amount": 25,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 25,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 25
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 2,
+                "id": 420004,
+                "points": 30,
+                "requirements": [
+                  {
+                    "id": 420004,
+                    "type": "EARN_CURRENCY",
+                    "amount": 30,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420004,
+                  "name": "Gems",
+                  "amount": 10,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 10,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 10
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 3,
+                "id": 420007,
+                "points": 50,
+                "requirements": [
+                  {
+                    "id": 420007,
+                    "type": "EARN_CURRENCY",
+                    "amount": 50,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420007,
+                  "name": "Gems",
+                  "amount": 10,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 10,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 10
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 4,
+                "id": 420009,
+                "points": 60,
+                "requirements": [
+                  {
+                    "id": 420009,
+                    "type": "EARN_CURRENCY",
+                    "amount": 60,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420009,
+                  "name": "Gems",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 20,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 5,
+                "id": 420011,
+                "points": 70,
+                "requirements": [
+                  {
+                    "id": 420011,
+                    "type": "EARN_CURRENCY",
+                    "amount": 70,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420011,
+                  "name": "Gems",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 20,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 6,
+                "id": 420013,
+                "points": 80,
+                "requirements": [
+                  {
+                    "id": 420013,
+                    "type": "EARN_CURRENCY",
+                    "amount": 80,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420013,
+                  "name": "Gems",
+                  "amount": 25,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 25,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 25
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 7,
+                "id": 420016,
+                "points": 100,
+                "requirements": [
+                  {
+                    "id": 420016,
+                    "type": "EARN_CURRENCY",
+                    "amount": 100,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420016,
+                  "name": "Gems",
+                  "amount": 50,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 50,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 50
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 420000,
+            "key": "free",
+            "name": "Free",
+            "currency": "gem_sink_pass_points.20270107",
+            "unlock_system_availability": null,
+            "goals": [
+              {
+                "order": 1,
+                "id": 420000,
+                "points": 10,
+                "requirements": [
+                  {
+                    "id": 420000,
+                    "type": "EARN_CURRENCY",
+                    "amount": 10,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420000,
+                  "name": "Gems",
+                  "amount": 1,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 1,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 1
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 2,
+                "id": 420003,
+                "points": 30,
+                "requirements": [
+                  {
+                    "id": 420003,
+                    "type": "EARN_CURRENCY",
+                    "amount": 30,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420003,
+                  "name": "Gems",
+                  "amount": 2,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 2,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 2
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 3,
+                "id": 420006,
+                "points": 50,
+                "requirements": [
+                  {
+                    "id": 420006,
+                    "type": "EARN_CURRENCY",
+                    "amount": 50,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420006,
+                  "name": "Gems",
+                  "amount": 2,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 2,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 2
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 4,
+                "id": 420008,
+                "points": 60,
+                "requirements": [
+                  {
+                    "id": 420008,
+                    "type": "EARN_CURRENCY",
+                    "amount": 60,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420008,
+                  "name": "Gems",
+                  "amount": 3,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 3,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 3
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 5,
+                "id": 420010,
+                "points": 70,
+                "requirements": [
+                  {
+                    "id": 420010,
+                    "type": "EARN_CURRENCY",
+                    "amount": 70,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420010,
+                  "name": "Gems",
+                  "amount": 3,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 3,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 3
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 6,
+                "id": 420012,
+                "points": 80,
+                "requirements": [
+                  {
+                    "id": 420012,
+                    "type": "EARN_CURRENCY",
+                    "amount": 80,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420012,
+                  "name": "Gems",
+                  "amount": 4,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 4,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 4
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 7,
+                "id": 420015,
+                "points": 100,
+                "requirements": [
+                  {
+                    "id": 420015,
+                    "type": "EARN_CURRENCY",
+                    "amount": 100,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270107"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 420015,
+                  "name": "Gems",
+                  "amount": 5,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 5,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 5
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          }
+        ],
+        "mission_groups": [
+          {
+            "id": 420000,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270107_daily_1",
+            "goals": [
+              {
+                "id": 4200000,
+                "requirements": [
+                  {
+                    "id": 4200000,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4200000,
+                  "name": "Gem Sink Pass Points 20270107",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270107",
+                      "name": "Gem Sink Pass Points 20270107",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270107": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 420001,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270107_daily_2",
+            "goals": [
+              {
+                "id": 4200001,
+                "requirements": [
+                  {
+                    "id": 4200001,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4200001,
+                  "name": "Gem Sink Pass Points 20270107",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270107",
+                      "name": "Gem Sink Pass Points 20270107",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270107": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 420002,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270107_daily_3",
+            "goals": [
+              {
+                "id": 4200002,
+                "requirements": [
+                  {
+                    "id": 4200002,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4200002,
+                  "name": "Gem Sink Pass Points 20270107",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270107",
+                      "name": "Gem Sink Pass Points 20270107",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270107": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 420003,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270107_daily_4",
+            "goals": [
+              {
+                "id": 4200003,
+                "requirements": [
+                  {
+                    "id": 4200003,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4200003,
+                  "name": "Gem Sink Pass Points 20270107",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270107",
+                      "name": "Gem Sink Pass Points 20270107",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270107": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 420004,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270107_daily_5",
+            "goals": [
+              {
+                "id": 4200004,
+                "requirements": [
+                  {
+                    "id": 4200004,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4200004,
+                  "name": "Gem Sink Pass Points 20270107",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270107",
+                      "name": "Gem Sink Pass Points 20270107",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270107": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 420005,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270107_daily_6",
+            "goals": [
+              {
+                "id": 4200005,
+                "requirements": [
+                  {
+                    "id": 4200005,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4200005,
+                  "name": "Gem Sink Pass Points 20270107",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270107",
+                      "name": "Gem Sink Pass Points 20270107",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270107": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 420006,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270107_daily_7",
+            "goals": [
+              {
+                "id": 4200006,
+                "requirements": [
+                  {
+                    "id": 4200006,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4200006,
+                  "name": "Gem Sink Pass Points 20270107",
+                  "amount": 30,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270107",
+                      "name": "Gem Sink Pass Points 20270107",
+                      "amount": 30,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270107": 30
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          }
+        ]
+      },
+      "currency_ids": [
+        "gem_sink_pass_points.20270107"
+      ],
+      "currency_id": "gem_sink_pass_points.20270107",
+      "visual_icon_id": "gem_sink_pass_points.*",
+      "icon_remote": "/mobile/ui/economy_system/ic-currency-gempass/$HDSD/ic-currency-gempass_special_c.png",
+      "icon_url": "https://dcw-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/economy_system/ic-currency-gempass/HD/ic-currency-gempass_special_c.png",
+      "hud_button_asset": "gems_pass_hud"
+    },
+    {
+      "key": "progression_pass:421",
+      "id": 421,
+      "type": "progression_pass",
+      "variant": "gem_sink_pass",
+      "type_label": "Progression Pass",
+      "title": "GEMS PASS",
+      "subtitle": "",
+      "start_ts": 1799924400,
+      "end_ts": 1800529200,
+      "start_iso": "2027-01-14T11:00:00Z",
+      "end_iso": "2027-01-21T11:00:00Z",
+      "details": "/p/progression-pass.html?id=421",
+      "source_section": "progression_milestones.progression_milestones",
+      "unlock_system_availability": "gem_sink_pass.20270114",
+      "featured_dragons": [],
+      "featured_dragon_count": 0,
+      "featured_reward": null,
+      "progression": {
+        "lanes": [
+          {
+            "id": 421002,
+            "key": "platinum",
+            "name": "Platinum Lane",
+            "currency": "gem_sink_pass_points.20270114",
+            "unlock_system_availability": "gem_sink_pass.20270114_platinum",
+            "goals": [
+              {
+                "order": 1,
+                "id": 421002,
+                "points": 20,
+                "requirements": [
+                  {
+                    "id": 421002,
+                    "type": "EARN_CURRENCY",
+                    "amount": 20,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421002,
+                  "name": "tid_chest_name_11988",
+                  "amount": 1,
+                  "kind": "chest",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_571_chest_jewelemgemstatue@2x.png",
+                  "popup": {
+                    "kind": "chest",
+                    "id": 11988,
+                    "type": "generic"
+                  },
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "chest",
+                      "type": "chest",
+                      "asset_kind": "chest",
+                      "id": 11988,
+                      "chest_id": 11988,
+                      "source_chest_id": 11988,
+                      "source_chest_img_name": "",
+                      "img_name": "",
+                      "chest_type": "generic",
+                      "chest_key": "generic:11988",
+                      "detail_file": "generic/20.json",
+                      "name": "tid_chest_name_11988",
+                      "amount": 1,
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_571_chest_jewelemgemstatue@2x.png",
+                      "image_candidates": [
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_571_chest_jewelemgemstatue@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_571_chest_jewelemgemstatue@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/571_chest_jewelemgemstatue@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/571_chest_jewelemgemstatue.png",
+                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+                      ],
+                      "popup": {
+                        "kind": "chest",
+                        "id": 11988,
+                        "type": "generic"
+                      }
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "chest": 11988
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 2,
+                "id": 421005,
+                "points": 40,
+                "requirements": [
+                  {
+                    "id": 421005,
+                    "type": "EARN_CURRENCY",
+                    "amount": 40,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421005,
+                  "name": "Gems",
+                  "amount": 50,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 50,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 50
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 3,
+                "id": 421014,
+                "points": 90,
+                "requirements": [
+                  {
+                    "id": 421014,
+                    "type": "EARN_CURRENCY",
+                    "amount": 90,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421014,
+                  "name": "Gems Chest",
+                  "amount": 1,
+                  "kind": "chest",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_251_chest_gems_b@2x.png",
+                  "popup": {
+                    "kind": "chest",
+                    "id": 19989,
+                    "type": "generic"
+                  },
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "chest",
+                      "type": "chest",
+                      "asset_kind": "chest",
+                      "id": 19989,
+                      "chest_id": 19989,
+                      "source_chest_id": 19989,
+                      "source_chest_img_name": "",
+                      "img_name": "",
+                      "chest_type": "generic",
+                      "chest_key": "generic:19989",
+                      "detail_file": "generic/21.json",
+                      "name": "Gems Chest",
+                      "amount": 1,
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_251_chest_gems_b@2x.png",
+                      "image_candidates": [
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_251_chest_gems_b@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_251_chest_gems_b@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/251_chest_gems_b@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/251_chest_gems_b.png",
+                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+                      ],
+                      "popup": {
+                        "kind": "chest",
+                        "id": 19989,
+                        "type": "generic"
+                      }
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "chest": 19989
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 421001,
+            "key": "golden",
+            "name": "Golden Lane",
+            "currency": "gem_sink_pass_points.20270114",
+            "unlock_system_availability": "gem_sink_pass.20270114_golden",
+            "goals": [
+              {
+                "order": 1,
+                "id": 421001,
+                "points": 10,
+                "requirements": [
+                  {
+                    "id": 421001,
+                    "type": "EARN_CURRENCY",
+                    "amount": 10,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421001,
+                  "name": "Gems",
+                  "amount": 25,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 25,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 25
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 2,
+                "id": 421004,
+                "points": 30,
+                "requirements": [
+                  {
+                    "id": 421004,
+                    "type": "EARN_CURRENCY",
+                    "amount": 30,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421004,
+                  "name": "Gems",
+                  "amount": 10,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 10,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 10
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 3,
+                "id": 421007,
+                "points": 50,
+                "requirements": [
+                  {
+                    "id": 421007,
+                    "type": "EARN_CURRENCY",
+                    "amount": 50,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421007,
+                  "name": "Gems",
+                  "amount": 10,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 10,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 10
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 4,
+                "id": 421009,
+                "points": 60,
+                "requirements": [
+                  {
+                    "id": 421009,
+                    "type": "EARN_CURRENCY",
+                    "amount": 60,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421009,
+                  "name": "Gems",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 20,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 5,
+                "id": 421011,
+                "points": 70,
+                "requirements": [
+                  {
+                    "id": 421011,
+                    "type": "EARN_CURRENCY",
+                    "amount": 70,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421011,
+                  "name": "Gems",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 20,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 6,
+                "id": 421013,
+                "points": 80,
+                "requirements": [
+                  {
+                    "id": 421013,
+                    "type": "EARN_CURRENCY",
+                    "amount": 80,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421013,
+                  "name": "Gems",
+                  "amount": 25,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 25,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 25
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 7,
+                "id": 421016,
+                "points": 100,
+                "requirements": [
+                  {
+                    "id": 421016,
+                    "type": "EARN_CURRENCY",
+                    "amount": 100,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421016,
+                  "name": "Gems",
+                  "amount": 50,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 50,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 50
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 421000,
+            "key": "free",
+            "name": "Free",
+            "currency": "gem_sink_pass_points.20270114",
+            "unlock_system_availability": null,
+            "goals": [
+              {
+                "order": 1,
+                "id": 421000,
+                "points": 10,
+                "requirements": [
+                  {
+                    "id": 421000,
+                    "type": "EARN_CURRENCY",
+                    "amount": 10,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421000,
+                  "name": "Gems",
+                  "amount": 1,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 1,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 1
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 2,
+                "id": 421003,
+                "points": 30,
+                "requirements": [
+                  {
+                    "id": 421003,
+                    "type": "EARN_CURRENCY",
+                    "amount": 30,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421003,
+                  "name": "Gems",
+                  "amount": 2,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 2,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 2
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 3,
+                "id": 421006,
+                "points": 50,
+                "requirements": [
+                  {
+                    "id": 421006,
+                    "type": "EARN_CURRENCY",
+                    "amount": 50,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421006,
+                  "name": "Gems",
+                  "amount": 2,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 2,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 2
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 4,
+                "id": 421008,
+                "points": 60,
+                "requirements": [
+                  {
+                    "id": 421008,
+                    "type": "EARN_CURRENCY",
+                    "amount": 60,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421008,
+                  "name": "Gems",
+                  "amount": 3,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 3,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 3
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 5,
+                "id": 421010,
+                "points": 70,
+                "requirements": [
+                  {
+                    "id": 421010,
+                    "type": "EARN_CURRENCY",
+                    "amount": 70,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421010,
+                  "name": "Gems",
+                  "amount": 3,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 3,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 3
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 6,
+                "id": 421012,
+                "points": 80,
+                "requirements": [
+                  {
+                    "id": 421012,
+                    "type": "EARN_CURRENCY",
+                    "amount": 80,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421012,
+                  "name": "Gems",
+                  "amount": 4,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 4,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 4
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 7,
+                "id": 421015,
+                "points": 100,
+                "requirements": [
+                  {
+                    "id": 421015,
+                    "type": "EARN_CURRENCY",
+                    "amount": 100,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 421015,
+                  "name": "Gems",
+                  "amount": 5,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 5,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 5
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          }
+        ],
+        "mission_groups": [
+          {
+            "id": 421000,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270114_daily_1",
+            "goals": [
+              {
+                "id": 4210000,
+                "requirements": [
+                  {
+                    "id": 4210000,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4210000,
+                  "name": "Gem Sink Pass Points 20270114",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270114",
+                      "name": "Gem Sink Pass Points 20270114",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270114": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 421001,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270114_daily_2",
+            "goals": [
+              {
+                "id": 4210001,
+                "requirements": [
+                  {
+                    "id": 4210001,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4210001,
+                  "name": "Gem Sink Pass Points 20270114",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270114",
+                      "name": "Gem Sink Pass Points 20270114",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270114": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 421002,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270114_daily_3",
+            "goals": [
+              {
+                "id": 4210002,
+                "requirements": [
+                  {
+                    "id": 4210002,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4210002,
+                  "name": "Gem Sink Pass Points 20270114",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270114",
+                      "name": "Gem Sink Pass Points 20270114",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270114": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 421003,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270114_daily_4",
+            "goals": [
+              {
+                "id": 4210003,
+                "requirements": [
+                  {
+                    "id": 4210003,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4210003,
+                  "name": "Gem Sink Pass Points 20270114",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270114",
+                      "name": "Gem Sink Pass Points 20270114",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270114": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 421004,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270114_daily_5",
+            "goals": [
+              {
+                "id": 4210004,
+                "requirements": [
+                  {
+                    "id": 4210004,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4210004,
+                  "name": "Gem Sink Pass Points 20270114",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270114",
+                      "name": "Gem Sink Pass Points 20270114",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270114": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 421005,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270114_daily_6",
+            "goals": [
+              {
+                "id": 4210005,
+                "requirements": [
+                  {
+                    "id": 4210005,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4210005,
+                  "name": "Gem Sink Pass Points 20270114",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270114",
+                      "name": "Gem Sink Pass Points 20270114",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270114": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 421006,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270114_daily_7",
+            "goals": [
+              {
+                "id": 4210006,
+                "requirements": [
+                  {
+                    "id": 4210006,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4210006,
+                  "name": "Gem Sink Pass Points 20270114",
+                  "amount": 30,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270114",
+                      "name": "Gem Sink Pass Points 20270114",
+                      "amount": 30,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270114": 30
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          }
+        ]
+      },
+      "currency_ids": [
+        "gem_sink_pass_points.20270114"
+      ],
+      "currency_id": "gem_sink_pass_points.20270114",
+      "visual_icon_id": "gem_sink_pass_points.*",
+      "icon_remote": "/mobile/ui/economy_system/ic-currency-gempass/$HDSD/ic-currency-gempass_special_c.png",
+      "icon_url": "https://dcw-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/economy_system/ic-currency-gempass/HD/ic-currency-gempass_special_c.png",
+      "hud_button_asset": "gems_pass_hud"
+    },
+    {
+      "key": "progression_pass:422",
+      "id": 422,
+      "type": "progression_pass",
+      "variant": "gem_sink_pass",
+      "type_label": "Progression Pass",
+      "title": "GEMS PASS",
+      "subtitle": "",
+      "start_ts": 1800529200,
+      "end_ts": 1801134000,
+      "start_iso": "2027-01-21T11:00:00Z",
+      "end_iso": "2027-01-28T11:00:00Z",
+      "details": "/p/progression-pass.html?id=422",
+      "source_section": "progression_milestones.progression_milestones",
+      "unlock_system_availability": "gem_sink_pass.20270121",
+      "featured_dragons": [],
+      "featured_dragon_count": 0,
+      "featured_reward": null,
+      "progression": {
+        "lanes": [
+          {
+            "id": 422002,
+            "key": "platinum",
+            "name": "Platinum Lane",
+            "currency": "gem_sink_pass_points.20270121",
+            "unlock_system_availability": "gem_sink_pass.20270121_platinum",
+            "goals": [
+              {
+                "order": 1,
+                "id": 422002,
+                "points": 20,
+                "requirements": [
+                  {
+                    "id": 422002,
+                    "type": "EARN_CURRENCY",
+                    "amount": 20,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422002,
+                  "name": "tid_chest_name_11988",
+                  "amount": 1,
+                  "kind": "chest",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_571_chest_jewelemgemstatue@2x.png",
+                  "popup": {
+                    "kind": "chest",
+                    "id": 11988,
+                    "type": "generic"
+                  },
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "chest",
+                      "type": "chest",
+                      "asset_kind": "chest",
+                      "id": 11988,
+                      "chest_id": 11988,
+                      "source_chest_id": 11988,
+                      "source_chest_img_name": "",
+                      "img_name": "",
+                      "chest_type": "generic",
+                      "chest_key": "generic:11988",
+                      "detail_file": "generic/20.json",
+                      "name": "tid_chest_name_11988",
+                      "amount": 1,
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_571_chest_jewelemgemstatue@2x.png",
+                      "image_candidates": [
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_571_chest_jewelemgemstatue@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_571_chest_jewelemgemstatue@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/571_chest_jewelemgemstatue@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/571_chest_jewelemgemstatue.png",
+                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+                      ],
+                      "popup": {
+                        "kind": "chest",
+                        "id": 11988,
+                        "type": "generic"
+                      }
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "chest": 11988
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 2,
+                "id": 422005,
+                "points": 40,
+                "requirements": [
+                  {
+                    "id": 422005,
+                    "type": "EARN_CURRENCY",
+                    "amount": 40,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422005,
+                  "name": "Gems",
+                  "amount": 50,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 50,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 50
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 3,
+                "id": 422014,
+                "points": 90,
+                "requirements": [
+                  {
+                    "id": 422014,
+                    "type": "EARN_CURRENCY",
+                    "amount": 90,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422014,
+                  "name": "Gems Chest",
+                  "amount": 1,
+                  "kind": "chest",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_251_chest_gems_b@2x.png",
+                  "popup": {
+                    "kind": "chest",
+                    "id": 19989,
+                    "type": "generic"
+                  },
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "chest",
+                      "type": "chest",
+                      "asset_kind": "chest",
+                      "id": 19989,
+                      "chest_id": 19989,
+                      "source_chest_id": 19989,
+                      "source_chest_img_name": "",
+                      "img_name": "",
+                      "chest_type": "generic",
+                      "chest_key": "generic:19989",
+                      "detail_file": "generic/21.json",
+                      "name": "Gems Chest",
+                      "amount": 1,
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_251_chest_gems_b@2x.png",
+                      "image_candidates": [
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_251_chest_gems_b@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_251_chest_gems_b@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/251_chest_gems_b@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/251_chest_gems_b.png",
+                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+                      ],
+                      "popup": {
+                        "kind": "chest",
+                        "id": 19989,
+                        "type": "generic"
+                      }
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "chest": 19989
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 422001,
+            "key": "golden",
+            "name": "Golden Lane",
+            "currency": "gem_sink_pass_points.20270121",
+            "unlock_system_availability": "gem_sink_pass.20270121_golden",
+            "goals": [
+              {
+                "order": 1,
+                "id": 422001,
+                "points": 10,
+                "requirements": [
+                  {
+                    "id": 422001,
+                    "type": "EARN_CURRENCY",
+                    "amount": 10,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422001,
+                  "name": "Gems",
+                  "amount": 25,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 25,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 25
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 2,
+                "id": 422004,
+                "points": 30,
+                "requirements": [
+                  {
+                    "id": 422004,
+                    "type": "EARN_CURRENCY",
+                    "amount": 30,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422004,
+                  "name": "Gems",
+                  "amount": 10,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 10,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 10
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 3,
+                "id": 422007,
+                "points": 50,
+                "requirements": [
+                  {
+                    "id": 422007,
+                    "type": "EARN_CURRENCY",
+                    "amount": 50,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422007,
+                  "name": "Gems",
+                  "amount": 10,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 10,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 10
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 4,
+                "id": 422009,
+                "points": 60,
+                "requirements": [
+                  {
+                    "id": 422009,
+                    "type": "EARN_CURRENCY",
+                    "amount": 60,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422009,
+                  "name": "Gems",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 20,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 5,
+                "id": 422011,
+                "points": 70,
+                "requirements": [
+                  {
+                    "id": 422011,
+                    "type": "EARN_CURRENCY",
+                    "amount": 70,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422011,
+                  "name": "Gems",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 20,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 6,
+                "id": 422013,
+                "points": 80,
+                "requirements": [
+                  {
+                    "id": 422013,
+                    "type": "EARN_CURRENCY",
+                    "amount": 80,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422013,
+                  "name": "Gems",
+                  "amount": 25,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 25,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 25
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 7,
+                "id": 422016,
+                "points": 100,
+                "requirements": [
+                  {
+                    "id": 422016,
+                    "type": "EARN_CURRENCY",
+                    "amount": 100,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422016,
+                  "name": "Gems",
+                  "amount": 50,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 50,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 50
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 422000,
+            "key": "free",
+            "name": "Free",
+            "currency": "gem_sink_pass_points.20270121",
+            "unlock_system_availability": null,
+            "goals": [
+              {
+                "order": 1,
+                "id": 422000,
+                "points": 10,
+                "requirements": [
+                  {
+                    "id": 422000,
+                    "type": "EARN_CURRENCY",
+                    "amount": 10,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422000,
+                  "name": "Gems",
+                  "amount": 1,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 1,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 1
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 2,
+                "id": 422003,
+                "points": 30,
+                "requirements": [
+                  {
+                    "id": 422003,
+                    "type": "EARN_CURRENCY",
+                    "amount": 30,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422003,
+                  "name": "Gems",
+                  "amount": 2,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 2,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 2
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 3,
+                "id": 422006,
+                "points": 50,
+                "requirements": [
+                  {
+                    "id": 422006,
+                    "type": "EARN_CURRENCY",
+                    "amount": 50,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422006,
+                  "name": "Gems",
+                  "amount": 2,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 2,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 2
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 4,
+                "id": 422008,
+                "points": 60,
+                "requirements": [
+                  {
+                    "id": 422008,
+                    "type": "EARN_CURRENCY",
+                    "amount": 60,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422008,
+                  "name": "Gems",
+                  "amount": 3,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 3,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 3
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 5,
+                "id": 422010,
+                "points": 70,
+                "requirements": [
+                  {
+                    "id": 422010,
+                    "type": "EARN_CURRENCY",
+                    "amount": 70,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422010,
+                  "name": "Gems",
+                  "amount": 3,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 3,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 3
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 6,
+                "id": 422012,
+                "points": 80,
+                "requirements": [
+                  {
+                    "id": 422012,
+                    "type": "EARN_CURRENCY",
+                    "amount": 80,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422012,
+                  "name": "Gems",
+                  "amount": 4,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 4,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 4
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 7,
+                "id": 422015,
+                "points": 100,
+                "requirements": [
+                  {
+                    "id": 422015,
+                    "type": "EARN_CURRENCY",
+                    "amount": 100,
+                    "rules": {
+                      "currency_id": "gem_sink_pass_points.20270121"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 422015,
+                  "name": "Gems",
+                  "amount": 5,
+                  "kind": "resource",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "gems",
+                      "resource": "gems",
+                      "key": "c",
+                      "name": "Gems",
+                      "amount": 5,
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-gem.png"
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "c": 5
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          }
+        ],
+        "mission_groups": [
+          {
+            "id": 422000,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270121_daily_1",
+            "goals": [
+              {
+                "id": 4220000,
+                "requirements": [
+                  {
+                    "id": 4220000,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4220000,
+                  "name": "Gem Sink Pass Points 20270121",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270121",
+                      "name": "Gem Sink Pass Points 20270121",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270121": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 422001,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270121_daily_2",
+            "goals": [
+              {
+                "id": 4220001,
+                "requirements": [
+                  {
+                    "id": 4220001,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4220001,
+                  "name": "Gem Sink Pass Points 20270121",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270121",
+                      "name": "Gem Sink Pass Points 20270121",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270121": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 422002,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270121_daily_3",
+            "goals": [
+              {
+                "id": 4220002,
+                "requirements": [
+                  {
+                    "id": 4220002,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4220002,
+                  "name": "Gem Sink Pass Points 20270121",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270121",
+                      "name": "Gem Sink Pass Points 20270121",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270121": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 422003,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270121_daily_4",
+            "goals": [
+              {
+                "id": 4220003,
+                "requirements": [
+                  {
+                    "id": 4220003,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4220003,
+                  "name": "Gem Sink Pass Points 20270121",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270121",
+                      "name": "Gem Sink Pass Points 20270121",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270121": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 422004,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270121_daily_5",
+            "goals": [
+              {
+                "id": 4220004,
+                "requirements": [
+                  {
+                    "id": 4220004,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4220004,
+                  "name": "Gem Sink Pass Points 20270121",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270121",
+                      "name": "Gem Sink Pass Points 20270121",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270121": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 422005,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270121_daily_6",
+            "goals": [
+              {
+                "id": 4220005,
+                "requirements": [
+                  {
+                    "id": 4220005,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4220005,
+                  "name": "Gem Sink Pass Points 20270121",
+                  "amount": 20,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270121",
+                      "name": "Gem Sink Pass Points 20270121",
+                      "amount": 20,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270121": 20
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          },
+          {
+            "id": 422006,
+            "name": "DAILY GOALS",
+            "unlock_system_availability": "gem_sink_pass.20270121_daily_7",
+            "goals": [
+              {
+                "id": 4220006,
+                "requirements": [
+                  {
+                    "id": 4220006,
+                    "type": "COLLECT_FOOD",
+                    "amount": 1,
+                    "rules": {
+                      "minimum_amount": 1000
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-gl-collect-food.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 4220006,
+                  "name": "Gem Sink Pass Points 20270121",
+                  "amount": 30,
+                  "kind": "resource",
+                  "image_url": "",
+                  "popup": {},
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "resource",
+                      "type": "resource",
+                      "resource": "resource",
+                      "key": "gem_sink_pass_points.20270121",
+                      "name": "Gem Sink Pass Points 20270121",
+                      "amount": 30,
+                      "image_url": ""
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "gem_sink_pass_points.20270121": 30
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              }
+            ]
+          }
+        ]
+      },
+      "currency_ids": [
+        "gem_sink_pass_points.20270121"
+      ],
+      "currency_id": "gem_sink_pass_points.20270121",
+      "visual_icon_id": "gem_sink_pass_points.*",
+      "icon_remote": "/mobile/ui/economy_system/ic-currency-gempass/$HDSD/ic-currency-gempass_special_c.png",
+      "icon_url": "https://dcw-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/economy_system/ic-currency-gempass/HD/ic-currency-gempass_special_c.png",
+      "hud_button_asset": "gems_pass_hud"
     }
   ]
 }

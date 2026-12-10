@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:11:52Z",
+  "generated_at": "2026-12-10T10:16:26Z",
   "collections": [
     {
       "id": 4021,
@@ -45739,24 +45739,24 @@
             },
             {
               "position": 20,
-              "reward_id": 626,
+              "reward_id": 997,
               "rewards": [
                 {
                   "kind": "chest",
-                  "id": 14376,
-                  "name": "Ice DTV Chest",
+                  "id": 11987,
+                  "name": "Collection Chest",
                   "amount": 1,
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_636_chest_ice_dtv@2x.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_284_chest_winter_bag@2x.png",
                   "image_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_636_chest_ice_dtv@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_636_chest_ice_dtv@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/636_chest_ice_dtv@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/636_chest_ice_dtv.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_284_chest_winter_bag@2x.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_284_chest_winter_bag@2x.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/284_chest_winter_bag@2x.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/284_chest_winter_bag.png",
                     "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
                   ],
                   "popup": {
                     "kind": "chest",
-                    "id": 14376,
+                    "id": 11987,
                     "type": "generic"
                   }
                 }

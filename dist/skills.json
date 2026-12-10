@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:12:00Z",
+  "generated_at": "2026-12-10T10:16:36Z",
   "schema_version": 3,
   "count": 653,
   "linked_count": 342,
@@ -29865,6 +29865,21 @@
     ],
     "3518": [
       "High Drake Frost",
+      "H",
+      "3518_dragon_highdrakefrost",
+      [
+        "vip"
+      ],
+      0,
+      [
+        "i",
+        "ti",
+        "wd",
+        "w"
+      ]
+    ],
+    "3526": [
+      "Snowmelt Phoenix",
       "H",
       "3518_dragon_highdrakefrost",
       [
@@ -70021,8 +70036,8 @@
     {
       "id": 34784,
       "order": 427,
-      "name": "COMING SOON",
-      "description": "This skill will be revealed on December 10th",
+      "name": "Evensong",
+      "description": "Deals damage and cleanses the user and all allies of negative effects.",
       "cooldown": 2,
       "effects": [
         {
@@ -70100,7 +70115,7 @@
     {
       "id": 34785,
       "order": 428,
-      "name": "COMING SOON",
+      "name": "Duskfall Bulwark+",
       "description": "tid_skill_description_apexofdusk_active_1_skin",
       "cooldown": 2,
       "effects": [
@@ -85097,7 +85112,7 @@
     {
       "id": 601,
       "order": 614,
-      "name": "tid_skill_name_hypnodoomscroll_passive_enter",
+      "name": "Mindbreak on Enter",
       "description": "When it enters combat, it inflicts Mindbreak on an enemy dragon.",
       "cooldown": 0,
       "effects": [
@@ -85180,7 +85195,7 @@
     {
       "id": 602,
       "order": 615,
-      "name": "tid_skill_name_hypnodoomscroll_passive_death",
+      "name": "Mindbreak on Death",
       "description": "When it dies, it inflicts Mindbreak on an enemy dragon.",
       "cooldown": 0,
       "effects": [
@@ -85263,8 +85278,8 @@
     {
       "id": 603,
       "order": 616,
-      "name": "tid_skill_name_hypnodoomscroll_passive_enter_skin",
-      "description": "tid_skill_description_hypnodoomscroll_passive_enter_skin",
+      "name": "Mindbreak on Enter+",
+      "description": "When this dragon enters combat, it has a 35% chance to Mindbreak the enemy dragon for 3 turns.",
       "cooldown": 0,
       "effects": [
         {
@@ -85337,8 +85352,8 @@
     {
       "id": 604,
       "order": 617,
-      "name": "tid_skill_name_hypnodoomscroll_passive_death_skin",
-      "description": "tid_skill_description_hypnodoomscroll_passive_death_skin",
+      "name": "Mindbreak on Death+",
+      "description": "When this dragon is defeated, it has a 35% chance to Mindbreak the enemy dragon for 3 turns.",
       "cooldown": 0,
       "effects": [
         {
@@ -88338,8 +88353,8 @@
       "status_icons": [
         3
       ],
-      "usage_count": 2,
-      "dragon_count": 1,
+      "usage_count": 4,
+      "dragon_count": 2,
       "skin_count": 0,
       "dragons": [
         [
@@ -88350,6 +88365,18 @@
         ],
         [
           3518,
+          "t",
+          1707,
+          2000
+        ],
+        [
+          3526,
+          "b",
+          1707,
+          2000
+        ],
+        [
+          3526,
           "t",
           1707,
           2000
@@ -88414,12 +88441,18 @@
       "status_icons": [
         1
       ],
-      "usage_count": 1,
-      "dragon_count": 1,
+      "usage_count": 2,
+      "dragon_count": 2,
       "skin_count": 0,
       "dragons": [
         [
           3518,
+          "p",
+          147,
+          null
+        ],
+        [
+          3526,
           "p",
           147,
           null
@@ -271035,8 +271068,8 @@
     },
     {
       "id": 347807,
-      "name": "COMING SOON",
-      "ingame_name": "COMING SOON",
+      "name": "Duskfall Bulwark+",
+      "ingame_name": "Duskfall Bulwark+",
       "config_name": "Apex of Dusk Attack 1 Skin",
       "element": "ph",
       "element_name": "Physical",
@@ -271128,8 +271161,8 @@
     },
     {
       "id": 347804,
-      "name": "COMING SOON",
-      "ingame_name": "COMING SOON",
+      "name": "Gloam Lance",
+      "ingame_name": "Gloam Lance",
       "config_name": "Apex of Dusk Attack 4",
       "element": "ph",
       "element_name": "Physical",
@@ -271172,8 +271205,8 @@
     },
     {
       "id": 347802,
-      "name": "COMING SOON",
-      "ingame_name": "COMING SOON",
+      "name": "Evensong",
+      "ingame_name": "Evensong",
       "config_name": "Apex of Dusk Attack 2",
       "element": "dr",
       "element_name": "Dream",
@@ -271289,8 +271322,8 @@
     },
     {
       "id": 347806,
-      "name": "COMING SOON",
-      "ingame_name": "COMING SOON",
+      "name": "Gloam Lance+",
+      "ingame_name": "Gloam Lance+",
       "config_name": "Apex of Dusk Attack 4 Trained",
       "element": "ph",
       "element_name": "Physical",
@@ -275765,8 +275798,8 @@
         3
       ],
       "order": 1826,
-      "usage_count": 2,
-      "dragon_count": 1,
+      "usage_count": 4,
+      "dragon_count": 2,
       "skin_count": 0,
       "dragons": [
         [
@@ -275777,6 +275810,18 @@
         ],
         [
           3518,
+          "t",
+          2000,
+          172800
+        ],
+        [
+          3526,
+          "b",
+          2000,
+          null
+        ],
+        [
+          3526,
           "t",
           2000,
           172800
@@ -275819,12 +275864,18 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1827,
-      "usage_count": 1,
-      "dragon_count": 1,
+      "usage_count": 2,
+      "dragon_count": 2,
       "skin_count": 0,
       "dragons": [
         [
           3518,
+          "b",
+          1050,
+          null
+        ],
+        [
+          3526,
           "b",
           1050,
           null
@@ -275863,12 +275914,18 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1828,
-      "usage_count": 1,
-      "dragon_count": 1,
+      "usage_count": 2,
+      "dragon_count": 2,
       "skin_count": 0,
       "dragons": [
         [
           3518,
+          "b",
+          1200,
+          null
+        ],
+        [
+          3526,
           "b",
           1200,
           null
@@ -275907,12 +275964,18 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1829,
-      "usage_count": 1,
-      "dragon_count": 1,
+      "usage_count": 2,
+      "dragon_count": 2,
       "skin_count": 0,
       "dragons": [
         [
           3518,
+          "b",
+          1100,
+          null
+        ],
+        [
+          3526,
           "b",
           1100,
           null
@@ -275951,12 +276014,18 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1830,
-      "usage_count": 1,
-      "dragon_count": 1,
+      "usage_count": 2,
+      "dragon_count": 2,
       "skin_count": 0,
       "dragons": [
         [
           3518,
+          "t",
+          1900,
+          43200
+        ],
+        [
+          3526,
           "t",
           1900,
           43200
@@ -275995,12 +276064,18 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1831,
-      "usage_count": 1,
-      "dragon_count": 1,
+      "usage_count": 2,
+      "dragon_count": 2,
       "skin_count": 0,
       "dragons": [
         [
           3518,
+          "t",
+          2000,
+          43200
+        ],
+        [
+          3526,
           "t",
           2000,
           43200
@@ -276039,12 +276114,18 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1832,
-      "usage_count": 1,
-      "dragon_count": 1,
+      "usage_count": 2,
+      "dragon_count": 2,
       "skin_count": 0,
       "dragons": [
         [
           3518,
+          "t",
+          1950,
+          43200
+        ],
+        [
+          3526,
           "t",
           1950,
           43200
@@ -311529,11 +311610,12 @@
       "label": null,
       "dragons": [
         3461,
-        3518
+        3518,
+        3526
       ],
       "skins": [],
       "titans": [],
-      "dragon_count": 2,
+      "dragon_count": 3,
       "skin_count": 0,
       "titan_count": 0,
       "order": 507,
@@ -327880,8 +327962,8 @@
         "multiplier": 3,
         "damage": 2200
       },
-      "name": "COMING SOON",
-      "description": "This skill will be revealed on December 10th",
+      "name": "Evensong",
+      "description": "Deals damage and cleanses the user and all allies of negative effects.",
       "skill_id": 34784,
       "skill_ids": [
         34784
@@ -328027,7 +328109,7 @@
         "shieldMultiplier": 0.6,
         "armorMultiplier": 3.1
       },
-      "name": "COMING SOON",
+      "name": "Duskfall Bulwark+",
       "description": "",
       "skill_id": 34785,
       "skill_ids": [
@@ -328289,7 +328371,7 @@
       "params": {
         "maxStacks": 1
       },
-      "name": "COMING SOON",
+      "name": "Duskfall Bulwark+",
       "description": "",
       "skill_id": 34785,
       "skill_ids": [
@@ -329452,13 +329534,13 @@
       "params": {
         "maxStacks": 1
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Mindbreak on Death+",
+      "description": "When this dragon is defeated, it has a 35% chance to Mindbreak the enemy dragon for 3 turns.",
+      "skill_id": 604,
       "skill_ids": [
         604
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "passive"
       ],
@@ -329522,13 +329604,13 @@
       "params": {
         "maxStacks": 1
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Mindbreak on Enter",
+      "description": "When it enters combat, it inflicts Mindbreak on an enemy dragon.",
+      "skill_id": 601,
       "skill_ids": [
         601
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "passive"
       ],
@@ -329728,13 +329810,13 @@
       "params": {
         "maxStacks": 1
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Mindbreak on Enter+",
+      "description": "When this dragon enters combat, it has a 35% chance to Mindbreak the enemy dragon for 3 turns.",
+      "skill_id": 603,
       "skill_ids": [
         603
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "passive"
       ],
@@ -329869,13 +329951,13 @@
       "params": {
         "maxStacks": 1
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Mindbreak on Death",
+      "description": "When it dies, it inflicts Mindbreak on an enemy dragon.",
+      "skill_id": 602,
       "skill_ids": [
         602
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "passive"
       ],
@@ -333576,11 +333658,12 @@
       "give_icons": [],
       "label": null,
       "dragons": [
-        3518
+        3518,
+        3526
       ],
       "skins": [],
       "titans": [],
-      "dragon_count": 1,
+      "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
       "order": 829,
@@ -333645,11 +333728,12 @@
       "give_icons": [],
       "label": null,
       "dragons": [
-        3518
+        3518,
+        3526
       ],
       "skins": [],
       "titans": [],
-      "dragon_count": 1,
+      "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
       "order": 830,
@@ -340599,7 +340683,7 @@
     {
       "kind": "passive",
       "id": 136,
-      "name": "Hypno Doomscroll - Mindbreak on Enter",
+      "name": "Mindbreak on Enter",
       "description": "When it enters combat, it inflicts Mindbreak on an enemy dragon.",
       "skill_id": 601,
       "special_icon": 1,
@@ -340640,7 +340724,7 @@
       ],
       "config_name": "Hypno Doomscroll - Mindbreak on Enter",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_hypnodoomscroll_passive_enter",
+      "ingame_name": "Mindbreak on Enter",
       "categories": [
         "Control & Tempo",
         "Debuff"
@@ -340650,7 +340734,7 @@
     {
       "kind": "passive",
       "id": 137,
-      "name": "Hypno Doomscroll - Mindbreak on Death",
+      "name": "Mindbreak on Death",
       "description": "When it dies, it inflicts Mindbreak on an enemy dragon.",
       "skill_id": 602,
       "special_icon": 1,
@@ -340691,7 +340775,7 @@
       ],
       "config_name": "Hypno Doomscroll - Mindbreak on Death",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_hypnodoomscroll_passive_death",
+      "ingame_name": "Mindbreak on Death",
       "categories": [
         "Control & Tempo",
         "Debuff"
@@ -340701,8 +340785,8 @@
     {
       "kind": "passive",
       "id": 138,
-      "name": "Hypno Doomscroll - Mindbreak on Enter - Skin",
-      "description": "tid_skill_description_hypnodoomscroll_passive_enter_skin",
+      "name": "Mindbreak on Enter+",
+      "description": "When this dragon enters combat, it has a 35% chance to Mindbreak the enemy dragon for 3 turns.",
       "skill_id": 603,
       "special_icon": 1,
       "cooldown": 0,
@@ -340740,7 +340824,7 @@
       ],
       "config_name": "Hypno Doomscroll - Mindbreak on Enter - Skin",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_hypnodoomscroll_passive_enter_skin",
+      "ingame_name": "Mindbreak on Enter+",
       "categories": [
         "Control & Tempo",
         "Debuff"
@@ -340750,8 +340834,8 @@
     {
       "kind": "passive",
       "id": 139,
-      "name": "Hypno Doomscroll - Mindbreak on Death - Skin",
-      "description": "tid_skill_description_hypnodoomscroll_passive_death_skin",
+      "name": "Mindbreak on Death+",
+      "description": "When this dragon is defeated, it has a 35% chance to Mindbreak the enemy dragon for 3 turns.",
       "skill_id": 604,
       "special_icon": 1,
       "cooldown": 0,
@@ -340789,7 +340873,7 @@
       ],
       "config_name": "Hypno Doomscroll - Mindbreak on Death - Skin",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_hypnodoomscroll_passive_death_skin",
+      "ingame_name": "Mindbreak on Death+",
       "categories": [
         "Control & Tempo",
         "Debuff"
@@ -341137,11 +341221,12 @@
         1
       ],
       "dragons": [
-        3518
+        3518,
+        3526
       ],
       "skins": [],
       "titans": [],
-      "dragon_count": 1,
+      "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
       "order": 151,
@@ -346543,11 +346628,12 @@
       ],
       "dragons": [
         3461,
-        3518
+        3518,
+        3526
       ],
       "skins": [],
       "titans": [],
-      "dragon_count": 2,
+      "dragon_count": 3,
       "skin_count": 0,
       "titan_count": 0,
       "is_perk": false

@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-09T13:11:45Z",
+  "generated_at": "2026-12-10T10:16:18Z",
   "album_count": 2,
   "set_count": 14,
   "sticker_count": 135,
@@ -3443,7 +3443,7 @@
           "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_wintertide_set_a.png",
           "asset_stickers": "temp_album_wintertide",
           "start_ts": 1797246000,
-          "end_ts": 1798023600,
+          "end_ts": 1798455600,
           "status": "upcoming",
           "reward": [
             {
@@ -3480,6 +3480,17 @@
               },
               "kind": "dragon_orbs",
               "amount": 500
+            },
+            {
+              "kind": "item",
+              "id": 12104,
+              "name": "Winter Spirit Deco",
+              "amount": 1,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/decorations/ui_12104_deco_winterspirit@2x.png",
+              "popup": {
+                "kind": "item",
+                "id": 12104
+              }
             },
             {
               "kind": "joker_orbs",
@@ -62394,7 +62405,7 @@
       "context_start_ts": 1795690800,
       "context_end_ts": 1799319600,
       "availability_start_ts": 1797246000,
-      "availability_end_ts": 1798023600,
+      "availability_end_ts": 1798455600,
       "context_periods": [
         "week1",
         "week2",
