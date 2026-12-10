@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:16:36Z",
+  "generated_at": "2026-12-10T11:52:05Z",
   "schema_version": 3,
   "count": 653,
   "linked_count": 342,
@@ -29714,7 +29714,7 @@
         "hypno",
         "vip"
       ],
-      0,
+      2259,
       [
         "i",
         "pu",
@@ -32764,6 +32764,16 @@
       "Verdant Oracle Skill Skin",
       3513,
       "3513_dragon_highhypnomindseye_skin2"
+    ],
+    "3441": [
+      "Floral Trance Skin",
+      3514,
+      "3514_dragon_hypnospiral_skin1"
+    ],
+    "3442": [
+      "Golden Trance Skin",
+      3514,
+      "3514_dragon_hypnospiral_skin2"
     ],
     "3456": [
       "Unleashed Punk Skin",
@@ -83686,7 +83696,7 @@
       ],
       "usage_count": 0,
       "dragon_count": 0,
-      "skin_count": 4,
+      "skin_count": 5,
       "dragons": [],
       "skins": [
         [
@@ -83728,6 +83738,16 @@
           3437,
           "t",
           1637
+        ],
+        [
+          3442,
+          "b",
+          1649
+        ],
+        [
+          3442,
+          "t",
+          1649
         ]
       ],
       "titan_count": 0,
@@ -272962,9 +272982,18 @@
       "order": 1769,
       "usage_count": 0,
       "dragon_count": 0,
-      "skin_count": 0,
+      "skin_count": 1,
       "dragons": [],
-      "skins": [],
+      "skins": [
+        [
+          3442,
+          "b"
+        ],
+        [
+          3442,
+          "t"
+        ]
+      ],
       "titan_count": 0,
       "titans": [],
       "triggers": [
@@ -327695,11 +327724,12 @@
         3419,
         3430,
         3434,
-        3437
+        3437,
+        3442
       ],
       "titans": [],
       "dragon_count": 0,
-      "skin_count": 4,
+      "skin_count": 5,
       "titan_count": 0,
       "order": 741,
       "categories": [
@@ -327773,11 +327803,12 @@
         3419,
         3430,
         3434,
-        3437
+        3437,
+        3442
       ],
       "titans": [],
       "dragon_count": 0,
-      "skin_count": 4,
+      "skin_count": 5,
       "titan_count": 0,
       "order": 742,
       "categories": [
@@ -340138,11 +340169,12 @@
         3419,
         3430,
         3434,
-        3437
+        3437,
+        3442
       ],
       "titans": [],
       "dragon_count": 0,
-      "skin_count": 4,
+      "skin_count": 5,
       "titan_count": 0,
       "order": 128,
       "trigger": "Give Passive Effect",

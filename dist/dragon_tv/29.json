@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:16:27Z",
+  "generated_at": "2026-12-10T11:51:57Z",
   "collections": [
     {
       "id": 3005,
@@ -55143,12 +55143,15 @@
               "reward_id": 909,
               "rewards": [
                 {
-                  "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "kind": "item",
+                  "id": 12002,
+                  "name": "Spooky Cookies",
+                  "amount": 1,
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/decorations/ui_12002_deco_spookycookies@2x.png",
+                  "popup": {
+                    "kind": "item",
+                    "id": 12002
+                  }
                 }
               ]
             },
@@ -57218,12 +57221,15 @@
               "reward_id": 909,
               "rewards": [
                 {
-                  "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "kind": "item",
+                  "id": 12002,
+                  "name": "Spooky Cookies",
+                  "amount": 1,
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/decorations/ui_12002_deco_spookycookies@2x.png",
+                  "popup": {
+                    "kind": "item",
+                    "id": 12002
+                  }
                 }
               ]
             },
@@ -57263,12 +57269,15 @@
               "reward_id": 909,
               "rewards": [
                 {
-                  "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "kind": "item",
+                  "id": 12002,
+                  "name": "Spooky Cookies",
+                  "amount": 1,
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/decorations/ui_12002_deco_spookycookies@2x.png",
+                  "popup": {
+                    "kind": "item",
+                    "id": 12002
+                  }
                 }
               ]
             },

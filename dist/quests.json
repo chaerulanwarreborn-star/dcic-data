@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T10:16:30Z",
+  "generated_at": "2026-12-10T11:52:00Z",
   "quest_count": 77,
   "permanent_count": 45,
   "event_count": 32,
@@ -66309,7 +66309,7 @@
       "end_ts": 1796900400,
       "start_iso": "2026-11-26T11:00:00Z",
       "end_iso": "2026-12-10T11:00:00Z",
-      "status": "current",
+      "status": "past",
       "stage_count": 15,
       "stages": [
         {
@@ -77347,7 +77347,7 @@
       "end_ts": 1797246000,
       "start_iso": "2026-12-10T11:00:00Z",
       "end_iso": "2026-12-14T11:00:00Z",
-      "status": "upcoming",
+      "status": "current",
       "stage_count": 10,
       "stages": [
         {
@@ -78975,7 +78975,7 @@
       "end_ts": 1796900400,
       "start_iso": "2026-12-06T11:00:00Z",
       "end_iso": "2026-12-10T11:00:00Z",
-      "status": "current",
+      "status": "past",
       "stage_count": 10,
       "stages": [
         {
@@ -81373,7 +81373,7 @@
       "end_ts": 1799319600,
       "start_iso": "2026-12-10T11:00:00Z",
       "end_iso": "2027-01-07T11:00:00Z",
-      "status": "upcoming",
+      "status": "current",
       "stage_count": 7,
       "stages": [
         {
@@ -82123,9 +82123,9 @@
             {
               "kind": "skin",
               "id": 3442,
-              "name": "Skin 3442",
+              "name": "Golden Trance Skin",
               "amount": 1,
-              "image_url": "",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3514_dragon_hypnospiral_skin2_3.png",
               "popup": {
                 "kind": "skin",
                 "id": 3442
