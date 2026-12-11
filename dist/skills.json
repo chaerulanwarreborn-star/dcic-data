@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T10:36:06Z",
+  "generated_at": "2026-12-11T11:44:47Z",
   "schema_version": 3,
   "count": 653,
   "linked_count": 342,
   "attack_count": 1835,
   "skilled_attack_count": 759,
-  "passive_count": 219,
+  "passive_count": 220,
   "effect_count": 833,
   "world_count": 8,
   "status_icons": [
@@ -29563,7 +29563,7 @@
     "3478": [
       "Apex of Dusk",
       "H",
-      "3478_dragon_apexofduskreveal3",
+      "3478_dragon_apexofdusk",
       [
         "vip"
       ],
@@ -29572,7 +29572,7 @@
         "pr",
         "dr",
         "bt",
-        "pr"
+        "m"
       ]
     ],
     "3507": [
@@ -32689,7 +32689,7 @@
     "3424": [
       "Dusk Tyrant Skill Skin",
       3478,
-      "3478_dragon_apexofduskreveal1"
+      "3478_dragon_apexofdusk_skin1"
     ],
     "3422": [
       "Captain Corsair Skin",
@@ -69818,15 +69818,14 @@
       "effects": [
         {
           "id": 34781,
-          "type": "CHANGE_STATS_ON_KILL",
+          "type": "ARMOR",
           "target": "SELF",
           "hit_chance": 1,
           "parameters": {
-            "bg_vfx_node_name": "bg_berserk_vortex",
-            "fg_vfx_node_name": "fg_berserk_vortex",
-            "damage_multiplier": 0.88,
-            "max_kills": 2,
-            "tid_damage_multiplier": "DAMAGE INCREASED!!!"
+            "percentageValue": 0.3,
+            "dragonLife": "receiver",
+            "statusIcon": "/mobile/ui/generic_sprites/ux-skills/HD/ic-status-armor-positive.png",
+            "effectName": "tid_skill_armor_effect_name"
           },
           "trigger": [],
           "passives": [],
@@ -69834,7 +69833,7 @@
         }
       ],
       "effect_types": [
-        "CHANGE_STATS_ON_KILL"
+        "ARMOR"
       ],
       "targets": [
         "SELF"
@@ -69850,7 +69849,9 @@
       ],
       "post_ids": [],
       "aura_ids": [],
-      "status_icons": [],
+      "status_icons": [
+        3
+      ],
       "usage_count": 1,
       "dragon_count": 1,
       "skin_count": 0,
@@ -69865,16 +69866,16 @@
       "skins": [],
       "titan_count": 0,
       "titans": [],
-      "icon": "post",
+      "icon": "passive",
       "icons": [
-        "post"
+        "passive"
       ],
       "icon_source": "rules",
       "kinds": [
-        "post"
+        "passive"
       ],
       "categories": [
-        "Offense"
+        "Defense"
       ],
       "is_perk": false
     },
@@ -69887,11 +69888,11 @@
       "effects": [
         {
           "id": 34782,
-          "type": "REINCARNATION",
-          "target": "ALLY_TEAM",
+          "type": "SILENCE",
+          "target": "ENEMY_TEAM",
           "hit_chance": 1,
           "parameters": {
-            "healPercent": 0.7
+            "vfx": "silenced_shield_3"
           },
           "trigger": [],
           "passives": [],
@@ -69899,10 +69900,10 @@
         }
       ],
       "effect_types": [
-        "REINCARNATION"
+        "SILENCE"
       ],
       "targets": [
-        "ALLY_TEAM"
+        "ENEMY_TEAM"
       ],
       "move_types": [
         "passive"
@@ -69915,7 +69916,9 @@
       ],
       "post_ids": [],
       "aura_ids": [],
-      "status_icons": [],
+      "status_icons": [
+        0
+      ],
       "usage_count": 1,
       "dragon_count": 1,
       "skin_count": 0,
@@ -69939,9 +69942,8 @@
         "passive"
       ],
       "categories": [
-        "Revival",
-        "Recovery",
-        "Support"
+        "Debuff",
+        "Control & Tempo"
       ],
       "is_perk": false
     },
@@ -70053,13 +70055,36 @@
       "effects": [
         {
           "id": 34784,
-          "type": "HEAL",
-          "target": "ALLY_TEAM",
+          "type": "DAMAGE",
+          "target": "ENEMY",
           "hit_chance": 1,
           "parameters": {
             "damage": 2200,
-            "multiplier": 3,
-            "waitTime": 500
+            "multiplier": 1.3
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": []
+        },
+        {
+          "id": 893,
+          "type": "CLEANSE",
+          "target": "ALLY_TEAM",
+          "hit_chance": 1,
+          "parameters": {
+            "maxEffectsRemoved": "ALL",
+            "excludedEffects": [
+              "ARMOR",
+              "SHIELD",
+              "CRITICAL",
+              "CHANGE_STATS_ON_KILL",
+              "EVASION",
+              "BUNKER",
+              "IMPALER"
+            ],
+            "fg_vfx": "vfx_cleanse",
+            "bg_vfx": "vfx_cleanse_bg",
+            "calloutTid": "tid_cleansed"
           },
           "trigger": [],
           "passives": [],
@@ -70067,10 +70092,12 @@
         }
       ],
       "effect_types": [
-        "HEAL"
+        "CLEANSE",
+        "DAMAGE"
       ],
       "targets": [
-        "ALLY_TEAM"
+        "ALLY_TEAM",
+        "ENEMY"
       ],
       "move_types": [
         "basic",
@@ -70118,6 +70145,7 @@
         "active"
       ],
       "categories": [
+        "Offense",
         "Recovery",
         "Support"
       ],
@@ -70132,26 +70160,12 @@
       "effects": [
         {
           "id": 34788,
-          "type": "OVERDRIVE",
+          "type": "DAMAGE",
           "target": "ENEMY",
           "hit_chance": 1,
           "parameters": {
             "damage": 2600,
-            "multiplier": 2.4,
-            "shieldMultiplier": 0.6,
-            "armorMultiplier": 3.1,
-            "vfx": "testVfx",
-            "carryDamage": true,
-            "avoidSkills": [
-              "VENGEFUL",
-              "EVASION",
-              "SHIELD"
-            ],
-            "destroySkills": [
-              "SHIELD",
-              "BUNKER"
-            ],
-            "element": "e"
+            "multiplier": 1.6
           },
           "trigger": [],
           "passives": [],
@@ -70159,68 +70173,75 @@
         },
         {
           "id": 34789,
-          "type": "GIVE_PASSIVE",
-          "target": "SELF",
+          "type": "ACTIVATE_AURA",
+          "target": "ALLY_TEAM",
           "hit_chance": 1,
           "parameters": {
-            "passiveIds": [
-              82
-            ],
-            "numPassives": 1,
-            "passiveStacks": true,
-            "numStacks": 1,
-            "maxStacks": 1,
-            "vfx": "",
-            "addRandomly": false
+            "auraIds": [
+              27
+            ]
           },
           "trigger": [],
-          "passives": [
-            82
-          ],
-          "auras": []
+          "passives": [],
+          "auras": [
+            27
+          ]
         }
       ],
       "effect_types": [
-        "GIVE_PASSIVE",
-        "OVERDRIVE"
+        "ACTIVATE_AURA",
+        "DAMAGE"
       ],
       "targets": [
-        "ENEMY",
-        "SELF"
+        "ALLY_TEAM",
+        "ENEMY"
       ],
       "move_types": [],
       "elements": [
-        "ph"
+        "pr"
       ],
       "element_names": [
-        "Physical"
+        "Primal"
       ],
       "attack_ids": [
         347807
       ],
       "passive_ids": [],
       "post_ids": [],
-      "aura_ids": [],
-      "status_icons": [
-        5
+      "aura_ids": [
+        27
       ],
+      "status_icons": [],
       "usage_count": 0,
       "dragon_count": 0,
-      "skin_count": 0,
+      "skin_count": 1,
       "dragons": [],
-      "skins": [],
+      "skins": [
+        [
+          3424,
+          "t",
+          347807
+        ],
+        [
+          3424,
+          "b",
+          347807
+        ]
+      ],
       "titan_count": 0,
       "titans": [],
-      "icon": "active",
+      "icon": "mix",
       "icons": [
-        "active"
+        "mix"
       ],
       "icon_source": "rules",
       "kinds": [
-        "active"
+        "mix"
       ],
       "categories": [
-        "Offense"
+        "Offense",
+        "Defense",
+        "Support"
       ],
       "is_perk": false
     },
@@ -70233,15 +70254,14 @@
       "effects": [
         {
           "id": 34785,
-          "type": "CHANGE_STATS_ON_KILL",
+          "type": "ARMOR",
           "target": "SELF",
           "hit_chance": 1,
           "parameters": {
-            "bg_vfx_node_name": "bg_berserk_vortex",
-            "fg_vfx_node_name": "fg_berserk_vortex",
-            "damage_multiplier": 0.95,
-            "max_kills": 2,
-            "tid_damage_multiplier": "DAMAGE INCREASED!!!"
+            "percentageValue": 0.65,
+            "dragonLife": "receiver",
+            "statusIcon": "/mobile/ui/generic_sprites/ux-skills/HD/ic-status-armor-positive.png",
+            "effectName": "tid_skill_armor_effect_name"
           },
           "trigger": [],
           "passives": [],
@@ -70249,7 +70269,7 @@
         }
       ],
       "effect_types": [
-        "CHANGE_STATS_ON_KILL"
+        "ARMOR"
       ],
       "targets": [
         "SELF"
@@ -70258,27 +70278,37 @@
       "elements": [],
       "element_names": [],
       "attack_ids": [],
-      "passive_ids": [],
+      "passive_ids": [
+        347861
+      ],
       "post_ids": [],
       "aura_ids": [],
-      "status_icons": [],
+      "status_icons": [
+        3
+      ],
       "usage_count": 0,
       "dragon_count": 0,
-      "skin_count": 0,
+      "skin_count": 1,
       "dragons": [],
-      "skins": [],
+      "skins": [
+        [
+          3424,
+          "p",
+          347861
+        ]
+      ],
       "titan_count": 0,
       "titans": [],
-      "icon": "post",
+      "icon": "passive",
       "icons": [
-        "post"
+        "passive"
       ],
       "icon_source": "rules",
       "kinds": [
-        "post"
+        "passive"
       ],
       "categories": [
-        "Offense"
+        "Defense"
       ],
       "is_perk": false
     },
@@ -271092,8 +271122,8 @@
       "name": "Duskfall Bulwark+",
       "ingame_name": "Duskfall Bulwark+",
       "config_name": "Apex of Dusk Attack 1 Skin",
-      "element": "ph",
-      "element_name": "Physical",
+      "element": "pr",
+      "element_name": "Primal",
       "skill_id": 34785,
       "skilled": true,
       "kind": "active",
@@ -271104,27 +271134,32 @@
       "ui_damage": 3000,
       "training_time": 172800,
       "effect_types": [
-        "GIVE_PASSIVE",
-        "OVERDRIVE"
+        "ACTIVATE_AURA",
+        "DAMAGE"
       ],
       "targets": [
-        "ENEMY",
-        "SELF"
+        "ALLY_TEAM",
+        "ENEMY"
       ],
       "effect_count": 2,
-      "multiplier": 2.4,
-      "status_icons": [
-        5
-      ],
-      "card_status_icons": [
-        5
-      ],
+      "multiplier": 1.6,
+      "status_icons": [],
+      "card_status_icons": [],
       "order": 1733,
       "usage_count": 0,
       "dragon_count": 0,
-      "skin_count": 0,
+      "skin_count": 1,
       "dragons": [],
-      "skins": [],
+      "skins": [
+        [
+          3424,
+          "t"
+        ],
+        [
+          3424,
+          "b"
+        ]
+      ],
       "titan_count": 0,
       "titans": [],
       "triggers": [
@@ -271133,7 +271168,9 @@
       "random_from": [],
       "random_to": [],
       "categories": [
-        "Offense"
+        "Offense",
+        "Defense",
+        "Support"
       ]
     },
     {
@@ -271185,8 +271222,8 @@
       "name": "Apex of Dusk Attack 4",
       "ingame_name": "tid_skiill_name_apexofdusk4",
       "config_name": "Apex of Dusk Attack 4",
-      "element": "ph",
-      "element_name": "Physical",
+      "element": "m",
+      "element_name": "Metal",
       "skill_id": null,
       "skilled": false,
       "kind": "",
@@ -271241,13 +271278,15 @@
       "ui_damage": 2700,
       "training_time": 172800,
       "effect_types": [
-        "HEAL"
+        "CLEANSE",
+        "DAMAGE"
       ],
       "targets": [
-        "ALLY_TEAM"
+        "ALLY_TEAM",
+        "ENEMY"
       ],
-      "effect_count": 1,
-      "multiplier": 3.0,
+      "effect_count": 2,
+      "multiplier": 1.3,
       "status_icons": [],
       "card_status_icons": [],
       "order": 1736,
@@ -271277,6 +271316,7 @@
       "random_from": [],
       "random_to": [],
       "categories": [
+        "Offense",
         "Recovery",
         "Support"
       ]
@@ -271346,8 +271386,8 @@
       "name": "Apex of Dusk Attack 4 Trained",
       "ingame_name": "tid_skiill_name_apexofdusk4_trained",
       "config_name": "Apex of Dusk Attack 4 Trained",
-      "element": "ph",
-      "element_name": "Physical",
+      "element": "m",
+      "element_name": "Metal",
       "skill_id": null,
       "skilled": false,
       "kind": "",
@@ -327958,18 +327998,16 @@
     {
       "icon": "active",
       "card": {
-        "desc": "Restores all allies' health equal to a total of 300% of the user's damage, divided evenly among all allies.",
+        "desc": "Deals 130% damage to the opponent.",
         "source": "template",
         "params": [
           {
             "label": "Multiplier",
-            "value": "3x"
+            "value": "1.3x"
           },
           {
             "label": "Damage",
-            "value": "2,200",
-            "cls": "green",
-            "info": "msg:This effect restores health instead of dealing damage, so this value is not damage."
+            "value": "2,200"
           }
         ],
         "note": null
@@ -327981,17 +328019,17 @@
       "post_ids": [],
       "gives": [],
       "id": 34784,
-      "effect_type": "HEAL",
+      "effect_type": "DAMAGE",
       "effect_types": [
-        "HEAL"
+        "DAMAGE"
       ],
-      "target": "ALLY_TEAM",
+      "target": "ENEMY",
       "targets": [
-        "ALLY_TEAM"
+        "ENEMY"
       ],
       "hit_chance": 1,
       "params": {
-        "multiplier": 3,
+        "multiplier": 1.3,
         "damage": 2200
       },
       "name": "Evensong",
@@ -328004,7 +328042,7 @@
       "kinds": [
         "active"
       ],
-      "multiplier": 3.0,
+      "multiplier": 1.3,
       "effect_count": 1,
       "status_icons": [],
       "give_icons": [],
@@ -328019,11 +328057,10 @@
       "titan_count": 0,
       "order": 745,
       "categories": [
-        "Recovery",
-        "Support"
+        "Offense"
       ],
       "is_perk": false,
-      "icon_file": "skills-icon/effects/ic-effect-heal.png",
+      "icon_file": "skills-icon/effects/ic-effect-damage.png",
       "icon_fit": "status"
     },
     {
@@ -328097,24 +328134,16 @@
     {
       "icon": "active",
       "card": {
-        "desc": "Deals 240% damage to the opponent, deals 60% more damage to an opponent with Shield and 310% more damage to an opponent with armor; any remaining damage carries over to another opponent. This attack bypassing dodge and block damage abilities, while instantly destroying Shield and damage reduction abilities.",
+        "desc": "Deals 160% damage to the opponent.",
         "source": "template",
         "params": [
           {
             "label": "Multiplier",
-            "value": "2.4x"
+            "value": "1.6x"
           },
           {
-            "label": "Carry Damage",
-            "value": "Yes"
-          },
-          {
-            "label": "Shield Bonus",
-            "value": "+60%"
-          },
-          {
-            "label": "Armor Bonus",
-            "value": "+310%"
+            "label": "Damage",
+            "value": "2,600"
           }
         ],
         "note": null
@@ -328126,9 +328155,9 @@
       "post_ids": [],
       "gives": [],
       "id": 34788,
-      "effect_type": "OVERDRIVE",
+      "effect_type": "DAMAGE",
       "effect_types": [
-        "OVERDRIVE"
+        "DAMAGE"
       ],
       "target": "ENEMY",
       "targets": [
@@ -328136,10 +328165,8 @@
       ],
       "hit_chance": 1,
       "params": {
-        "multiplier": 2.4,
-        "damage": 2600,
-        "shieldMultiplier": 0.6,
-        "armorMultiplier": 3.1
+        "multiplier": 1.6,
+        "damage": 2600
       },
       "name": "Duskfall Bulwark+",
       "description": "A stronger Duskfall Bulwark.",
@@ -328149,36 +328176,42 @@
       ],
       "cooldown": 2,
       "kinds": [
-        "active"
+        "mix"
       ],
-      "multiplier": 2.4,
+      "multiplier": 1.6,
       "effect_count": 1,
       "status_icons": [],
       "give_icons": [],
       "label": null,
       "dragons": [],
-      "skins": [],
+      "skins": [
+        3424
+      ],
       "titans": [],
       "dragon_count": 0,
-      "skin_count": 0,
+      "skin_count": 1,
       "titan_count": 0,
       "order": 747,
       "categories": [
         "Offense"
       ],
       "is_perk": false,
-      "icon_file": "skills-icon/effects/ic-effect-overdrive.png",
-      "icon_fit": "flat"
+      "icon_file": "skills-icon/effects/ic-effect-damage.png",
+      "icon_fit": "status"
     },
     {
       "icon": "passive",
       "card": {
-        "desc": "Upon knockout of the user, a defeated ally will be revived with 70% of their original life points. If there is no defeated ally, restores an ally's life points instead.",
+        "desc": "Has a 100% chance to prevent all opponents from using skills for 2 turns.",
         "source": "template",
         "params": [
           {
-            "label": "Revive HP",
-            "value": "70%"
+            "label": "Silence Chance",
+            "value": "100%"
+          },
+          {
+            "label": "Duration",
+            "value": "2 turn(s)"
           }
         ],
         "note": null
@@ -328190,13 +328223,13 @@
       "post_ids": [],
       "gives": [],
       "id": 34782,
-      "effect_type": "REINCARNATION",
+      "effect_type": "SILENCE",
       "effect_types": [
-        "REINCARNATION"
+        "SILENCE"
       ],
-      "target": "ALLY_TEAM",
+      "target": "ENEMY_TEAM",
       "targets": [
-        "ALLY_TEAM"
+        "ENEMY_TEAM"
       ],
       "hit_chance": 1,
       "params": {},
@@ -328212,7 +328245,9 @@
       ],
       "multiplier": null,
       "effect_count": 1,
-      "status_icons": [],
+      "status_icons": [
+        0
+      ],
       "give_icons": [],
       "label": null,
       "dragons": [
@@ -328225,27 +328260,26 @@
       "titan_count": 0,
       "order": 748,
       "categories": [
-        "Revival",
-        "Recovery",
-        "Support"
+        "Debuff",
+        "Control & Tempo"
       ],
       "is_perk": false,
-      "icon_file": "skills-icon/effects/ic-effect-reincarnation.png",
+      "icon_file": "skills-icon/effects/ic-status-silence.png",
       "icon_fit": "flat"
     },
     {
-      "icon": "post",
+      "icon": "passive",
       "card": {
-        "desc": "Increases the user's damage by 88% after knocking out up to 2 opponents.",
+        "desc": "Adds extra life points to the user at the start of battle, equal to 30% of their main life points.",
         "source": "template",
         "params": [
           {
-            "label": "Multiplier",
-            "value": "0.88x"
+            "label": "Armor Points",
+            "value": "30%"
           },
           {
-            "label": "Max Kills",
-            "value": "2"
+            "label": "Duration",
+            "value": "N/A"
           }
         ],
         "note": null
@@ -328257,9 +328291,9 @@
       "post_ids": [],
       "gives": [],
       "id": 34781,
-      "effect_type": "CHANGE_STATS_ON_KILL",
+      "effect_type": "ARMOR",
       "effect_types": [
-        "CHANGE_STATS_ON_KILL"
+        "ARMOR"
       ],
       "target": "SELF",
       "targets": [
@@ -328275,11 +328309,13 @@
       ],
       "cooldown": 0,
       "kinds": [
-        "post"
+        "passive"
       ],
       "multiplier": null,
       "effect_count": 1,
-      "status_icons": [],
+      "status_icons": [
+        3
+      ],
       "give_icons": [],
       "label": null,
       "dragons": [
@@ -328292,11 +328328,9 @@
       "titan_count": 0,
       "order": 749,
       "categories": [
-        "Offense"
+        "Defense"
       ],
-      "is_perk": false,
-      "icon_file": "skills-icon/effects/ic-effect-damage-up.png",
-      "icon_fit": "status"
+      "is_perk": false
     },
     {
       "icon": "mix",
@@ -328366,18 +328400,21 @@
       "is_perk": false
     },
     {
-      "icon": "active",
+      "icon": "mix",
       "card": {
-        "desc": "Applies Exhaustion to the user. This effect lasts for 3 turns.",
+        "desc": "Activates Guard Shield to all allies.",
         "source": "template",
         "params": [
           {
-            "label": "Passive ID",
-            "value": "#82"
+            "label": "Aura Effect",
+            "value": "Guard",
+            "aura_ids": [
+              27
+            ]
           },
           {
-            "label": "Add Randomly",
-            "value": "No"
+            "label": "Duration",
+            "value": "3 turn(s)"
           }
         ],
         "note": null
@@ -328387,22 +328424,18 @@
       ],
       "passive_ids": [],
       "post_ids": [],
-      "gives": [
-        82
-      ],
+      "gives": [],
       "id": 34789,
-      "effect_type": "GIVE_PASSIVE",
+      "effect_type": "ACTIVATE_AURA",
       "effect_types": [
-        "GIVE_PASSIVE"
+        "ACTIVATE_AURA"
       ],
-      "target": "SELF",
+      "target": "ALLY_TEAM",
       "targets": [
-        "SELF"
+        "ALLY_TEAM"
       ],
       "hit_chance": 1,
-      "params": {
-        "maxStacks": 1
-      },
+      "params": {},
       "name": "Duskfall Bulwark+",
       "description": "A stronger Duskfall Bulwark.",
       "skill_id": 34785,
@@ -328411,52 +328444,55 @@
       ],
       "cooldown": 2,
       "kinds": [
-        "active"
+        "mix"
       ],
       "multiplier": null,
       "effect_count": 1,
       "status_icons": [],
-      "give_icons": [
-        5
-      ],
+      "give_icons": [],
       "label": null,
       "dragons": [],
-      "skins": [],
+      "skins": [
+        3424
+      ],
       "titans": [],
       "dragon_count": 0,
-      "skin_count": 0,
+      "skin_count": 1,
       "titan_count": 0,
       "order": 751,
-      "categories": [],
-      "is_perk": false,
-      "icon_file": "skills-icon/effects/ic-effect-give-passive-ally-negative.png",
-      "icon_fit": "skill"
+      "categories": [
+        "Defense",
+        "Support"
+      ],
+      "is_perk": false
     },
     {
-      "icon": "post",
+      "icon": "passive",
       "card": {
-        "desc": "Increases the user's damage by 95% after knocking out up to 2 opponents.",
+        "desc": "Adds extra life points to the user at the start of battle, equal to 65% of their main life points.",
         "source": "template",
         "params": [
           {
-            "label": "Multiplier",
-            "value": "0.95x"
+            "label": "Armor Points",
+            "value": "65%"
           },
           {
-            "label": "Max Kills",
-            "value": "2"
+            "label": "Duration",
+            "value": "N/A"
           }
         ],
         "note": null
       },
       "attack_ids": [],
-      "passive_ids": [],
+      "passive_ids": [
+        347861
+      ],
       "post_ids": [],
       "gives": [],
       "id": 34785,
-      "effect_type": "CHANGE_STATS_ON_KILL",
+      "effect_type": "ARMOR",
       "effect_types": [
-        "CHANGE_STATS_ON_KILL"
+        "ARMOR"
       ],
       "target": "SELF",
       "targets": [
@@ -328472,26 +328508,28 @@
       ],
       "cooldown": 0,
       "kinds": [
-        "post"
+        "passive"
       ],
       "multiplier": null,
       "effect_count": 1,
-      "status_icons": [],
+      "status_icons": [
+        3
+      ],
       "give_icons": [],
       "label": null,
       "dragons": [],
-      "skins": [],
+      "skins": [
+        3424
+      ],
       "titans": [],
       "dragon_count": 0,
-      "skin_count": 0,
+      "skin_count": 1,
       "titan_count": 0,
       "order": 752,
       "categories": [
-        "Offense"
+        "Defense"
       ],
-      "is_perk": false,
-      "icon_file": "skills-icon/effects/ic-effect-damage-up.png",
-      "icon_fit": "status"
+      "is_perk": false
     },
     {
       "icon": "passive",
@@ -331314,7 +331352,8 @@
         "note": null
       },
       "attack_ids": [
-        1680
+        1680,
+        347802
       ],
       "passive_ids": [],
       "post_ids": [],
@@ -331334,7 +331373,8 @@
       "description": "Cleanses the user and all allies of negative effects, heals the team a lot and deals a little damage. Now improved!",
       "skill_id": 613,
       "skill_ids": [
-        613
+        613,
+        34784
       ],
       "cooldown": 3,
       "kinds": [
@@ -331345,10 +331385,12 @@
       "status_icons": [],
       "give_icons": [],
       "label": null,
-      "dragons": [],
+      "dragons": [
+        3478
+      ],
       "skins": [],
       "titans": [],
-      "dragon_count": 0,
+      "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
       "order": 794,
@@ -340209,14 +340251,16 @@
       "special_icon": 1,
       "cooldown": 0,
       "effect_types": [
-        "CHANGE_STATS_ON_KILL"
+        "ARMOR"
       ],
       "targets": [
         "SELF"
       ],
       "effect_count": 1,
       "multiplier": null,
-      "status_icons": [],
+      "status_icons": [
+        3
+      ],
       "dragons": [
         3478
       ],
@@ -340226,20 +340270,20 @@
       "skin_count": 0,
       "titan_count": 0,
       "order": 129,
-      "trigger": "Caster Kills Enemy",
+      "trigger": "Start of Battle",
       "durations": [],
       "effects": [
         {
           "id": 34781,
-          "type": "CHANGE_STATS_ON_KILL",
+          "type": "ARMOR",
           "target": "SELF"
         }
       ],
-      "config_name": "Apex of Day Passive - 1",
+      "config_name": "Apex of Dusk Passive - 1",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Dusk Mantle",
       "categories": [
-        "Offense"
+        "Defense"
       ],
       "is_perk": false
     },
@@ -340252,14 +340296,16 @@
       "special_icon": 1,
       "cooldown": 0,
       "effect_types": [
-        "REINCARNATION"
+        "SILENCE"
       ],
       "targets": [
-        "ALLY_TEAM"
+        "ENEMY_TEAM"
       ],
       "effect_count": 1,
       "multiplier": null,
-      "status_icons": [],
+      "status_icons": [
+        0
+      ],
       "dragons": [
         3478
       ],
@@ -340269,22 +340315,21 @@
       "skin_count": 0,
       "titan_count": 0,
       "order": 130,
-      "trigger": "Caster Defeated",
+      "trigger": null,
       "durations": [],
       "effects": [
         {
           "id": 34782,
-          "type": "REINCARNATION",
-          "target": "ALLY_TEAM"
+          "type": "SILENCE",
+          "target": "ENEMY_TEAM"
         }
       ],
-      "config_name": "Apex of Day Passive - 2",
+      "config_name": "Apex of Dusk Passive - 2",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Hush of Dusk",
       "categories": [
-        "Revival",
-        "Recovery",
-        "Support"
+        "Debuff",
+        "Control & Tempo"
       ],
       "is_perk": false
     },
@@ -341281,6 +341326,51 @@
       "is_perk": false
     },
     {
+      "kind": "passive",
+      "id": 347861,
+      "name": "Dusk Mantle+",
+      "description": "A stronger Dusk Mantle.",
+      "skill_id": 34786,
+      "special_icon": 1,
+      "cooldown": 0,
+      "effect_types": [
+        "ARMOR"
+      ],
+      "targets": [
+        "SELF"
+      ],
+      "effect_count": 1,
+      "multiplier": null,
+      "status_icons": [
+        3
+      ],
+      "dragons": [],
+      "skins": [
+        3424
+      ],
+      "titans": [],
+      "dragon_count": 0,
+      "skin_count": 1,
+      "titan_count": 0,
+      "order": 152,
+      "trigger": "Start of Battle",
+      "durations": [],
+      "effects": [
+        {
+          "id": 34785,
+          "type": "ARMOR",
+          "target": "SELF"
+        }
+      ],
+      "config_name": "Apex of Dusk Passive - 1 skin",
+      "effect_vfx": "generic_hidden_vfx",
+      "ingame_name": "Dusk Mantle+",
+      "categories": [
+        "Defense"
+      ],
+      "is_perk": false
+    },
+    {
       "kind": "post",
       "id": 1,
       "name": "Berserk",
@@ -341307,7 +341397,7 @@
       "dragon_count": 1,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 152,
+      "order": 153,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341350,7 +341440,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 153,
+      "order": 154,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341393,7 +341483,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 154,
+      "order": 155,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341436,7 +341526,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 155,
+      "order": 156,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341479,7 +341569,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 156,
+      "order": 157,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341522,7 +341612,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 157,
+      "order": 158,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341566,7 +341656,7 @@
       "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 158,
+      "order": 159,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341610,7 +341700,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 159,
+      "order": 160,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341655,7 +341745,7 @@
       "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 160,
+      "order": 161,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341699,7 +341789,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 161,
+      "order": 162,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341749,7 +341839,7 @@
       "dragon_count": 6,
       "skin_count": 0,
       "titan_count": 1,
-      "order": 162,
+      "order": 163,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341795,7 +341885,7 @@
       "dragon_count": 1,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 163,
+      "order": 164,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341844,7 +341934,7 @@
       "dragon_count": 0,
       "skin_count": 6,
       "titan_count": 0,
-      "order": 164,
+      "order": 165,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341887,7 +341977,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 165,
+      "order": 166,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341930,7 +342020,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 166,
+      "order": 167,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341973,7 +342063,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 167,
+      "order": 168,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342016,7 +342106,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 168,
+      "order": 169,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342060,7 +342150,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 169,
+      "order": 170,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342103,7 +342193,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 170,
+      "order": 171,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342146,7 +342236,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 171,
+      "order": 172,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342189,7 +342279,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 172,
+      "order": 173,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342233,7 +342323,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 173,
+      "order": 174,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342277,7 +342367,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 174,
+      "order": 175,
       "trigger": null,
       "durations": [],
       "effects": [
@@ -342333,7 +342423,7 @@
       "dragon_count": 6,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 175,
+      "order": 176,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -342412,7 +342502,7 @@
       "dragon_count": 5,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 176,
+      "order": 177,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -342484,7 +342574,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 177,
+      "order": 178,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -342549,7 +342639,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 178,
+      "order": 179,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -342614,7 +342704,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 179,
+      "order": 180,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -342695,7 +342785,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 180,
+      "order": 181,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -342759,7 +342849,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 181,
+      "order": 182,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -342824,7 +342914,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 182,
+      "order": 183,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -342887,7 +342977,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 183,
+      "order": 184,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -342955,7 +343045,7 @@
       "dragon_count": 1,
       "skin_count": 2,
       "titan_count": 0,
-      "order": 184,
+      "order": 185,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343028,7 +343118,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 185,
+      "order": 186,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343094,7 +343184,7 @@
       "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 186,
+      "order": 187,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343166,7 +343256,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 187,
+      "order": 188,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343237,7 +343327,7 @@
       "dragon_count": 2,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 188,
+      "order": 189,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343311,7 +343401,7 @@
       "dragon_count": 0,
       "skin_count": 2,
       "titan_count": 0,
-      "order": 189,
+      "order": 190,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343378,7 +343468,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 190,
+      "order": 191,
       "trigger": "Attack Moves",
       "lbp_id": 5,
       "durations": [
@@ -343439,7 +343529,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 191,
+      "order": 192,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343503,7 +343593,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 192,
+      "order": 193,
       "trigger": null,
       "lbp_id": 6,
       "durations": [
@@ -343564,7 +343654,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 193,
+      "order": 194,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343629,7 +343719,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 194,
+      "order": 195,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343695,7 +343785,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 195,
+      "order": 196,
       "trigger": "Attack Moves",
       "lbp_id": 10,
       "durations": [
@@ -343752,7 +343842,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 196,
+      "order": 197,
       "trigger": null,
       "lbp_id": 12,
       "durations": [
@@ -343806,7 +343896,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 197,
+      "order": 198,
       "trigger": "Attack Moves",
       "lbp_id": 13,
       "durations": [
@@ -343869,7 +343959,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 198,
+      "order": 199,
       "trigger": "Attack Moves",
       "lbp_id": 14,
       "durations": [
@@ -343926,7 +344016,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 199,
+      "order": 200,
       "trigger": null,
       "lbp_id": 15,
       "durations": [
@@ -343974,7 +344064,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 200,
+      "order": 201,
       "trigger": null,
       "lbp_id": 19,
       "durations": [
@@ -344030,7 +344120,7 @@
       "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 201,
+      "order": 202,
       "trigger": "Attack Moves",
       "lbp_id": 20,
       "durations": [
@@ -344095,7 +344185,7 @@
       "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 202,
+      "order": 203,
       "trigger": "Attack Moves",
       "lbp_id": 21,
       "durations": [
@@ -344172,7 +344262,7 @@
       "dragon_count": 5,
       "skin_count": 3,
       "titan_count": 1,
-      "order": 203,
+      "order": 204,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -344263,6 +344353,7 @@
       "skill_ids": [
         265,
         34783,
+        34785,
         442
       ],
       "special_icon": null,
@@ -344274,7 +344365,7 @@
       "targets": [
         "ALLY_TEAM"
       ],
-      "effect_count": 3,
+      "effect_count": 4,
       "multiplier": null,
       "aura_vfx": "guard_shield",
       "status_icons": [],
@@ -344283,13 +344374,14 @@
       ],
       "skins": [
         3278,
-        3383
+        3383,
+        3424
       ],
       "titans": [],
       "dragon_count": 1,
-      "skin_count": 2,
+      "skin_count": 3,
       "titan_count": 0,
-      "order": 204,
+      "order": 205,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -344314,6 +344406,14 @@
         },
         {
           "id": 34787,
+          "type": "ACTIVATE_AURA",
+          "target": "ALLY_TEAM",
+          "auras": [
+            27
+          ]
+        },
+        {
+          "id": 34789,
           "type": "ACTIVATE_AURA",
           "target": "ALLY_TEAM",
           "auras": [
@@ -344363,7 +344463,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 205,
+      "order": 206,
       "trigger": null,
       "lbp_id": null,
       "durations": [
@@ -344434,7 +344534,7 @@
       "dragon_count": 3,
       "skin_count": 3,
       "titan_count": 3,
-      "order": 206,
+      "order": 207,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -344522,7 +344622,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 207,
+      "order": 208,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -344586,7 +344686,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 208,
+      "order": 209,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -344651,7 +344751,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 209,
+      "order": 210,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -344715,7 +344815,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 210,
+      "order": 211,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -344789,7 +344889,7 @@
       "dragon_count": 2,
       "skin_count": 2,
       "titan_count": 0,
-      "order": 211,
+      "order": 212,
       "trigger": "Attack Moves",
       "lbp_id": 32,
       "durations": [
@@ -344858,7 +344958,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 212,
+      "order": 213,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -344920,7 +345020,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 213,
+      "order": 214,
       "trigger": null,
       "lbp_id": 33,
       "durations": [
@@ -344983,7 +345083,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 214,
+      "order": 215,
       "trigger": "Attack Moves",
       "lbp_id": 36,
       "durations": [
@@ -345046,7 +345146,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 215,
+      "order": 216,
       "trigger": "Attack Moves",
       "lbp_id": 37,
       "durations": [
@@ -345107,7 +345207,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 216,
+      "order": 217,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -345168,7 +345268,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 217,
+      "order": 218,
       "trigger": null,
       "lbp_id": 39,
       "durations": [
@@ -345218,7 +345318,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 218,
+      "order": 219,
       "trigger": null,
       "lbp_id": 40,
       "durations": [
@@ -346235,7 +346335,8 @@
         341,
         411,
         497,
-        786
+        786,
+        34782
       ],
       "auras": [],
       "skills": [
@@ -346244,11 +346345,13 @@
         349,
         377,
         504,
-        590
+        590,
+        34782
       ],
       "dragons": [
         3341,
         3459,
+        3478,
         3512
       ],
       "skins": [
@@ -346259,7 +346362,7 @@
       "titans": [
         6
       ],
-      "dragon_count": 3,
+      "dragon_count": 4,
       "skin_count": 3,
       "titan_count": 1,
       "is_perk": false
