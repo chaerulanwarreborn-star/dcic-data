@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:52:05Z",
+  "generated_at": "2026-12-11T10:36:06Z",
   "schema_version": 3,
   "count": 653,
   "linked_count": 342,
@@ -209,7 +209,7 @@
       {
         "key": "aegis",
         "asset": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/generic_sprites/dc-ui-family-insignia_hypno/HD/dc-ui-family-insignia_hypno.png",
-        "label": "Aegis Team"
+        "label": "Aegis Family"
       },
       {
         "key": "vip",
@@ -480,7 +480,8 @@
     "tid_battle_counter_attack": "COUNTER!",
     "tid_crit_effect_name": "Critical Chance",
     "tid_skill_armor_effect_name": "Armor",
-    "tid_minbreak": "MIND BREAK??!!"
+    "tid_minbreak": "MIND BREAK??!!",
+    "tid_cleansed": "CLEANSED!"
   },
   "dragon_index": {
     "1000": [
@@ -29723,7 +29724,7 @@
       ]
     ],
     "3520": [
-      "High Aegis Brontide",
+      "High Aegis Brontide Dragon",
       "H",
       "3520_dragon_highaegisbrontide",
       [
@@ -29771,7 +29772,7 @@
       ]
     ],
     "3523": [
-      "High Aegis Metachronos",
+      "High Aegis Metachronos Dragon",
       "H",
       "3523_dragon_highaegismetachronos",
       [
@@ -50149,12 +50150,12 @@
         ],
         [
           3071,
-          "b",
+          "t",
           1468
         ],
         [
           3071,
-          "t",
+          "b",
           1468
         ]
       ],
@@ -55118,12 +55119,12 @@
       "skins": [
         [
           3261,
-          "b",
+          "t",
           1044
         ],
         [
           3261,
-          "t",
+          "b",
           1044
         ]
       ],
@@ -57931,12 +57932,12 @@
       "skins": [
         [
           3308,
-          "b",
+          "t",
           1170
         ],
         [
           3308,
-          "t",
+          "b",
           1170
         ]
       ],
@@ -58603,12 +58604,12 @@
       "skins": [
         [
           3291,
-          "b",
+          "t",
           1232
         ],
         [
           3291,
-          "t",
+          "b",
           1232
         ]
       ],
@@ -58756,12 +58757,12 @@
       "skins": [
         [
           3314,
-          "b",
+          "t",
           1261
         ],
         [
           3314,
-          "t",
+          "b",
           1261
         ],
         [
@@ -59173,12 +59174,12 @@
       "skins": [
         [
           3285,
-          "b",
+          "t",
           1306
         ],
         [
           3285,
-          "t",
+          "b",
           1306
         ]
       ],
@@ -60307,12 +60308,12 @@
       "skins": [
         [
           3299,
-          "b",
+          "t",
           1315
         ],
         [
           3299,
-          "t",
+          "b",
           1315
         ]
       ],
@@ -60659,12 +60660,12 @@
       "skins": [
         [
           3301,
-          "b",
+          "t",
           1317
         ],
         [
           3301,
-          "t",
+          "b",
           1317
         ]
       ],
@@ -61365,12 +61366,12 @@
       "skins": [
         [
           3312,
-          "b",
+          "t",
           1321
         ],
         [
           3312,
-          "t",
+          "b",
           1321
         ]
       ],
@@ -61998,12 +61999,12 @@
       "skins": [
         [
           3297,
-          "b",
+          "t",
           1327
         ],
         [
           3297,
-          "t",
+          "b",
           1327
         ]
       ],
@@ -62073,12 +62074,12 @@
       "skins": [
         [
           3297,
-          "b",
+          "t",
           1328
         ],
         [
           3297,
-          "t",
+          "b",
           1328
         ]
       ],
@@ -62511,12 +62512,12 @@
       "skins": [
         [
           3304,
-          "b",
+          "t",
           1332
         ],
         [
           3304,
-          "t",
+          "b",
           1332
         ]
       ],
@@ -62773,12 +62774,12 @@
       "skins": [
         [
           3303,
-          "b",
+          "t",
           1330
         ],
         [
           3303,
-          "t",
+          "b",
           1330
         ]
       ],
@@ -62871,12 +62872,12 @@
       "skins": [
         [
           3306,
-          "b",
+          "t",
           1334
         ],
         [
           3306,
-          "t",
+          "b",
           1334
         ]
       ],
@@ -63242,12 +63243,12 @@
       "skins": [
         [
           3319,
-          "b",
+          "t",
           1339
         ],
         [
           3319,
-          "t",
+          "b",
           1339
         ]
       ],
@@ -63398,12 +63399,12 @@
       "skins": [
         [
           3320,
-          "b",
+          "t",
           1337
         ],
         [
           3320,
-          "t",
+          "b",
           1337
         ]
       ],
@@ -63625,12 +63626,12 @@
       "skins": [
         [
           3323,
-          "b",
+          "t",
           1341
         ],
         [
           3323,
-          "t",
+          "b",
           1341
         ]
       ],
@@ -63717,12 +63718,12 @@
       "skins": [
         [
           3325,
-          "b",
+          "t",
           1343
         ],
         [
           3325,
-          "t",
+          "b",
           1343
         ]
       ],
@@ -64344,12 +64345,12 @@
       "skins": [
         [
           3328,
-          "b",
+          "t",
           1347
         ],
         [
           3328,
-          "t",
+          "b",
           1347
         ]
       ],
@@ -64668,12 +64669,12 @@
       "skins": [
         [
           3330,
-          "b",
+          "t",
           1350
         ],
         [
           3330,
-          "t",
+          "b",
           1350
         ]
       ],
@@ -64744,12 +64745,12 @@
       "skins": [
         [
           3333,
-          "b",
+          "t",
           1352
         ],
         [
           3333,
-          "t",
+          "b",
           1352
         ]
       ],
@@ -65193,12 +65194,12 @@
       "skins": [
         [
           3335,
-          "b",
+          "t",
           1354
         ],
         [
           3335,
-          "t",
+          "b",
           1354
         ]
       ],
@@ -65371,12 +65372,12 @@
       "skins": [
         [
           3339,
-          "b",
+          "t",
           1357
         ],
         [
           3339,
-          "t",
+          "b",
           1357
         ]
       ],
@@ -65560,12 +65561,12 @@
       "skins": [
         [
           3336,
-          "b",
+          "t",
           1359
         ],
         [
           3336,
-          "t",
+          "b",
           1359
         ]
       ],
@@ -66303,12 +66304,12 @@
       "skins": [
         [
           3348,
-          "b",
+          "t",
           1369
         ],
         [
           3348,
-          "t",
+          "b",
           1369
         ]
       ],
@@ -68408,12 +68409,12 @@
       "skins": [
         [
           3357,
-          "b",
+          "t",
           1442
         ],
         [
           3357,
-          "t",
+          "b",
           1442
         ]
       ],
@@ -69200,12 +69201,12 @@
       "skins": [
         [
           4000,
-          "b",
+          "t",
           347605
         ],
         [
           4000,
-          "t",
+          "b",
           347605
         ]
       ],
@@ -69881,7 +69882,7 @@
       "id": 34782,
       "order": 425,
       "name": "Hush of Dusk",
-      "description": "tid_skill_description_apexofdusk_passive_2",
+      "description": "Silences the Battlefield upon entry.",
       "cooldown": 0,
       "effects": [
         {
@@ -69947,7 +69948,7 @@
     {
       "id": 34783,
       "order": 426,
-      "name": "tid_skill_name_apexofdusk_active_1",
+      "name": "Duskfall Bulwark",
       "description": "Deals damage and reduces damage dealt to the user and allies for several turns.",
       "cooldown": 2,
       "effects": [
@@ -70126,7 +70127,7 @@
       "id": 34785,
       "order": 428,
       "name": "Duskfall Bulwark+",
-      "description": "tid_skill_description_apexofdusk_active_1_skin",
+      "description": "A stronger Duskfall Bulwark.",
       "cooldown": 2,
       "effects": [
         {
@@ -70226,8 +70227,8 @@
     {
       "id": 34786,
       "order": 429,
-      "name": "tid_skill_name_apexofdusk_passive_1_skin",
-      "description": "tid_skill_description_apexofdusk_passive_1_skin",
+      "name": "Dusk Mantle+",
+      "description": "A stronger Dusk Mantle.",
       "cooldown": 0,
       "effects": [
         {
@@ -70588,12 +70589,12 @@
       "skins": [
         [
           3363,
-          "b",
+          "t",
           1448
         ],
         [
           3363,
-          "t",
+          "b",
           1448
         ]
       ],
@@ -71234,12 +71235,12 @@
       "skins": [
         [
           3367,
-          "b",
+          "t",
           1453
         ],
         [
           3367,
-          "t",
+          "b",
           1453
         ]
       ],
@@ -71982,12 +71983,12 @@
       "skins": [
         [
           3374,
-          "b",
+          "t",
           1460
         ],
         [
           3374,
-          "t",
+          "b",
           1460
         ]
       ],
@@ -73008,12 +73009,12 @@
       "skins": [
         [
           3383,
-          "b",
+          "t",
           1474
         ],
         [
           3383,
-          "t",
+          "b",
           1474
         ]
       ],
@@ -73377,12 +73378,12 @@
       "skins": [
         [
           3390,
-          "b",
+          "t",
           1481
         ],
         [
           3390,
-          "t",
+          "b",
           1481
         ]
       ],
@@ -73948,12 +73949,12 @@
       "skins": [
         [
           3398,
-          "b",
+          "t",
           1491
         ],
         [
           3398,
-          "t",
+          "b",
           1491
         ]
       ],
@@ -75113,12 +75114,12 @@
       "skins": [
         [
           3400,
-          "b",
+          "t",
           1497
         ],
         [
           3400,
-          "t",
+          "b",
           1497
         ]
       ],
@@ -75719,12 +75720,12 @@
       "skins": [
         [
           3403,
-          "b",
+          "t",
           1504
         ],
         [
           3403,
-          "t",
+          "b",
           1504
         ]
       ],
@@ -76021,12 +76022,12 @@
       "skins": [
         [
           3413,
-          "b",
+          "t",
           15051
         ],
         [
           3413,
-          "t",
+          "b",
           15051
         ]
       ],
@@ -76305,12 +76306,12 @@
       "skins": [
         [
           3412,
-          "b",
+          "t",
           1511
         ],
         [
           3412,
-          "t",
+          "b",
           1511
         ]
       ],
@@ -82570,12 +82571,12 @@
       "skins": [
         [
           3416,
-          "b",
+          "t",
           1604
         ],
         [
           3416,
-          "t",
+          "b",
           1604
         ]
       ],
@@ -82867,12 +82868,12 @@
       "skins": [
         [
           3426,
-          "b",
+          "t",
           16051
         ],
         [
           3426,
-          "t",
+          "b",
           16051
         ]
       ],
@@ -83453,12 +83454,12 @@
       "skins": [
         [
           3425,
-          "b",
+          "t",
           16131
         ],
         [
           3425,
-          "t",
+          "b",
           16131
         ]
       ],
@@ -83701,52 +83702,52 @@
       "skins": [
         [
           3419,
-          "b",
+          "t",
           1612
         ],
         [
           3419,
-          "t",
+          "b",
           1612
         ],
         [
           3430,
-          "b",
+          "t",
           1621
         ],
         [
           3430,
-          "t",
+          "b",
           1621
         ],
         [
           3434,
-          "b",
+          "t",
           1628
         ],
         [
           3434,
-          "t",
+          "b",
           1628
         ],
         [
           3437,
-          "b",
+          "t",
           1637
         ],
         [
           3437,
-          "t",
+          "b",
           1637
         ],
         [
           3442,
-          "b",
+          "t",
           1649
         ],
         [
           3442,
-          "t",
+          "b",
           1649
         ]
       ],
@@ -85299,7 +85300,7 @@
       "id": 603,
       "order": 616,
       "name": "Mindbreak on Enter+",
-      "description": "When this dragon enters combat, it has a 35% chance to Mindbreak the enemy dragon for 3 turns.",
+      "description": "When this dragon enters combat, it has a 25% chance to Mindbreak the enemy dragon for 3 turns.",
       "cooldown": 0,
       "effects": [
         {
@@ -85373,7 +85374,7 @@
       "id": 604,
       "order": 617,
       "name": "Mindbreak on Death+",
-      "description": "When this dragon is defeated, it has a 35% chance to Mindbreak the enemy dragon for 3 turns.",
+      "description": "When this dragon is defeated, it has a 25% chance to Mindbreak the enemy dragon. Mindbreak lasts 3 turns, and the turn the next dragon enters counts.",
       "cooldown": 0,
       "effects": [
         {
@@ -85446,8 +85447,8 @@
     {
       "id": 605,
       "order": 618,
-      "name": "tid_skill_name_highaegisbrontide_1_aegis_cleanse",
-      "description": "tid_skill_description_highaegisbrontide_1_aegis_cleanse",
+      "name": "Aegis Surge",
+      "description": "Deals damage and cleanses the user of all negative effects.",
       "cooldown": 3,
       "effects": [
         {
@@ -85550,8 +85551,8 @@
     {
       "id": 606,
       "order": 619,
-      "name": "tid_skill_name_highaegisbrontide_1_aegis_cleanse_skin",
-      "description": "tid_skill_description_highaegisbrontide_1_aegis_cleanse_skin",
+      "name": "Aegis Surge+",
+      "description": "Deals damage, cleanses the user of all negative effects and heals the user over 2 turns. Now improved!",
       "cooldown": 3,
       "effects": [
         {
@@ -85655,8 +85656,8 @@
     {
       "id": 607,
       "order": 620,
-      "name": "tid_skill_name_highaegisbrontide_2_guard",
-      "description": "tid_skill_description_highaegisbrontide_2_guard",
+      "name": "Thunder Ward",
+      "description": "Deals damage and reduces damage dealt to the user and allies for several turns.",
       "cooldown": 3,
       "effects": [
         {
@@ -85754,8 +85755,8 @@
     {
       "id": 608,
       "order": 621,
-      "name": "tid_skill_name_highaegisbrontide_passive_bunker",
-      "description": "tid_skill_description_highaegisbrontide_passive_bunker",
+      "name": "Storm Bastion",
+      "description": "The user enters the battle with a Bunker, reducing the damage it takes and protecting it from critical hits.",
       "cooldown": 0,
       "effects": [
         {
@@ -85829,8 +85830,8 @@
     {
       "id": 609,
       "order": 622,
-      "name": "tid_skill_name_aegisradiance_1_aegis_armor",
-      "description": "tid_skill_description_aegisradiance_1_aegis_armor",
+      "name": "Mirror Aegis",
+      "description": "Cleanses the user of all negative effects, deals damage and grants Armor for several turns.",
       "cooldown": 3,
       "effects": [
         {
@@ -85953,8 +85954,8 @@
     {
       "id": 610,
       "order": 623,
-      "name": "tid_skill_name_aegisradiance_1_aegis_armor_skin",
-      "description": "tid_skill_description_aegisradiance_1_aegis_armor_skin",
+      "name": "Mirror Aegis+",
+      "description": "Cleanses the user of all negative effects, deals damage and grants strong Armor for several turns. Faster recovery. Now improved!",
       "cooldown": 2,
       "effects": [
         {
@@ -86061,8 +86062,8 @@
     {
       "id": 611,
       "order": 624,
-      "name": "tid_skill_name_aegisradiance_2_lifesteal",
-      "description": "tid_skill_description_aegisradiance_2_lifesteal",
+      "name": "Radiant Drain",
+      "description": "Deals damage and heals the user by a portion of the damage dealt.",
       "cooldown": 3,
       "effects": [
         {
@@ -86142,8 +86143,8 @@
     {
       "id": 612,
       "order": 625,
-      "name": "tid_skill_name_aegiscleansingflame_1_team_aegis",
-      "description": "tid_skill_description_aegiscleansingflame_1_team_aegis",
+      "name": "Purifying Blaze",
+      "description": "Cleanses the user and all allies of negative effects, heals the team and deals a little damage.",
       "cooldown": 3,
       "effects": [
         {
@@ -86262,8 +86263,8 @@
     {
       "id": 613,
       "order": 626,
-      "name": "tid_skill_name_aegiscleansingflame_1_team_aegis_skin",
-      "description": "tid_skill_description_aegiscleansingflame_1_team_aegis_skin",
+      "name": "Purifying Blaze+",
+      "description": "Cleanses the user and all allies of negative effects, heals the team a lot and deals a little damage. Now improved!",
       "cooldown": 3,
       "effects": [
         {
@@ -86366,8 +86367,8 @@
     {
       "id": 614,
       "order": 627,
-      "name": "tid_skill_name_aegiscleansingflame_2_all_enemies",
-      "description": "tid_skill_description_aegiscleansingflame_2_all_enemies",
+      "name": "Sweeping Embers",
+      "description": "Deals damage to all enemies.",
       "cooldown": 3,
       "effects": [
         {
@@ -86443,8 +86444,8 @@
     {
       "id": 615,
       "order": 628,
-      "name": "tid_skill_name_aegiscleansingflame_passive_death_cleanse",
-      "description": "tid_skill_description_aegiscleansingflame_passive_death_cleanse",
+      "name": "Last Flame",
+      "description": "When the user is knocked out, all allies are cleansed of negative effects.",
       "cooldown": 0,
       "effects": [
         {
@@ -86519,8 +86520,8 @@
     {
       "id": 616,
       "order": 629,
-      "name": "tid_skill_name_highaegismetachronos_1_team_aegis_hot",
-      "description": "tid_skill_description_highaegismetachronos_1_team_aegis_hot",
+      "name": "Time Restore",
+      "description": "Cleanses the user and all allies of negative effects, heals the team over several turns and deals a little damage.",
       "cooldown": 3,
       "effects": [
         {
@@ -86641,8 +86642,8 @@
     {
       "id": 617,
       "order": 630,
-      "name": "tid_skill_name_highaegismetachronos_1_team_aegis_hot_skin",
-      "description": "tid_skill_description_highaegismetachronos_1_team_aegis_hot_skin",
+      "name": "Time Restore+",
+      "description": "Cleanses the user and all allies of negative effects, heals the team over several turns and deals a little damage. Heals even more and grants strong Armor to the user and allies. Now improved!",
       "cooldown": 3,
       "effects": [
         {
@@ -86767,8 +86768,8 @@
     {
       "id": 618,
       "order": 631,
-      "name": "tid_skill_name_highaegismetachronos_2_team_armor",
-      "description": "tid_skill_description_highaegismetachronos_2_team_armor",
+      "name": "Chrono Plate",
+      "description": "Deals damage and grants Armor to the user and allies for several turns.",
       "cooldown": 3,
       "effects": [
         {
@@ -86866,8 +86867,8 @@
     {
       "id": 619,
       "order": 632,
-      "name": "tid_skill_name_highaegismetachronos_passive_team_armor",
-      "description": "tid_skill_description_highaegismetachronos_passive_team_armor",
+      "name": "Hourglass Shell",
+      "description": "The user and all allies start the battle with Armor.",
       "cooldown": 0,
       "effects": [
         {
@@ -86944,8 +86945,8 @@
     {
       "id": 620,
       "order": 633,
-      "name": "tid_skill_name_aegisnereus_1_aegis_hot",
-      "description": "tid_skill_description_aegisnereus_1_aegis_hot",
+      "name": "Siren Tide",
+      "description": "Cleanses the user of all negative effects, heals the user over several turns and deals a little damage.",
       "cooldown": 3,
       "effects": [
         {
@@ -87065,8 +87066,8 @@
     {
       "id": 621,
       "order": 634,
-      "name": "tid_skill_name_aegisnereus_2_crit",
-      "description": "tid_skill_description_aegisnereus_2_crit",
+      "name": "Pearl Strike",
+      "description": "Deals damage with a chance to trigger a critical hit.",
       "cooldown": 2,
       "effects": [
         {
@@ -87146,8 +87147,8 @@
     {
       "id": 622,
       "order": 635,
-      "name": "tid_skill_name_aegisnereus_2_crit_skin",
-      "description": "tid_skill_description_aegisnereus_2_crit_skin",
+      "name": "Pearl Strike+",
+      "description": "Deals damage with a high chance to trigger a critical hit. Now improved!",
       "cooldown": 2,
       "effects": [
         {
@@ -87211,8 +87212,8 @@
     {
       "id": 623,
       "order": 636,
-      "name": "tid_skill_name_aegiskheiron_1_aegis_hot",
-      "description": "tid_skill_description_aegiskheiron_1_aegis_hot",
+      "name": "Healer’s Rite",
+      "description": "Cleanses the user of all negative effects, heals the user over several turns and deals a little damage.",
       "cooldown": 3,
       "effects": [
         {
@@ -87332,8 +87333,8 @@
     {
       "id": 624,
       "order": 637,
-      "name": "tid_skill_name_aegiskheiron_2_emergency_skin",
-      "description": "tid_skill_description_aegiskheiron_2_emergency_skin",
+      "name": "Last Stand+",
+      "description": "Damage is much higher when the user’s health is low. Now improved!",
       "cooldown": 0,
       "effects": [
         {
@@ -87396,8 +87397,8 @@
     {
       "id": 625,
       "order": 638,
-      "name": "tid_skill_name_aegiskheiron_2_emergency",
-      "description": "tid_skill_description_aegiskheiron_2_emergency",
+      "name": "Last Stand",
+      "description": "Damage is higher when the user’s health is low.",
       "cooldown": 0,
       "effects": [
         {
@@ -87476,8 +87477,8 @@
     {
       "id": 626,
       "order": 639,
-      "name": "tid_skill_name_aegiskheiron_post_team_cleanse",
-      "description": "tid_skill_description_aegiskheiron_post_team_cleanse",
+      "name": "Victor’s Mercy",
+      "description": "When this dragon defeats an enemy, all allies are cleansed of negative effects.",
       "cooldown": 3,
       "effects": [
         {
@@ -87554,8 +87555,8 @@
     {
       "id": 627,
       "order": 640,
-      "name": "tid_skill_name_highaegisbrontide_passive_bunker",
-      "description": "tid_skill_description_highaegisbrontide_passive_bunker",
+      "name": "Storm Bastion",
+      "description": "The user enters the battle with a Bunker, reducing the damage it takes and protecting it from critical hits.",
       "cooldown": 0,
       "effects": [
         {
@@ -87616,8 +87617,8 @@
     {
       "id": 628,
       "order": 641,
-      "name": "tid_skill_name_aegiscleansingflame_passive_death_cleanse",
-      "description": "tid_skill_description_aegiscleansingflame_passive_death_cleanse",
+      "name": "Last Flame",
+      "description": "When the user is knocked out, all allies are cleansed of negative effects.",
       "cooldown": 0,
       "effects": [
         {
@@ -87684,8 +87685,8 @@
     {
       "id": 629,
       "order": 642,
-      "name": "tid_skill_name_highaegismetachronos_passive_team_armor",
-      "description": "tid_skill_description_highaegismetachronos_passive_team_armor",
+      "name": "Hourglass Shell",
+      "description": "The user and all allies start the battle with Armor.",
       "cooldown": 0,
       "effects": [
         {
@@ -242395,11 +242396,11 @@
       "skins": [
         [
           3261,
-          "b"
+          "t"
         ],
         [
           3261,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -247906,11 +247907,11 @@
       "skins": [
         [
           3308,
-          "b"
+          "t"
         ],
         [
           3308,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -251520,11 +251521,11 @@
       "skins": [
         [
           3291,
-          "b"
+          "t"
         ],
         [
           3291,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -253245,11 +253246,11 @@
       "skins": [
         [
           3314,
-          "b"
+          "t"
         ],
         [
           3314,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -254152,11 +254153,11 @@
       "skins": [
         [
           3285,
-          "b"
+          "t"
         ],
         [
           3285,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -254674,11 +254675,11 @@
       "skins": [
         [
           3299,
-          "b"
+          "t"
         ],
         [
           3299,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -254795,11 +254796,11 @@
       "skins": [
         [
           3301,
-          "b"
+          "t"
         ],
         [
           3301,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -255336,11 +255337,11 @@
       "skins": [
         [
           3312,
-          "b"
+          "t"
         ],
         [
           3312,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -255445,11 +255446,11 @@
       "skins": [
         [
           3297,
-          "b"
+          "t"
         ],
         [
           3297,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -255561,11 +255562,11 @@
       "skins": [
         [
           3297,
-          "b"
+          "t"
         ],
         [
           3297,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -255731,11 +255732,11 @@
       "skins": [
         [
           3304,
-          "b"
+          "t"
         ],
         [
           3304,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -255854,11 +255855,11 @@
       "skins": [
         [
           3303,
-          "b"
+          "t"
         ],
         [
           3303,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -255913,11 +255914,11 @@
       "skins": [
         [
           3306,
-          "b"
+          "t"
         ],
         [
           3306,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -256018,11 +256019,11 @@
       "skins": [
         [
           3320,
-          "b"
+          "t"
         ],
         [
           3320,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -256180,11 +256181,11 @@
       "skins": [
         [
           3319,
-          "b"
+          "t"
         ],
         [
           3319,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -256361,11 +256362,11 @@
       "skins": [
         [
           3323,
-          "b"
+          "t"
         ],
         [
           3323,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -256415,11 +256416,11 @@
       "skins": [
         [
           3325,
-          "b"
+          "t"
         ],
         [
           3325,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -256578,11 +256579,11 @@
       "skins": [
         [
           3328,
-          "b"
+          "t"
         ],
         [
           3328,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -256757,11 +256758,11 @@
       "skins": [
         [
           3330,
-          "b"
+          "t"
         ],
         [
           3330,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -256935,11 +256936,11 @@
       "skins": [
         [
           3333,
-          "b"
+          "t"
         ],
         [
           3333,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -257051,11 +257052,11 @@
       "skins": [
         [
           3335,
-          "b"
+          "t"
         ],
         [
           3335,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -257109,11 +257110,11 @@
       "skins": [
         [
           3339,
-          "b"
+          "t"
         ],
         [
           3339,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -257349,11 +257350,11 @@
       "skins": [
         [
           3336,
-          "b"
+          "t"
         ],
         [
           3336,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -257817,11 +257818,11 @@
       "skins": [
         [
           3348,
-          "b"
+          "t"
         ],
         [
           3348,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -261661,11 +261662,11 @@
       "skins": [
         [
           3357,
-          "b"
+          "t"
         ],
         [
           3357,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -262177,11 +262178,11 @@
       "skins": [
         [
           3363,
-          "b"
+          "t"
         ],
         [
           3363,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -262413,11 +262414,11 @@
       "skins": [
         [
           3367,
-          "b"
+          "t"
         ],
         [
           3367,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -263017,11 +263018,11 @@
       "skins": [
         [
           3374,
-          "b"
+          "t"
         ],
         [
           3374,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -263430,11 +263431,11 @@
       "skins": [
         [
           3071,
-          "b"
+          "t"
         ],
         [
           3071,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -263606,11 +263607,11 @@
       "skins": [
         [
           3383,
-          "b"
+          "t"
         ],
         [
           3383,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -263728,11 +263729,11 @@
       "skins": [
         [
           4000,
-          "b"
+          "t"
         ],
         [
           4000,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -264024,11 +264025,11 @@
       "skins": [
         [
           3390,
-          "b"
+          "t"
         ],
         [
           3390,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -264732,11 +264733,11 @@
       "skins": [
         [
           3398,
-          "b"
+          "t"
         ],
         [
           3398,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -265157,11 +265158,11 @@
       "skins": [
         [
           3400,
-          "b"
+          "t"
         ],
         [
           3400,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -265510,11 +265511,11 @@
       "skins": [
         [
           3403,
-          "b"
+          "t"
         ],
         [
           3403,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -265841,11 +265842,11 @@
       "skins": [
         [
           3412,
-          "b"
+          "t"
         ],
         [
           3412,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -270055,11 +270056,11 @@
       "skins": [
         [
           3413,
-          "b"
+          "t"
         ],
         [
           3413,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -270166,11 +270167,11 @@
       "skins": [
         [
           3416,
-          "b"
+          "t"
         ],
         [
           3416,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -270812,11 +270813,11 @@
       "skins": [
         [
           3419,
-          "b"
+          "t"
         ],
         [
           3419,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -271044,8 +271045,8 @@
     },
     {
       "id": 347805,
-      "name": "Afterglow+",
-      "ingame_name": "Afterglow+",
+      "name": "Apex of Dusk Attack 3 Trained",
+      "ingame_name": "tid_skiill_name_apexofdusk3_trained",
       "config_name": "Apex of Dusk Attack 3 Trained",
       "element": "bt",
       "element_name": "Beauty",
@@ -271137,8 +271138,8 @@
     },
     {
       "id": 347803,
-      "name": "Afterglow",
-      "ingame_name": "Afterglow",
+      "name": "Apex of Dusk Attack 3",
+      "ingame_name": "tid_skiill_name_apexofdusk3",
       "config_name": "Apex of Dusk Attack 3",
       "element": "bt",
       "element_name": "Beauty",
@@ -271181,8 +271182,8 @@
     },
     {
       "id": 347804,
-      "name": "Gloam Lance",
-      "ingame_name": "Gloam Lance",
+      "name": "Apex of Dusk Attack 4",
+      "ingame_name": "tid_skiill_name_apexofdusk4",
       "config_name": "Apex of Dusk Attack 4",
       "element": "ph",
       "element_name": "Physical",
@@ -271282,8 +271283,8 @@
     },
     {
       "id": 347801,
-      "name": "Apex of Dusk Attack 1",
-      "ingame_name": "tid_skill_name_apexofdusk_active_1",
+      "name": "Duskfall Bulwark",
+      "ingame_name": "Duskfall Bulwark",
       "config_name": "Apex of Dusk Attack 1",
       "element": "pr",
       "element_name": "Primal",
@@ -271342,8 +271343,8 @@
     },
     {
       "id": 347806,
-      "name": "Gloam Lance+",
-      "ingame_name": "Gloam Lance+",
+      "name": "Apex of Dusk Attack 4 Trained",
+      "ingame_name": "tid_skiill_name_apexofdusk4_trained",
       "config_name": "Apex of Dusk Attack 4 Trained",
       "element": "ph",
       "element_name": "Physical",
@@ -271849,11 +271850,11 @@
       "skins": [
         [
           3434,
-          "b"
+          "t"
         ],
         [
           3434,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -272040,11 +272041,11 @@
       "skins": [
         [
           3430,
-          "b"
+          "t"
         ],
         [
           3430,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -272257,11 +272258,11 @@
       "skins": [
         [
           3426,
-          "b"
+          "t"
         ],
         [
           3426,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -272312,11 +272313,11 @@
       "skins": [
         [
           3425,
-          "b"
+          "t"
         ],
         [
           3425,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -272579,11 +272580,11 @@
       "skins": [
         [
           3437,
-          "b"
+          "t"
         ],
         [
           3437,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -272987,11 +272988,11 @@
       "skins": [
         [
           3442,
-          "b"
+          "t"
         ],
         [
           3442,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -273441,8 +273442,8 @@
     },
     {
       "id": 1663,
-      "name": "High Aegis Brontide - Attack 4",
-      "ingame_name": "tid_attack_name_highaegisbrontide_4",
+      "name": "Gale Ruin",
+      "ingame_name": "Gale Ruin",
       "config_name": "High Aegis Brontide - Attack 4",
       "element": "dr",
       "element_name": "Dream",
@@ -273485,8 +273486,8 @@
     },
     {
       "id": 1661,
-      "name": "High Aegis Brontide - Damage + Guard",
-      "ingame_name": "tid_skill_name_highaegisbrontide_2_guard",
+      "name": "Thunder Ward",
+      "ingame_name": "Thunder Ward",
       "config_name": "High Aegis Brontide - Damage + Guard",
       "element": "d",
       "element_name": "Dark",
@@ -273545,8 +273546,8 @@
     },
     {
       "id": 1660,
-      "name": "High Aegis Brontide - Self Cleanse + Damage",
-      "ingame_name": "tid_skill_name_highaegisbrontide_1_aegis_cleanse",
+      "name": "Aegis Surge",
+      "ingame_name": "Aegis Surge",
       "config_name": "High Aegis Brontide - Self Cleanse + Damage",
       "element": "pr",
       "element_name": "Primal",
@@ -273604,8 +273605,8 @@
     },
     {
       "id": 1664,
-      "name": "High Aegis Brontide - Attack 3 - Trained",
-      "ingame_name": "tid_attack_name_highaegisbrontide_3_trained",
+      "name": "Thunder Crackle+",
+      "ingame_name": "Thunder Crackle+",
       "config_name": "High Aegis Brontide - Attack 3 - Trained",
       "element": "wd",
       "element_name": "Wind",
@@ -273648,8 +273649,8 @@
     },
     {
       "id": 1662,
-      "name": "High Aegis Brontide - Attack 3",
-      "ingame_name": "tid_attack_name_highaegisbrontide_3",
+      "name": "Thunder Crackle",
+      "ingame_name": "Thunder Crackle",
       "config_name": "High Aegis Brontide - Attack 3",
       "element": "wd",
       "element_name": "Wind",
@@ -273692,8 +273693,8 @@
     },
     {
       "id": 1665,
-      "name": "High Aegis Brontide - Attack 4 - Trained",
-      "ingame_name": "tid_attack_name_highaegisbrontide_4_trained",
+      "name": "Gale Ruin+",
+      "ingame_name": "Gale Ruin+",
       "config_name": "High Aegis Brontide - Attack 4 - Trained",
       "element": "dr",
       "element_name": "Dream",
@@ -273736,8 +273737,8 @@
     },
     {
       "id": 1667,
-      "name": "Aegis Radiance Dragon - Self Cleanse + Damage + Armor",
-      "ingame_name": "tid_skill_name_aegisradiance_1_aegis_armor",
+      "name": "Mirror Aegis",
+      "ingame_name": "Mirror Aegis",
       "config_name": "Aegis Radiance Dragon - Self Cleanse + Damage + Armor",
       "element": "ti",
       "element_name": "Time",
@@ -273801,8 +273802,8 @@
     },
     {
       "id": 1668,
-      "name": "Aegis Radiance Dragon - Life Steal",
-      "ingame_name": "tid_skill_name_aegisradiance_2_lifesteal",
+      "name": "Radiant Drain",
+      "ingame_name": "Radiant Drain",
       "config_name": "Aegis Radiance Dragon - Life Steal",
       "element": "bt",
       "element_name": "Beauty",
@@ -273858,8 +273859,8 @@
     },
     {
       "id": 1666,
-      "name": "[SKIN] High Aegis Brontide - Self Cleanse + Damage",
-      "ingame_name": "tid_skill_name_highaegisbrontide_1_aegis_cleanse_skin",
+      "name": "Aegis Surge+",
+      "ingame_name": "Aegis Surge+",
       "config_name": "[SKIN] High Aegis Brontide - Self Cleanse + Damage",
       "element": "pr",
       "element_name": "Primal",
@@ -273905,8 +273906,8 @@
     },
     {
       "id": 1681,
-      "name": "High Aegis Metachronos - Team Cleanse + Heal over Time + Damage",
-      "ingame_name": "tid_skill_name_highaegismetachronos_1_team_aegis_hot",
+      "name": "Time Restore",
+      "ingame_name": "Time Restore",
       "config_name": "High Aegis Metachronos - Team Cleanse + Heal over Time + Damage",
       "element": "hp",
       "element_name": "Happy",
@@ -273966,8 +273967,8 @@
     },
     {
       "id": 1673,
-      "name": "[SKIN] Aegis Radiance Dragon - Self Cleanse + Damage + Armor",
-      "ingame_name": "tid_skill_name_aegisradiance_1_aegis_armor_skin",
+      "name": "Mirror Aegis+",
+      "ingame_name": "Mirror Aegis+",
       "config_name": "[SKIN] Aegis Radiance Dragon - Self Cleanse + Damage + Armor",
       "element": "ti",
       "element_name": "Time",
@@ -274018,8 +274019,8 @@
     },
     {
       "id": 1693,
-      "name": "Aegis Nereus Dragon - Attack 4 - Trained",
-      "ingame_name": "tid_attack_name_aegisnereus_4_trained",
+      "name": "Tidal Charm+",
+      "ingame_name": "Tidal Charm+",
       "config_name": "Aegis Nereus Dragon - Attack 4 - Trained",
       "element": "w",
       "element_name": "Sea",
@@ -274062,8 +274063,8 @@
     },
     {
       "id": 1687,
-      "name": "[SKIN] High Aegis Metachronos - Team Cleanse + Heal over Time + Damage",
-      "ingame_name": "tid_skill_name_highaegismetachronos_1_team_aegis_hot_skin",
+      "name": "Time Restore+",
+      "ingame_name": "Time Restore+",
       "config_name": "[SKIN] High Aegis Metachronos - Team Cleanse + Heal over Time + Damage",
       "element": "hp",
       "element_name": "Happy",
@@ -274116,8 +274117,8 @@
     },
     {
       "id": 1688,
-      "name": "Aegis Nereus Dragon - Self Cleanse + Heal over Time + Damage",
-      "ingame_name": "tid_skill_name_aegisnereus_1_aegis_hot",
+      "name": "Siren Tide",
+      "ingame_name": "Siren Tide",
       "config_name": "Aegis Nereus Dragon - Self Cleanse + Heal over Time + Damage",
       "element": "mg",
       "element_name": "Magic",
@@ -274176,8 +274177,8 @@
     },
     {
       "id": 1680,
-      "name": "[SKIN] Aegis Cleansing Flame Dragon - Team Cleanse + Heal + Damage",
-      "ingame_name": "tid_skill_name_aegiscleansingflame_1_team_aegis_skin",
+      "name": "Purifying Blaze+",
+      "ingame_name": "Purifying Blaze+",
       "config_name": "[SKIN] Aegis Cleansing Flame Dragon - Team Cleanse + Heal + Damage",
       "element": "f",
       "element_name": "Flame",
@@ -274224,8 +274225,8 @@
     },
     {
       "id": 1700,
-      "name": "Aegis Kheiron Dragon - Attack 4 - Trained",
-      "ingame_name": "tid_attack_name_aegiskheiron_4_trained",
+      "name": "Chaos Gallop+",
+      "ingame_name": "Chaos Gallop+",
       "config_name": "Aegis Kheiron Dragon - Attack 4 - Trained",
       "element": "l",
       "element_name": "Legend",
@@ -274268,8 +274269,8 @@
     },
     {
       "id": 1696,
-      "name": "Aegis Kheiron Dragon - Emergency Damage",
-      "ingame_name": "tid_skill_name_aegiskheiron_2_emergency",
+      "name": "Last Stand",
+      "ingame_name": "Last Stand",
       "config_name": "Aegis Kheiron Dragon - Emergency Damage",
       "element": "ch",
       "element_name": "Chaos",
@@ -274324,8 +274325,8 @@
     },
     {
       "id": 1672,
-      "name": "Aegis Radiance Dragon - Attack 4 - Trained",
-      "ingame_name": "tid_attack_name_aegisradiance_4_trained",
+      "name": "Gilded Pulse+",
+      "ingame_name": "Gilded Pulse+",
       "config_name": "Aegis Radiance Dragon - Attack 4 - Trained",
       "element": "mg",
       "element_name": "Magic",
@@ -274368,8 +274369,8 @@
     },
     {
       "id": 1671,
-      "name": "Aegis Radiance Dragon - Attack 3 - Trained",
-      "ingame_name": "tid_attack_name_aegisradiance_3_trained",
+      "name": "Prism Flash+",
+      "ingame_name": "Prism Flash+",
       "config_name": "Aegis Radiance Dragon - Attack 3 - Trained",
       "element": "m",
       "element_name": "Metal",
@@ -274412,8 +274413,8 @@
     },
     {
       "id": 1692,
-      "name": "Aegis Nereus Dragon - Attack 3 - Trained",
-      "ingame_name": "tid_attack_name_aegisnereus_3_trained",
+      "name": "Moonlit Beam+",
+      "ingame_name": "Moonlit Beam+",
       "config_name": "Aegis Nereus Dragon - Attack 3 - Trained",
       "element": "li",
       "element_name": "Light",
@@ -274456,8 +274457,8 @@
     },
     {
       "id": 1682,
-      "name": "High Aegis Metachronos - Damage + Team Armor",
-      "ingame_name": "tid_skill_name_highaegismetachronos_2_team_armor",
+      "name": "Chrono Plate",
+      "ingame_name": "Chrono Plate",
       "config_name": "High Aegis Metachronos - Damage + Team Armor",
       "element": "e",
       "element_name": "Terra",
@@ -274520,8 +274521,8 @@
     },
     {
       "id": 1698,
-      "name": "Aegis Kheiron Dragon - Attack 4",
-      "ingame_name": "tid_attack_name_aegiskheiron_4",
+      "name": "Chaos Gallop",
+      "ingame_name": "Chaos Gallop",
       "config_name": "Aegis Kheiron Dragon - Attack 4",
       "element": "l",
       "element_name": "Legend",
@@ -274564,8 +274565,8 @@
     },
     {
       "id": 1674,
-      "name": "Aegis Cleansing Flame Dragon - Team Cleanse + Heal + Damage",
-      "ingame_name": "tid_skill_name_aegiscleansingflame_1_team_aegis",
+      "name": "Purifying Blaze",
+      "ingame_name": "Purifying Blaze",
       "config_name": "Aegis Cleansing Flame Dragon - Team Cleanse + Heal + Damage",
       "element": "f",
       "element_name": "Flame",
@@ -274625,8 +274626,8 @@
     },
     {
       "id": 1685,
-      "name": "High Aegis Metachronos - Attack 3 - Trained",
-      "ingame_name": "tid_attack_name_highaegismetachronos_3_trained",
+      "name": "Joyful Hour+",
+      "ingame_name": "Joyful Hour+",
       "config_name": "High Aegis Metachronos - Attack 3 - Trained",
       "element": "so",
       "element_name": "Soul",
@@ -274669,8 +274670,8 @@
     },
     {
       "id": 1670,
-      "name": "Aegis Radiance Dragon - Attack 4",
-      "ingame_name": "tid_attack_name_aegisradiance_4",
+      "name": "Gilded Pulse",
+      "ingame_name": "Gilded Pulse",
       "config_name": "Aegis Radiance Dragon - Attack 4",
       "element": "mg",
       "element_name": "Magic",
@@ -274713,8 +274714,8 @@
     },
     {
       "id": 1699,
-      "name": "Aegis Kheiron Dragon - Attack 3 - Trained",
-      "ingame_name": "tid_attack_name_aegiskheiron_3_trained",
+      "name": "Storm Hoof+",
+      "ingame_name": "Storm Hoof+",
       "config_name": "Aegis Kheiron Dragon - Attack 3 - Trained",
       "element": "wd",
       "element_name": "Wind",
@@ -274757,8 +274758,8 @@
     },
     {
       "id": 1686,
-      "name": "High Aegis Metachronos - Attack 4 - Trained",
-      "ingame_name": "tid_attack_name_highaegismetachronos_4_trained",
+      "name": "Terra Bastion+",
+      "ingame_name": "Terra Bastion+",
       "config_name": "High Aegis Metachronos - Attack 4 - Trained",
       "element": "wr",
       "element_name": "War",
@@ -274801,8 +274802,8 @@
     },
     {
       "id": 1677,
-      "name": "Aegis Cleansing Flame Dragon - Attack 4",
-      "ingame_name": "tid_attack_name_aegiscleansingflame_4",
+      "name": "Frost Veil",
+      "ingame_name": "Frost Veil",
       "config_name": "Aegis Cleansing Flame Dragon - Attack 4",
       "element": "dr",
       "element_name": "Dream",
@@ -274845,8 +274846,8 @@
     },
     {
       "id": 1689,
-      "name": "Aegis Nereus Dragon - Critical 40%",
-      "ingame_name": "tid_skill_name_aegisnereus_2_crit",
+      "name": "Pearl Strike",
+      "ingame_name": "Pearl Strike",
       "config_name": "Aegis Nereus Dragon - Critical 40%",
       "element": "p",
       "element_name": "Nature",
@@ -274905,8 +274906,8 @@
     },
     {
       "id": 1669,
-      "name": "Aegis Radiance Dragon - Attack 3",
-      "ingame_name": "tid_attack_name_aegisradiance_3",
+      "name": "Prism Flash",
+      "ingame_name": "Prism Flash",
       "config_name": "Aegis Radiance Dragon - Attack 3",
       "element": "m",
       "element_name": "Metal",
@@ -274949,8 +274950,8 @@
     },
     {
       "id": 1676,
-      "name": "Aegis Cleansing Flame Dragon - Attack 3",
-      "ingame_name": "tid_attack_name_aegiscleansingflame_3",
+      "name": "Ember Wave",
+      "ingame_name": "Ember Wave",
       "config_name": "Aegis Cleansing Flame Dragon - Attack 3",
       "element": "pu",
       "element_name": "Pure",
@@ -274993,8 +274994,8 @@
     },
     {
       "id": 1697,
-      "name": "Aegis Kheiron Dragon - Attack 3",
-      "ingame_name": "tid_attack_name_aegiskheiron_3",
+      "name": "Storm Hoof",
+      "ingame_name": "Storm Hoof",
       "config_name": "Aegis Kheiron Dragon - Attack 3",
       "element": "wd",
       "element_name": "Wind",
@@ -275037,8 +275038,8 @@
     },
     {
       "id": 1690,
-      "name": "Aegis Nereus Dragon - Attack 3",
-      "ingame_name": "tid_attack_name_aegisnereus_3",
+      "name": "Moonlit Beam",
+      "ingame_name": "Moonlit Beam",
       "config_name": "Aegis Nereus Dragon - Attack 3",
       "element": "li",
       "element_name": "Light",
@@ -275081,8 +275082,8 @@
     },
     {
       "id": 1679,
-      "name": "Aegis Cleansing Flame Dragon - Attack 4 - Trained",
-      "ingame_name": "tid_attack_name_aegiscleansingflame_4_trained",
+      "name": "Frost Veil+",
+      "ingame_name": "Frost Veil+",
       "config_name": "Aegis Cleansing Flame Dragon - Attack 4 - Trained",
       "element": "dr",
       "element_name": "Dream",
@@ -275125,8 +275126,8 @@
     },
     {
       "id": 1695,
-      "name": "Aegis Kheiron Dragon - Self Cleanse + Heal over Time + Damage",
-      "ingame_name": "tid_skill_name_aegiskheiron_1_aegis_hot",
+      "name": "Healer’s Rite",
+      "ingame_name": "Healer’s Rite",
       "config_name": "Aegis Kheiron Dragon - Self Cleanse + Heal over Time + Damage",
       "element": "el",
       "element_name": "Electric",
@@ -275185,8 +275186,8 @@
     },
     {
       "id": 1701,
-      "name": "[SKIN] Aegis Kheiron Dragon - Emergency Damage",
-      "ingame_name": "tid_skill_name_aegiskheiron_2_emergency_skin",
+      "name": "Last Stand+",
+      "ingame_name": "Last Stand+",
       "config_name": "[SKIN] Aegis Kheiron Dragon - Emergency Damage",
       "element": "ch",
       "element_name": "Chaos",
@@ -275228,8 +275229,8 @@
     },
     {
       "id": 1694,
-      "name": "[SKIN] Aegis Nereus Dragon - Critical 40%",
-      "ingame_name": "tid_skill_name_aegisnereus_2_crit_skin",
+      "name": "Pearl Strike+",
+      "ingame_name": "Pearl Strike+",
       "config_name": "[SKIN] Aegis Nereus Dragon - Critical 40%",
       "element": "p",
       "element_name": "Nature",
@@ -275275,8 +275276,8 @@
     },
     {
       "id": 1675,
-      "name": "Aegis Cleansing Flame Dragon - Damage All Enemies",
-      "ingame_name": "tid_skill_name_aegiscleansingflame_2_all_enemies",
+      "name": "Sweeping Embers",
+      "ingame_name": "Sweeping Embers",
       "config_name": "Aegis Cleansing Flame Dragon - Damage All Enemies",
       "element": "i",
       "element_name": "Ice",
@@ -275331,8 +275332,8 @@
     },
     {
       "id": 1684,
-      "name": "High Aegis Metachronos - Attack 4",
-      "ingame_name": "tid_attack_name_highaegismetachronos_4",
+      "name": "Terra Bastion",
+      "ingame_name": "Terra Bastion",
       "config_name": "High Aegis Metachronos - Attack 4",
       "element": "wr",
       "element_name": "War",
@@ -275375,8 +275376,8 @@
     },
     {
       "id": 1678,
-      "name": "Aegis Cleansing Flame Dragon - Attack 3 - Trained",
-      "ingame_name": "tid_attack_name_aegiscleansingflame_3_trained",
+      "name": "Ember Wave+",
+      "ingame_name": "Ember Wave+",
       "config_name": "Aegis Cleansing Flame Dragon - Attack 3 - Trained",
       "element": "pu",
       "element_name": "Pure",
@@ -275419,8 +275420,8 @@
     },
     {
       "id": 1691,
-      "name": "Aegis Nereus Dragon - Attack 4",
-      "ingame_name": "tid_attack_name_aegisnereus_4",
+      "name": "Tidal Charm",
+      "ingame_name": "Tidal Charm",
       "config_name": "Aegis Nereus Dragon - Attack 4",
       "element": "w",
       "element_name": "Sea",
@@ -275463,8 +275464,8 @@
     },
     {
       "id": 1683,
-      "name": "High Aegis Metachronos - Attack 3",
-      "ingame_name": "tid_attack_name_highaegismetachronos_3",
+      "name": "Joyful Hour",
+      "ingame_name": "Joyful Hour",
       "config_name": "High Aegis Metachronos - Attack 3",
       "element": "so",
       "element_name": "Soul",
@@ -328062,13 +328063,13 @@
         "multiplier": 1.3,
         "damage": 2200
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Duskfall Bulwark",
+      "description": "Deals damage and reduces damage dealt to the user and allies for several turns.",
+      "skill_id": 34783,
       "skill_ids": [
         34783
       ],
-      "cooldown": null,
+      "cooldown": 2,
       "kinds": [
         "mix"
       ],
@@ -328141,7 +328142,7 @@
         "armorMultiplier": 3.1
       },
       "name": "Duskfall Bulwark+",
-      "description": "",
+      "description": "A stronger Duskfall Bulwark.",
       "skill_id": 34785,
       "skill_ids": [
         34785
@@ -328200,7 +328201,7 @@
       "hit_chance": 1,
       "params": {},
       "name": "Hush of Dusk",
-      "description": "",
+      "description": "Silences the Battlefield upon entry.",
       "skill_id": 34782,
       "skill_ids": [
         34782
@@ -328334,13 +328335,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Duskfall Bulwark",
+      "description": "Deals damage and reduces damage dealt to the user and allies for several turns.",
+      "skill_id": 34783,
       "skill_ids": [
         34783
       ],
-      "cooldown": null,
+      "cooldown": 2,
       "kinds": [
         "mix"
       ],
@@ -328403,7 +328404,7 @@
         "maxStacks": 1
       },
       "name": "Duskfall Bulwark+",
-      "description": "",
+      "description": "A stronger Duskfall Bulwark.",
       "skill_id": 34785,
       "skill_ids": [
         34785
@@ -328463,13 +328464,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Dusk Mantle+",
+      "description": "A stronger Dusk Mantle.",
+      "skill_id": 34786,
       "skill_ids": [
         34786
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "post"
       ],
@@ -329566,7 +329567,7 @@
         "maxStacks": 1
       },
       "name": "Mindbreak on Death+",
-      "description": "When this dragon is defeated, it has a 35% chance to Mindbreak the enemy dragon for 3 turns.",
+      "description": "When this dragon is defeated, it has a 25% chance to Mindbreak the enemy dragon. Mindbreak lasts 3 turns, and the turn the next dragon enters counts.",
       "skill_id": 604,
       "skill_ids": [
         604
@@ -329842,7 +329843,7 @@
         "maxStacks": 1
       },
       "name": "Mindbreak on Enter+",
-      "description": "When this dragon enters combat, it has a 35% chance to Mindbreak the enemy dragon for 3 turns.",
+      "description": "When this dragon enters combat, it has a 25% chance to Mindbreak the enemy dragon for 3 turns.",
       "skill_id": 603,
       "skill_ids": [
         603
@@ -330120,13 +330121,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Thunder Ward",
+      "description": "Deals damage and reduces damage dealt to the user and allies for several turns.",
+      "skill_id": 607,
       "skill_ids": [
         607
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -330153,7 +330154,7 @@
     {
       "icon": "passive",
       "card": {
-        "desc": "Applies High Aegis Brontide - Bunker on Enter (given) to the user upon actively joining the battle.",
+        "desc": "Applies Storm Bastion to the user upon actively joining the battle.",
         "source": "template",
         "params": [
           {
@@ -330188,13 +330189,13 @@
       "params": {
         "maxStacks": 1
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Storm Bastion",
+      "description": "The user enters the battle with a Bunker, reducing the damage it takes and protecting it from critical hits.",
+      "skill_id": 608,
       "skill_ids": [
         608
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "passive"
       ],
@@ -330254,13 +330255,13 @@
         "multiplier": 2,
         "damage": 2100
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Aegis Surge",
+      "description": "Deals damage and cleanses the user of all negative effects.",
+      "skill_id": 605,
       "skill_ids": [
         605
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "active"
       ],
@@ -330322,13 +330323,13 @@
         "multiplier": 2,
         "damage": 2100
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Aegis Surge+",
+      "description": "Deals damage, cleanses the user of all negative effects and heals the user over 2 turns. Now improved!",
+      "skill_id": 606,
       "skill_ids": [
         606
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -330386,13 +330387,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Aegis Surge",
+      "description": "Deals damage and cleanses the user of all negative effects.",
+      "skill_id": 605,
       "skill_ids": [
         605
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "active"
       ],
@@ -330452,13 +330453,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Aegis Surge+",
+      "description": "Deals damage, cleanses the user of all negative effects and heals the user over 2 turns. Now improved!",
+      "skill_id": 606,
       "skill_ids": [
         606
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -330518,13 +330519,13 @@
         "multiplier": 1.8,
         "damage": 2000
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Thunder Ward",
+      "description": "Deals damage and reduces damage dealt to the user and allies for several turns.",
+      "skill_id": 607,
       "skill_ids": [
         607
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -330588,13 +330589,13 @@
         "multiplier": 1.6,
         "damage": 2000
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Purifying Blaze",
+      "description": "Cleanses the user and all allies of negative effects, heals the team and deals a little damage.",
+      "skill_id": 612,
       "skill_ids": [
         612
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "active"
       ],
@@ -330657,13 +330658,13 @@
         "multiplier": 1,
         "damage": 1500
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Purifying Blaze+",
+      "description": "Cleanses the user and all allies of negative effects, heals the team a lot and deals a little damage. Now improved!",
+      "skill_id": 613,
       "skill_ids": [
         613
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "active"
       ],
@@ -330723,13 +330724,13 @@
         "multiplier": 1.6,
         "damage": 1900
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Mirror Aegis+",
+      "description": "Cleanses the user of all negative effects, deals damage and grants strong Armor for several turns. Faster recovery. Now improved!",
+      "skill_id": 610,
       "skill_ids": [
         610
       ],
-      "cooldown": null,
+      "cooldown": 2,
       "kinds": [
         "mix"
       ],
@@ -330789,13 +330790,13 @@
         "multiplier": 1,
         "damage": 1500
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Purifying Blaze",
+      "description": "Cleanses the user and all allies of negative effects, heals the team and deals a little damage.",
+      "skill_id": 612,
       "skill_ids": [
         612
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "active"
       ],
@@ -330856,13 +330857,13 @@
       "params": {
         "activeTurns": 2
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Time Restore+",
+      "description": "Cleanses the user and all allies of negative effects, heals the team over several turns and deals a little damage. Heals even more and grants strong Armor to the user and allies. Now improved!",
+      "skill_id": 617,
       "skill_ids": [
         617
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -330923,13 +330924,13 @@
         "activeTurns": 3,
         "maxStacks": 1
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Time Restore",
+      "description": "Cleanses the user and all allies of negative effects, heals the team over several turns and deals a little damage.",
+      "skill_id": 616,
       "skill_ids": [
         616
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -330993,13 +330994,13 @@
         "multiplier": 3,
         "damage": 1950
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Last Stand",
+      "description": "Damage is higher when the user’s health is low.",
+      "skill_id": 625,
       "skill_ids": [
         625
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "active"
       ],
@@ -331060,13 +331061,13 @@
       "params": {
         "activeTurns": 2
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Chrono Plate",
+      "description": "Deals damage and grants Armor to the user and allies for several turns.",
+      "skill_id": 618,
       "skill_ids": [
         618
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -331130,13 +331131,13 @@
         "damage": 2000,
         "lifeSteal": 0.4
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Radiant Drain",
+      "description": "Deals damage and heals the user by a portion of the damage dealt.",
+      "skill_id": 611,
       "skill_ids": [
         611
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "active"
       ],
@@ -331197,13 +331198,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Time Restore+",
+      "description": "Cleanses the user and all allies of negative effects, heals the team over several turns and deals a little damage. Heals even more and grants strong Armor to the user and allies. Now improved!",
+      "skill_id": 617,
       "skill_ids": [
         617
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -331265,13 +331266,13 @@
         "multiplier": 3.6,
         "damage": 1950
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Last Stand+",
+      "description": "Damage is much higher when the user’s health is low. Now improved!",
+      "skill_id": 624,
       "skill_ids": [
         624
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "active"
       ],
@@ -331329,13 +331330,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Purifying Blaze+",
+      "description": "Cleanses the user and all allies of negative effects, heals the team a lot and deals a little damage. Now improved!",
+      "skill_id": 613,
       "skill_ids": [
         613
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "active"
       ],
@@ -331394,13 +331395,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Healer’s Rite",
+      "description": "Cleanses the user of all negative effects, heals the user over several turns and deals a little damage.",
+      "skill_id": 623,
       "skill_ids": [
         623
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -331462,13 +331463,13 @@
         "activeTurns": 2,
         "maxStacks": 1
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Aegis Surge+",
+      "description": "Deals damage, cleanses the user of all negative effects and heals the user over 2 turns. Now improved!",
+      "skill_id": 606,
       "skill_ids": [
         606
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -331526,13 +331527,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Victor’s Mercy",
+      "description": "When this dragon defeats an enemy, all allies are cleansed of negative effects.",
+      "skill_id": 626,
       "skill_ids": [
         626
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "post"
       ],
@@ -331592,13 +331593,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Hourglass Shell",
+      "description": "The user and all allies start the battle with Armor.",
+      "skill_id": 629,
       "skill_ids": [
         629
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "passive"
       ],
@@ -331658,13 +331659,13 @@
         "activeTurns": 3,
         "maxStacks": 1
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Siren Tide",
+      "description": "Cleanses the user of all negative effects, heals the user over several turns and deals a little damage.",
+      "skill_id": 620,
       "skill_ids": [
         620
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -331724,13 +331725,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Mirror Aegis+",
+      "description": "Cleanses the user of all negative effects, deals damage and grants strong Armor for several turns. Faster recovery. Now improved!",
+      "skill_id": 610,
       "skill_ids": [
         610
       ],
-      "cooldown": null,
+      "cooldown": 2,
       "kinds": [
         "mix"
       ],
@@ -331792,13 +331793,13 @@
         "multiplier": 2.08,
         "damage": 2000
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Purifying Blaze+",
+      "description": "Cleanses the user and all allies of negative effects, heals the team a lot and deals a little damage. Now improved!",
+      "skill_id": 613,
       "skill_ids": [
         613
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "active"
       ],
@@ -331859,13 +331860,13 @@
         "multiplier": 1,
         "damage": 1500
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Siren Tide",
+      "description": "Cleanses the user of all negative effects, heals the user over several turns and deals a little damage.",
+      "skill_id": 620,
       "skill_ids": [
         620
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -331926,13 +331927,13 @@
       "params": {
         "activeTurns": 3
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Mirror Aegis",
+      "description": "Cleanses the user of all negative effects, deals damage and grants Armor for several turns.",
+      "skill_id": 609,
       "skill_ids": [
         609
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -331994,13 +331995,13 @@
         "multiplier": 1,
         "damage": 1500
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Time Restore+",
+      "description": "Cleanses the user and all allies of negative effects, heals the team over several turns and deals a little damage. Heals even more and grants strong Armor to the user and allies. Now improved!",
+      "skill_id": 617,
       "skill_ids": [
         617
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -332026,7 +332027,7 @@
     {
       "icon": "passive",
       "card": {
-        "desc": "Applies High Aegis Metachronos - Team Armor at Start (given) to all allies upon actively joining the battle.",
+        "desc": "Applies Hourglass Shell to all allies upon actively joining the battle.",
         "source": "template",
         "params": [
           {
@@ -332061,13 +332062,13 @@
       "params": {
         "maxStacks": 1
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Hourglass Shell",
+      "description": "The user and all allies start the battle with Armor.",
+      "skill_id": 619,
       "skill_ids": [
         619
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "passive"
       ],
@@ -332127,13 +332128,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Mirror Aegis",
+      "description": "Cleanses the user of all negative effects, deals damage and grants Armor for several turns.",
+      "skill_id": 609,
       "skill_ids": [
         609
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -332193,13 +332194,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Time Restore",
+      "description": "Cleanses the user and all allies of negative effects, heals the team over several turns and deals a little damage.",
+      "skill_id": 616,
       "skill_ids": [
         616
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -332262,13 +332263,13 @@
         "multiplier": 1.8,
         "damage": 2000
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Chrono Plate",
+      "description": "Deals damage and grants Armor to the user and allies for several turns.",
+      "skill_id": 618,
       "skill_ids": [
         618
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -332330,13 +332331,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Storm Bastion",
+      "description": "The user enters the battle with a Bunker, reducing the damage it takes and protecting it from critical hits.",
+      "skill_id": 627,
       "skill_ids": [
         627
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "mix"
       ],
@@ -332394,13 +332395,13 @@
         "multiplier": 1.6,
         "damage": 1900
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Mirror Aegis",
+      "description": "Cleanses the user of all negative effects, deals damage and grants Armor for several turns.",
+      "skill_id": 609,
       "skill_ids": [
         609
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -332462,13 +332463,13 @@
         "multiplier": 1,
         "damage": 1500
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Healer’s Rite",
+      "description": "Cleanses the user of all negative effects, heals the user over several turns and deals a little damage.",
+      "skill_id": 623,
       "skill_ids": [
         623
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -332528,13 +332529,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Purifying Blaze",
+      "description": "Cleanses the user and all allies of negative effects, heals the team and deals a little damage.",
+      "skill_id": 612,
       "skill_ids": [
         612
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "active"
       ],
@@ -332597,13 +332598,13 @@
         "multiplier": 1.3,
         "damage": 1800
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Sweeping Embers",
+      "description": "Deals damage to all enemies.",
+      "skill_id": 614,
       "skill_ids": [
         614
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "active"
       ],
@@ -332665,13 +332666,13 @@
         "multiplier": 1,
         "damage": 1500
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Time Restore",
+      "description": "Cleanses the user and all allies of negative effects, heals the team over several turns and deals a little damage.",
+      "skill_id": 616,
       "skill_ids": [
         616
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -332731,13 +332732,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Siren Tide",
+      "description": "Cleanses the user of all negative effects, heals the user over several turns and deals a little damage.",
+      "skill_id": 620,
       "skill_ids": [
         620
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -332798,13 +332799,13 @@
       "params": {
         "activeTurns": 3
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Mirror Aegis+",
+      "description": "Cleanses the user of all negative effects, deals damage and grants strong Armor for several turns. Faster recovery. Now improved!",
+      "skill_id": 610,
       "skill_ids": [
         610
       ],
-      "cooldown": null,
+      "cooldown": 2,
       "kinds": [
         "mix"
       ],
@@ -332864,13 +332865,13 @@
         "multiplier": 2.3,
         "damage": 2200
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Pearl Strike",
+      "description": "Deals damage with a chance to trigger a critical hit.",
+      "skill_id": 621,
       "skill_ids": [
         621
       ],
-      "cooldown": null,
+      "cooldown": 2,
       "kinds": [
         "active"
       ],
@@ -332932,13 +332933,13 @@
         "multiplier": 2.3,
         "damage": 2200
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Pearl Strike+",
+      "description": "Deals damage with a high chance to trigger a critical hit. Now improved!",
+      "skill_id": 622,
       "skill_ids": [
         622
       ],
-      "cooldown": null,
+      "cooldown": 2,
       "kinds": [
         "active"
       ],
@@ -332964,7 +332965,7 @@
     {
       "icon": "passive",
       "card": {
-        "desc": "Applies Aegis Cleansing Flame Dragon - Team Cleanse on Death (given) to all allies once the user is knocked out.",
+        "desc": "Applies Last Flame to all allies once the user is knocked out.",
         "source": "template",
         "params": [
           {
@@ -332999,13 +333000,13 @@
       "params": {
         "maxStacks": 1
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Last Flame",
+      "description": "When the user is knocked out, all allies are cleansed of negative effects.",
+      "skill_id": 615,
       "skill_ids": [
         615
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "passive"
       ],
@@ -333063,13 +333064,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Last Flame",
+      "description": "When the user is knocked out, all allies are cleansed of negative effects.",
+      "skill_id": 628,
       "skill_ids": [
         628
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "passive"
       ],
@@ -333129,13 +333130,13 @@
         "activeTurns": 3,
         "maxStacks": 1
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Healer’s Rite",
+      "description": "Cleanses the user of all negative effects, heals the user over several turns and deals a little damage.",
+      "skill_id": 623,
       "skill_ids": [
         623
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -333197,13 +333198,13 @@
         "activeTurns": 3,
         "maxStacks": 1
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Time Restore+",
+      "description": "Cleanses the user and all allies of negative effects, heals the team over several turns and deals a little damage. Heals even more and grants strong Armor to the user and allies. Now improved!",
+      "skill_id": 617,
       "skill_ids": [
         617
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "mix"
       ],
@@ -340246,7 +340247,7 @@
       "kind": "passive",
       "id": 347822,
       "name": "Hush of Dusk",
-      "description": "tid_skill_description_apexofdusk_passive_2",
+      "description": "Silences the Battlefield upon entry.",
       "skill_id": 34782,
       "special_icon": 1,
       "cooldown": 0,
@@ -340818,7 +340819,7 @@
       "kind": "passive",
       "id": 138,
       "name": "Mindbreak on Enter+",
-      "description": "When this dragon enters combat, it has a 35% chance to Mindbreak the enemy dragon for 3 turns.",
+      "description": "When this dragon enters combat, it has a 25% chance to Mindbreak the enemy dragon for 3 turns.",
       "skill_id": 603,
       "special_icon": 1,
       "cooldown": 0,
@@ -340867,7 +340868,7 @@
       "kind": "passive",
       "id": 139,
       "name": "Mindbreak on Death+",
-      "description": "When this dragon is defeated, it has a 35% chance to Mindbreak the enemy dragon for 3 turns.",
+      "description": "When this dragon is defeated, it has a 25% chance to Mindbreak the enemy dragon. Mindbreak lasts 3 turns, and the turn the next dragon enters counts.",
       "skill_id": 604,
       "special_icon": 1,
       "cooldown": 0,
@@ -340915,8 +340916,8 @@
     {
       "kind": "passive",
       "id": 140,
-      "name": "High Aegis Brontide - Bunker on Enter",
-      "description": "tid_skill_description_highaegisbrontide_passive_bunker",
+      "name": "Storm Bastion",
+      "description": "The user enters the battle with a Bunker, reducing the damage it takes and protecting it from critical hits.",
       "skill_id": 608,
       "special_icon": 1,
       "cooldown": 0,
@@ -340954,15 +340955,15 @@
       ],
       "config_name": "High Aegis Brontide - Bunker on Enter",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_highaegisbrontide_passive_bunker",
+      "ingame_name": "Storm Bastion",
       "categories": [],
       "is_perk": false
     },
     {
       "kind": "passive",
       "id": 141,
-      "name": "Aegis Cleansing Flame Dragon - Team Cleanse on Death",
-      "description": "tid_skill_description_aegiscleansingflame_passive_death_cleanse",
+      "name": "Last Flame",
+      "description": "When the user is knocked out, all allies are cleansed of negative effects.",
       "skill_id": 615,
       "special_icon": 1,
       "cooldown": 0,
@@ -340998,15 +340999,15 @@
       ],
       "config_name": "Aegis Cleansing Flame Dragon - Team Cleanse on Death",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_aegiscleansingflame_passive_death_cleanse",
+      "ingame_name": "Last Flame",
       "categories": [],
       "is_perk": false
     },
     {
       "kind": "passive",
       "id": 142,
-      "name": "High Aegis Metachronos - Team Armor at Start",
-      "description": "tid_skill_description_highaegismetachronos_passive_team_armor",
+      "name": "Hourglass Shell",
+      "description": "The user and all allies start the battle with Armor.",
       "skill_id": 619,
       "special_icon": 1,
       "cooldown": 0,
@@ -341044,15 +341045,15 @@
       ],
       "config_name": "High Aegis Metachronos - Team Armor at Start",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_highaegismetachronos_passive_team_armor",
+      "ingame_name": "Hourglass Shell",
       "categories": [],
       "is_perk": false
     },
     {
       "kind": "passive",
       "id": 143,
-      "name": "High Aegis Brontide - Bunker on Enter (given)",
-      "description": "tid_skill_description_highaegisbrontide_passive_bunker",
+      "name": "Storm Bastion",
+      "description": "The user enters the battle with a Bunker, reducing the damage it takes and protecting it from critical hits.",
       "skill_id": 627,
       "special_icon": 1,
       "cooldown": 0,
@@ -341090,7 +341091,7 @@
       ],
       "config_name": "High Aegis Brontide - Bunker on Enter (given)",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_highaegisbrontide_passive_bunker",
+      "ingame_name": "Storm Bastion",
       "categories": [
         "Defense"
       ],
@@ -341099,8 +341100,8 @@
     {
       "kind": "passive",
       "id": 144,
-      "name": "Aegis Cleansing Flame Dragon - Team Cleanse on Death (given)",
-      "description": "tid_skill_description_aegiscleansingflame_passive_death_cleanse",
+      "name": "Last Flame",
+      "description": "When the user is knocked out, all allies are cleansed of negative effects.",
       "skill_id": 628,
       "special_icon": 1,
       "cooldown": 0,
@@ -341133,7 +341134,7 @@
       ],
       "config_name": "Aegis Cleansing Flame Dragon - Team Cleanse on Death (given)",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_aegiscleansingflame_passive_death_cleanse",
+      "ingame_name": "Last Flame",
       "categories": [
         "Recovery"
       ],
@@ -341142,8 +341143,8 @@
     {
       "kind": "passive",
       "id": 145,
-      "name": "High Aegis Metachronos - Team Armor at Start (given)",
-      "description": "tid_skill_description_highaegismetachronos_passive_team_armor",
+      "name": "Hourglass Shell",
+      "description": "The user and all allies start the battle with Armor.",
       "skill_id": 629,
       "special_icon": 1,
       "cooldown": 0,
@@ -341178,7 +341179,7 @@
       ],
       "config_name": "High Aegis Metachronos - Team Armor at Start (given)",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_highaegismetachronos_passive_team_armor",
+      "ingame_name": "Hourglass Shell",
       "status_passive": true,
       "categories": [
         "Defense"
@@ -342254,8 +342255,8 @@
     {
       "kind": "post",
       "id": 23,
-      "name": "Aegis Kheiron Dragon - Team Cleanse on Kill",
-      "description": "tid_skill_description_aegiskheiron_post_team_cleanse",
+      "name": "Victor’s Mercy",
+      "description": "When this dragon defeats an enemy, all allies are cleansed of negative effects.",
       "skill_id": 626,
       "special_icon": 1,
       "cooldown": 3,
@@ -342288,7 +342289,7 @@
       ],
       "config_name": "Aegis Kheiron Dragon - Team Cleanse on Kill",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_aegiskheiron_post_team_cleanse",
+      "ingame_name": "Victor’s Mercy",
       "categories": [
         "Recovery",
         "Support"
