@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-11T11:44:30Z",
-  "album_count": 2,
-  "set_count": 14,
-  "sticker_count": 135,
+  "generated_at": "2026-12-15T18:14:48Z",
+  "album_count": 3,
+  "set_count": 26,
+  "sticker_count": 255,
   "pack_count": 29,
   "pack_context_album_id": 17,
   "albums": [
@@ -3166,7 +3166,7 @@
           "reward": [
             {
               "id": 3515,
-              "name": "Hypno Doom Scroll Orbs",
+              "name": "Hypno Doomscroll Orbs",
               "rarity": "M",
               "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3515_dragon_hypnodoomscroll_3.png",
               "image_candidates": [
@@ -3263,7 +3263,7 @@
             },
             {
               "id": 170113,
-              "name": "Hypno Doom Scroll",
+              "name": "Hypno Doomscroll",
               "description": "Clad in obsidian armor etched with golden runes, the Hypno Doomscroll Dragon commands the battlefield with chilling authority. Floating scrolls of dark energy orbit its every move, each one carrying a hypnotic gaze capable of bending the will of any opponent. This dark warlord doesn't just fight - it rewrites the rules of the battle before it even begins.",
               "rarity": "rarity_4",
               "rarity_name": "Rarity 4",
@@ -3368,7 +3368,7 @@
             },
             {
               "id": 170118,
-              "name": "Hypno Doom Scroll",
+              "name": "Hypno Doomscroll",
               "description": "Clad in obsidian armor etched with golden runes, the Hypno Doomscroll Dragon commands the battlefield with chilling authority. Floating scrolls of dark energy orbit its every move, each one carrying a hypnotic gaze capable of bending the will of any opponent. This dark warlord doesn't just fight - it rewrites the rules of the battle before it even begins.",
               "rarity": "rarity_5",
               "rarity_name": "Rarity 5",
@@ -3444,7 +3444,7 @@
           "asset_stickers": "temp_album_wintertide",
           "start_ts": 1797246000,
           "end_ts": 1798455600,
-          "status": "upcoming",
+          "status": "current",
           "reward": [
             {
               "id": 3518,
@@ -4006,6 +4006,3408 @@
         }
       ],
       "rubber_banding": 1701
+    },
+    {
+      "id": 18,
+      "name": "Album 18",
+      "description": "Album15 M",
+      "start_ts": 1799319600,
+      "end_ts": 1802948400,
+      "start_iso": "2027-01-07T11:00:00Z",
+      "end_iso": "2027-02-18T11:00:00Z",
+      "status": "upcoming",
+      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/bg-full-album-13.png",
+      "completed_image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/bg-full-album-13-completed.png",
+      "reward_background_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_reward_background/HD/bg-album-rewards-13.png",
+      "main_reward": [
+        {
+          "id": 3520,
+          "name": "High Aegis Brontide Orbs",
+          "rarity": "H",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3520_dragon_highaegisbrontide_3.png",
+          "image_candidates": [
+            "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3520_dragon_highaegisbrontide_3.png",
+            "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3520_dragon_highaegisbrontide_3@2x.png",
+            "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3520_dragon_highaegisbrontide_1@2x.png"
+          ],
+          "popup": {
+            "kind": "dragon",
+            "id": 3520
+          },
+          "kind": "dragon_orbs",
+          "amount": 1080
+        },
+        {
+          "id": 2381,
+          "name": "Primal Titan Orbs",
+          "rarity": "M",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2381_dragon_primaltitan_3.png",
+          "image_candidates": [
+            "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2381_dragon_primaltitan_3.png",
+            "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_2381_dragon_primaltitan_3@2x.png",
+            "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_2381_dragon_primaltitan_1@2x.png"
+          ],
+          "popup": {
+            "kind": "dragon",
+            "id": 2381
+          },
+          "kind": "dragon_orbs",
+          "amount": 1080
+        },
+        {
+          "kind": "skin",
+          "id": 3093,
+          "name": "Allied Skill Skin",
+          "amount": 1,
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3258_dragon_lucidally_skin1_3.png",
+          "popup": {
+            "kind": "skin",
+            "id": 3093
+          }
+        },
+        {
+          "kind": "skin",
+          "id": 3356,
+          "name": "Gaia Mother Skin",
+          "amount": 1,
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2381_dragon_primaltitan_skin1_3.png",
+          "popup": {
+            "kind": "skin",
+            "id": 3356
+          }
+        }
+      ],
+      "special_reward": [
+        {
+          "kind": "skin",
+          "id": 2000,
+          "name": "Inky Gouache",
+          "amount": 1,
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2185_dragon_gouache_skin1_b_3.png",
+          "popup": {
+            "kind": "skin",
+            "id": 2000
+          }
+        }
+      ],
+      "periods": [
+        "week1",
+        "week2",
+        "week3",
+        "week4",
+        "week5",
+        "week6"
+      ],
+      "active_period_index": 0,
+      "sets": [
+        {
+          "id": 18001,
+          "name": "The Golden Overture",
+          "lifetime": "permanent",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_15_set_a.png",
+          "asset_stickers": "album15_set_a",
+          "start_ts": 1799319600,
+          "end_ts": 1802948400,
+          "status": "upcoming",
+          "reward": [
+            {
+              "kind": "perk",
+              "id": 3,
+              "name": "Damage Perk",
+              "amount": 5,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk.png",
+              "frame_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk-frame-basic.png",
+              "perk_type": "combat",
+              "rarity_level": 1
+            },
+            {
+              "kind": "perk",
+              "id": 2,
+              "name": "Health Perk",
+              "amount": 5,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-health-perk.png",
+              "frame_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk-frame-basic.png",
+              "perk_type": "combat",
+              "rarity_level": 1
+            }
+          ],
+          "stickers": [
+            {
+              "id": 180001,
+              "name": "High Star Dragon",
+              "description": "Heroic Dragons evolve to their young stage at level 10 and become adults at level 20.\n\nThe High Star Dragon is the most powerful form of the Star Dragon. He is kind and represents the best values of Dragon City. He is also quite fierce with anyone who dares to harm his friends. He only shows up on very special occasions.",
+              "rarity": "rarity_ace_1",
+              "rarity_name": "Rarity Ace 1",
+              "rarity_type": "ace",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-1.png",
+              "probability": 10.0
+            },
+            {
+              "id": 180002,
+              "name": "High Star Dragon",
+              "description": "Heroic Dragons evolve to their young stage at level 10 and become adults at level 20.\n\nThe High Star Dragon is the most powerful form of the Star Dragon. He is kind and represents the best values of Dragon City. He is also quite fierce with anyone who dares to harm his friends. He only shows up on very special occasions.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 10.0
+            },
+            {
+              "id": 180003,
+              "name": "High Star Dragon",
+              "description": "Heroic Dragons evolve to their young stage at level 10 and become adults at level 20.\n\nThe High Star Dragon is the most powerful form of the Star Dragon. He is kind and represents the best values of Dragon City. He is also quite fierce with anyone who dares to harm his friends. He only shows up on very special occasions.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 10.0
+            },
+            {
+              "id": 180004,
+              "name": "Luminaire Dragon",
+              "description": "The Luminaire Dragon is a benevolent little creature who has a very clear mission: showing others the way out of the darkness. He can illuminate your path out of a dark cave or forest, but he can also shed light on a difficult situation and help you identify your true friends and real enemies.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 10.0
+            },
+            {
+              "id": 180005,
+              "name": "Luminaire Dragon",
+              "description": "The Luminaire Dragon is a benevolent little creature who has a very clear mission: showing others the way out of the darkness. He can illuminate your path out of a dark cave or forest, but he can also shed light on a difficult situation and help you identify your true friends and real enemies.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 10.0
+            },
+            {
+              "id": 180006,
+              "name": "Pure Gold Dragon",
+              "description": "The Pure Gold Dragon is perfection embodied. Not only beautiful and radiant, but immune to heat, acid and poison and endowed with the inexhaustible energy of the sun. Rare as it is, this fascinating dragon is one of the most desired.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 10.0
+            },
+            {
+              "id": 180007,
+              "name": "Stardust Dragon",
+              "description": "The Stardust Dragon is the best friend of the Starhunter Dragon. When he's not accompanying his friend on the search for stars, he likes to dig in the space dust. Any precious crystals or gems that he finds are safely stored in his vessel.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 10.0
+            },
+            {
+              "id": 180008,
+              "name": "Golden Light Dragon",
+              "description": "The Light Titan Dragon's go-to guy! The Golden Light Dragon is excited to temporarily take on the duties of his Titan mentor during its search for the Dark Titan Dragon. He has some big boots to fill!",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 10.0
+            },
+            {
+              "id": 180009,
+              "name": "Golden Light Dragon",
+              "description": "The Light Titan Dragon's go-to guy! The Golden Light Dragon is excited to temporarily take on the duties of his Titan mentor during its search for the Dark Titan Dragon. He has some big boots to fill!",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 10.0
+            },
+            {
+              "id": 180010,
+              "name": "Golden Light Dragon",
+              "description": "The Light Titan Dragon's go-to guy! The Golden Light Dragon is excited to temporarily take on the duties of his Titan mentor during its search for the Dark Titan Dragon. He has some big boots to fill!",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 10.0
+            }
+          ],
+          "sticker_count": 10,
+          "pack_deeplink": [],
+          "rubber_banding": null
+        },
+        {
+          "id": 18002,
+          "name": "Starlight Parade",
+          "lifetime": "permanent",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_15_set_b.png",
+          "asset_stickers": "album15_set_b",
+          "start_ts": 1799319600,
+          "end_ts": 1802948400,
+          "status": "upcoming",
+          "reward": [
+            {
+              "id": 3526,
+              "name": "Snowmelt Phoenix",
+              "rarity": "L",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3526_dragon_snowmeltphoenix_1@2x.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3526_dragon_snowmeltphoenix_1@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3526_dragon_snowmeltphoenix_0@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3526_dragon_snowmeltphoenix_3@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 3526
+              },
+              "kind": "egg",
+              "amount": 1
+            },
+            {
+              "id": 3526,
+              "name": "Snowmelt Phoenix Orbs",
+              "rarity": "L",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3526_dragon_snowmeltphoenix_3@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3526_dragon_snowmeltphoenix_1@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 3526
+              },
+              "kind": "dragon_orbs",
+              "amount": 120
+            }
+          ],
+          "stickers": [
+            {
+              "id": 180011,
+              "name": "High Nebula Dragon",
+              "description": "An interstellar cloud of dust and gases, the High Nebula Dragon is actually said to hold extraterrestrial lifeforms within. Often gazed at for its beauty, this galactic dragon could quite literally alter life as we know it.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 14.224751
+            },
+            {
+              "id": 180012,
+              "name": "High Nebula Dragon",
+              "description": "An interstellar cloud of dust and gases, the High Nebula Dragon is actually said to hold extraterrestrial lifeforms within. Often gazed at for its beauty, this galactic dragon could quite literally alter life as we know it.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 14.224751
+            },
+            {
+              "id": 180013,
+              "name": "Supernova Dragon",
+              "description": "There are entire galaxies mapped out on this dragon's skin. The positions of the little luminous dots move as the universe changes.",
+              "rarity": "rarity_ace_1",
+              "rarity_name": "Rarity Ace 1",
+              "rarity_type": "ace",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-1.png",
+              "probability": 14.224751
+            },
+            {
+              "id": 180014,
+              "name": "Milky Way Dragon",
+              "description": "Over 200 billion tiny stars exist within this dragon, but the only real star in its life is its Dragon Master. The Milky Way Dragon will happily take you on a cosmic adventure via its galactic disc!",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 14.224751
+            },
+            {
+              "id": 180015,
+              "name": "Milky Way Dragon",
+              "description": "Over 200 billion tiny stars exist within this dragon, but the only real star in its life is its Dragon Master. The Milky Way Dragon will happily take you on a cosmic adventure via its galactic disc!",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_100_10k_10k_9k_8k_8k",
+              "weight_vector": [
+                100,
+                10000,
+                10000,
+                9000,
+                8000,
+                8000
+              ],
+              "weight": 100,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 0.142248
+            },
+            {
+              "id": 180016,
+              "name": "Quasar Dragon",
+              "description": "An extremely luminous creature, the Quasar Dragon emits large amounts of energy and light and can be seen from huge distances. No one has ever made it within touching distance of this dragon.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_100_10k_10k_9k_8k_8k",
+              "weight_vector": [
+                100,
+                10000,
+                10000,
+                9000,
+                8000,
+                8000
+              ],
+              "weight": 100,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 0.142248
+            },
+            {
+              "id": 180017,
+              "name": "Quasar Dragon",
+              "description": "An extremely luminous creature, the Quasar Dragon emits large amounts of energy and light and can be seen from huge distances. No one has ever made it within touching distance of this dragon.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_100_10k_10k_9k_8k_8k",
+              "weight_vector": [
+                100,
+                10000,
+                10000,
+                9000,
+                8000,
+                8000
+              ],
+              "weight": 100,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 0.142248
+            },
+            {
+              "id": 180018,
+              "name": "Pulsar Beam Skill Skin",
+              "description": "By simply owning this Skin, your dragon's Astro Overdrive will earn \"Spill Damage\" capability.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 14.224751
+            },
+            {
+              "id": 180019,
+              "name": "Astro Gamma Ray Dragon",
+              "description": "The Astro Gamma Ray Dragon is a burst of pure cosmic energy, emitting the most powerful radiation in the universe! Focused and lethal, this dragon can pierce through the toughest armor with a single beam of light.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 14.224751
+            },
+            {
+              "id": 180020,
+              "name": "Void-Ripper Skill Skin",
+              "description": "By simply owning this Skin, your dragon's overall damage stat and life points will be boosted!",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 14.224751
+            }
+          ],
+          "sticker_count": 10,
+          "pack_deeplink": [],
+          "rubber_banding": null
+        },
+        {
+          "id": 18003,
+          "name": "Mystic Fireworks",
+          "lifetime": "permanent",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_15_set_c.png",
+          "asset_stickers": "album15_set_c",
+          "start_ts": 1799319600,
+          "end_ts": 1802948400,
+          "status": "upcoming",
+          "reward": [
+            {
+              "kind": "perk",
+              "id": 4,
+              "name": "Phoenix Perk",
+              "amount": 2,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-phoenix-perk.png",
+              "frame_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk-frame-pro.png",
+              "perk_type": "combat",
+              "rarity_level": 3
+            },
+            {
+              "kind": "trade_essence",
+              "rarity": "L",
+              "name": "Legendary Trade Essences",
+              "amount": 50,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-trade-orb-big-l.png"
+            }
+          ],
+          "stickers": [
+            {
+              "id": 180021,
+              "name": "Pyrotechnic Dragon",
+              "description": "The Pyrotechnic Dragon has a fascination with explosives. He either uses this fascination to create extraordinary firework shows that light up the skies of the island, or to detonate his adversaries.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_100_10k_10k_9k_8k_8k",
+              "weight_vector": [
+                100,
+                10000,
+                10000,
+                9000,
+                8000,
+                8000
+              ],
+              "weight": 100,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 0.325733
+            },
+            {
+              "id": 180022,
+              "name": "Pyrotechnic Dragon",
+              "description": "The Pyrotechnic Dragon has a fascination with explosives. He either uses this fascination to create extraordinary firework shows that light up the skies of the island, or to detonate his adversaries.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_100_10k_10k_9k_8k_8k",
+              "weight_vector": [
+                100,
+                10000,
+                10000,
+                9000,
+                8000,
+                8000
+              ],
+              "weight": 100,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 0.325733
+            },
+            {
+              "id": 180023,
+              "name": "Gunpowder Dragon",
+              "description": "The Gunpowder Dragon is a big fan of New Year’s. It’s his favorite time of the year and the only time he doesn’t get yelled at by other dragons for tossing explosives into the air.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_100_10k_10k_9k_8k_8k",
+              "weight_vector": [
+                100,
+                10000,
+                10000,
+                9000,
+                8000,
+                8000
+              ],
+              "weight": 100,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 0.325733
+            },
+            {
+              "id": 180024,
+              "name": "Gunpowder Dragon",
+              "description": "The Gunpowder Dragon is a big fan of New Year’s. It’s his favorite time of the year and the only time he doesn’t get yelled at by other dragons for tossing explosives into the air.",
+              "rarity": "rarity_ace_1",
+              "rarity_name": "Rarity Ace 1",
+              "rarity_type": "ace",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-1.png",
+              "probability": 32.57329
+            },
+            {
+              "id": 180025,
+              "name": "Firecracker Dragon",
+              "description": "The Firecracker Dragon is always ready for any occasion and does everything with a bang. She will light up any dragon’s mood and everyone knows that celebrations are not the same without her.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 32.57329
+            },
+            {
+              "id": 180026,
+              "name": "Firecracker Dragon",
+              "description": "The Firecracker Dragon is always ready for any occasion and does everything with a bang. She will light up any dragon’s mood and everyone knows that celebrations are not the same without her.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 32.57329
+            },
+            {
+              "id": 180027,
+              "name": "Sparkler Dragon",
+              "description": "Built from pure celebration, the Sparkler Dragon carries enough firepower to light up the entire sky.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_100_10k_10k_9k_8k_8k",
+              "weight_vector": [
+                100,
+                10000,
+                10000,
+                9000,
+                8000,
+                8000
+              ],
+              "weight": 100,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 0.325733
+            },
+            {
+              "id": 180028,
+              "name": "Sparkler Dragon",
+              "description": "Built from pure celebration, the Sparkler Dragon carries enough firepower to light up the entire sky.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_100_10k_10k_9k_8k_8k",
+              "weight_vector": [
+                100,
+                10000,
+                10000,
+                9000,
+                8000,
+                8000
+              ],
+              "weight": 100,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 0.325733
+            },
+            {
+              "id": 180029,
+              "name": "Firecracker Skill Skin",
+              "description": "By simply owning this Skin, your dragon's overall damage stats and life points will be boosted by 25%, and it will gain the Critical Hit skill, which grants a 50% chance to deal critical damage!",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_100_10k_10k_9k_8k_8k",
+              "weight_vector": [
+                100,
+                10000,
+                10000,
+                9000,
+                8000,
+                8000
+              ],
+              "weight": 100,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 0.325733
+            },
+            {
+              "id": 180030,
+              "name": "Happy Dragon",
+              "description": "Whenever the High Destiny Dragon encounters some tragedy in a timeline, she sends the Happy Dragon to the first point of conflict. There, it joyfully pulses out waves of happy, sunny energy, making everyone forget why they were fighting in the first place.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_100_10k_10k_9k_8k_8k",
+              "weight_vector": [
+                100,
+                10000,
+                10000,
+                9000,
+                8000,
+                8000
+              ],
+              "weight": 100,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 0.325733
+            }
+          ],
+          "sticker_count": 10,
+          "pack_deeplink": [],
+          "rubber_banding": null
+        },
+        {
+          "id": 18004,
+          "name": "The Enchanted Banquet",
+          "lifetime": "permanent",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_15_set_d.png",
+          "asset_stickers": "album15_set_d",
+          "start_ts": 1799319600,
+          "end_ts": 1802948400,
+          "status": "upcoming",
+          "reward": [
+            {
+              "kind": "trade_essence",
+              "rarity": "M",
+              "name": "Mythical Trade Essences",
+              "amount": 50,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-trade-orb-big-m.png"
+            },
+            {
+              "kind": "trade_essence",
+              "rarity": "H",
+              "name": "Heroic Trade Essences",
+              "amount": 50,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-trade-orb-big-h.png"
+            }
+          ],
+          "stickers": [
+            {
+              "id": 180031,
+              "name": "Celebration Dragon",
+              "description": "There's always something to celebrate somewhere, right? The Celebration Dragon will turn even the smallest of events into a huge party. Is it because he loves the company of other dragons? No. He does it for the free food!",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 8.667389
+            },
+            {
+              "id": 180032,
+              "name": "Celebration Dragon",
+              "description": "There's always something to celebrate somewhere, right? The Celebration Dragon will turn even the smallest of events into a huge party. Is it because he loves the company of other dragons? No. He does it for the free food!",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 8.667389
+            },
+            {
+              "id": 180033,
+              "name": "Celebration Dragon",
+              "description": "There's always something to celebrate somewhere, right? The Celebration Dragon will turn even the smallest of events into a huge party. Is it because he loves the company of other dragons? No. He does it for the free food!",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 8.667389
+            },
+            {
+              "id": 180034,
+              "name": "Beautiful Dragon",
+              "description": "The obvious favorite to be crowned this year's Summer Queen, the Beautiful Dragon has come too far for someone else to snatch her well-deserved flower crown! Being a creature of pure Beauty is hard work, but it won't stop her attempts to impress the Midsummer Dragon.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 8.667389
+            },
+            {
+              "id": 180035,
+              "name": "Beautiful Dragon",
+              "description": "The obvious favorite to be crowned this year's Summer Queen, the Beautiful Dragon has come too far for someone else to snatch her well-deserved flower crown! Being a creature of pure Beauty is hard work, but it won't stop her attempts to impress the Midsummer Dragon.",
+              "rarity": "rarity_ace_1",
+              "rarity_name": "Rarity Ace 1",
+              "rarity_type": "ace",
+              "diamonds": 1,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-1.png",
+              "probability": 21.668472
+            },
+            {
+              "id": 180036,
+              "name": "Beautiful Dragon",
+              "description": "The obvious favorite to be crowned this year's Summer Queen, the Beautiful Dragon has come too far for someone else to snatch her well-deserved flower crown! Being a creature of pure Beauty is hard work, but it won't stop her attempts to impress the Midsummer Dragon.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_50_4k_10k_10k_10k_9k",
+              "weight_vector": [
+                50,
+                4000,
+                10000,
+                10000,
+                10000,
+                9000
+              ],
+              "weight": 50,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 0.108342
+            },
+            {
+              "id": 180037,
+              "name": "DragiFruit Dragon",
+              "description": "The DragiFruit Dragon's tribe is secretive, preferring to isolate themselves while hiding from the Gardener Dragon... They're famous for being beautiful, although other dragons find them a bit bland. But fighting skills matter more than conversation, anyways!",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_50_4k_10k_10k_10k_9k",
+              "weight_vector": [
+                50,
+                4000,
+                10000,
+                10000,
+                10000,
+                9000
+              ],
+              "weight": 50,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 0.108342
+            },
+            {
+              "id": 180038,
+              "name": "Red Rose Dragon",
+              "description": "This dragon can only be obtained through breeding in the Ancient World!\r\nEvery rose has its thorns, and the Red Rose Dragon has a particularly dangerous bunch of them. Her wings are beautiful to see, just don’t get too close.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_50_4k_10k_10k_10k_9k",
+              "weight_vector": [
+                50,
+                4000,
+                10000,
+                10000,
+                10000,
+                9000
+              ],
+              "weight": 50,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 0.108342
+            },
+            {
+              "id": 180039,
+              "name": "Beauticia Dragon",
+              "description": "Elegant, poised, and calculated; the Beauticia Dragon is the strict and overbearing mother of the Graceful Dragon. Though, having bravely fought in the Primal wars, she's understandably displeased at her daughter's new love interest...",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 21.668472
+            },
+            {
+              "id": 180040,
+              "name": "Pixie Salamander Dragon",
+              "description": "When a clumsy Salamander Dragon fell into a bubbling cauldron of pixie potion, its body underwent a series of strange mutations resulting in a new species of dragon; the Pixie Salamander! Now it can't get enough of its elegant new wings!",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 21.668472
+            }
+          ],
+          "sticker_count": 10,
+          "pack_deeplink": [],
+          "rubber_banding": null
+        },
+        {
+          "id": 18005,
+          "name": "Moonlight Waltz",
+          "lifetime": "permanent",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_15_set_e.png",
+          "asset_stickers": "album15_set_e",
+          "start_ts": 1799319600,
+          "end_ts": 1802948400,
+          "status": "upcoming",
+          "reward": [
+            {
+              "id": 3526,
+              "name": "Snowmelt Phoenix Orbs",
+              "rarity": "L",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3526_dragon_snowmeltphoenix_3@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3526_dragon_snowmeltphoenix_1@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 3526
+              },
+              "kind": "dragon_orbs",
+              "amount": 200
+            },
+            {
+              "kind": "joker_orbs",
+              "rarity": "L",
+              "name": "Legendary Joker Orbs",
+              "amount": 40,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-joker-l.png"
+            },
+            {
+              "kind": "perk",
+              "id": 5,
+              "name": "Reaper Perk",
+              "amount": 4,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-reaper-perk.png",
+              "frame_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk-frame-standard.png",
+              "perk_type": "combat",
+              "rarity_level": 3
+            }
+          ],
+          "stickers": [
+            {
+              "id": 180041,
+              "name": "High Winter Dragon",
+              "description": "Heroic Dragons evolve to their young stage at level 10 and become adults at level 20.\n\nAs the ultimate leader of the Legates of Winter Dragons, the High Winter Dragon is an esteemed and noble fighter. This stunning creature has earned the respect of many dragons and will always battle against any evil force that seeks to harm his team of dragons.",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 8.290155
+            },
+            {
+              "id": 180042,
+              "name": "Gold-Plated Winter",
+              "description": "The High Winter Dragon is the ultimate leader and deserves to be dressed in the finest Gold. Show off his epic nature with the Gold-Plated Winter Skin.",
+              "rarity": "rarity_ace_1",
+              "rarity_name": "Rarity Ace 1",
+              "rarity_type": "ace",
+              "diamonds": 1,
+              "weight_id": "album18_w_100_10k_10k_9k_8k_8k",
+              "weight_vector": [
+                100,
+                10000,
+                10000,
+                9000,
+                8000,
+                8000
+              ],
+              "weight": 100,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-1.png",
+              "probability": 0.207254
+            },
+            {
+              "id": 180043,
+              "name": "High Moon Empress Dragon",
+              "description": "Guardian of the moon and peacemaker between the Full Moon and Moonshade dragons, the High Moon Empress Dragon is the ultimate lunar ruler and warrior. She can change the tides with just a flick of her scepter.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 20.725389
+            },
+            {
+              "id": 180044,
+              "name": "Lunar Protection",
+              "description": "Extra Lunar Protection for the High Moon Empress Dragon!",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 20.725389
+            },
+            {
+              "id": 180045,
+              "name": "Moonshade Dragon",
+              "description": "Not much is known about the dark side of the moon, however, one thing we do know is that it is home to the rarely sighted Moonshade Dragon. Only the High Moon Empress can control this dragon of lunar darkness.",
+              "rarity": "rarity_ace_2",
+              "rarity_name": "Rarity Ace 2",
+              "rarity_type": "ace",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-2.png",
+              "probability": 20.725389
+            },
+            {
+              "id": 180046,
+              "name": "Moonshade Dragon",
+              "description": "Not much is known about the dark side of the moon, however, one thing we do know is that it is home to the rarely sighted Moonshade Dragon. Only the High Moon Empress can control this dragon of lunar darkness.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_9k_8k_8k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                9000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 20.725389
+            },
+            {
+              "id": 180047,
+              "name": "Moonshade Dragon",
+              "description": "Not much is known about the dark side of the moon, however, one thing we do know is that it is home to the rarely sighted Moonshade Dragon. Only the High Moon Empress can control this dragon of lunar darkness.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 8.290155
+            },
+            {
+              "id": 180048,
+              "name": "Winter Moon Dragon",
+              "description": "The Winter Moon dragon is the rock of The Legates of Winter and is a fighter by nature. This courageous leader has earned trust from her team and is always the first one on the front lines to battle injustice. The other legates can always rely on her.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_50_4k_10k_10k_10k_9k",
+              "weight_vector": [
+                50,
+                4000,
+                10000,
+                10000,
+                10000,
+                9000
+              ],
+              "weight": 50,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 0.103627
+            },
+            {
+              "id": 180049,
+              "name": "Winter Moon Dragon",
+              "description": "The Winter Moon dragon is the rock of The Legates of Winter and is a fighter by nature. This courageous leader has earned trust from her team and is always the first one on the front lines to battle injustice. The other legates can always rely on her.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_50_4k_10k_10k_10k_9k",
+              "weight_vector": [
+                50,
+                4000,
+                10000,
+                10000,
+                10000,
+                9000
+              ],
+              "weight": 50,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 0.103627
+            },
+            {
+              "id": 180050,
+              "name": "Winter Moon Dragon",
+              "description": "The Winter Moon dragon is the rock of The Legates of Winter and is a fighter by nature. This courageous leader has earned trust from her team and is always the first one on the front lines to battle injustice. The other legates can always rely on her.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_50_4k_10k_10k_10k_9k",
+              "weight_vector": [
+                50,
+                4000,
+                10000,
+                10000,
+                10000,
+                9000
+              ],
+              "weight": 50,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 0.103627
+            }
+          ],
+          "sticker_count": 10,
+          "pack_deeplink": [],
+          "rubber_banding": null
+        },
+        {
+          "id": 18006,
+          "name": "Arcane Carnival",
+          "lifetime": "permanent",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_15_set_f.png",
+          "asset_stickers": "album15_set_f",
+          "start_ts": 1799319600,
+          "end_ts": 1802948400,
+          "status": "upcoming",
+          "reward": [
+            {
+              "kind": "rank_up_coin",
+              "rarity": "legendary",
+              "name": "Legendary Rank Up Coin",
+              "amount": 200,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/rank-up-coins/ic-rank-up-coin-legendary.png"
+            },
+            {
+              "kind": "perk",
+              "id": 8,
+              "name": "Advanced Damage Perk",
+              "amount": 2,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk.png",
+              "frame_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk-frame-standard.png",
+              "perk_type": "combat",
+              "rarity_level": 3
+            },
+            {
+              "kind": "perk",
+              "id": 7,
+              "name": "Advanced Health Perk",
+              "amount": 2,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-health-perk.png",
+              "frame_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk-frame-standard.png",
+              "perk_type": "combat",
+              "rarity_level": 3
+            }
+          ],
+          "stickers": [
+            {
+              "id": 180051,
+              "name": "Chillheart Dragon",
+              "description": "With a heart as cold as ice, you'd think this dragon was without empathy, but this is quite the contrary! The Chillheart Dragon is one of the kindest and warmest dragons, metaphorically speaking...its body is ice cold!",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 9.501188
+            },
+            {
+              "id": 180052,
+              "name": "Chillheart Dragon",
+              "description": "With a heart as cold as ice, you'd think this dragon was without empathy, but this is quite the contrary! The Chillheart Dragon is one of the kindest and warmest dragons, metaphorically speaking...its body is ice cold!",
+              "rarity": "rarity_1",
+              "rarity_name": "Rarity 1",
+              "rarity_type": "normal",
+              "diamonds": 1,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-1.png",
+              "probability": 9.501188
+            },
+            {
+              "id": 180053,
+              "name": "Chillheart Dragon",
+              "description": "With a heart as cold as ice, you'd think this dragon was without empathy, but this is quite the contrary! The Chillheart Dragon is one of the kindest and warmest dragons, metaphorically speaking...its body is ice cold!",
+              "rarity": "rarity_ace_2",
+              "rarity_name": "Rarity Ace 2",
+              "rarity_type": "ace",
+              "diamonds": 2,
+              "weight_id": "album18_w_8k_8k_8k_8k_8k_10k",
+              "weight_vector": [
+                8000,
+                8000,
+                8000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 8000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-2.png",
+              "probability": 19.002375
+            },
+            {
+              "id": 180054,
+              "name": "Carnival Queen Dragon",
+              "description": "The Carnival Queen Dragon may come with a lot of shimmer and sparkles, but this exotic dragon has some fierce fighting tactics up her sleeve. After becoming entranced by her hypnotic dancing, you'll be K.O.-ed with just one hit.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 9.501188
+            },
+            {
+              "id": 180055,
+              "name": "Carnival Queen Dragon",
+              "description": "The Carnival Queen Dragon may come with a lot of shimmer and sparkles, but this exotic dragon has some fierce fighting tactics up her sleeve. After becoming entranced by her hypnotic dancing, you'll be K.O.-ed with just one hit.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 9.501188
+            },
+            {
+              "id": 180056,
+              "name": "Carnival Queen Dragon",
+              "description": "The Carnival Queen Dragon may come with a lot of shimmer and sparkles, but this exotic dragon has some fierce fighting tactics up her sleeve. After becoming entranced by her hypnotic dancing, you'll be K.O.-ed with just one hit.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 9.501188
+            },
+            {
+              "id": 180057,
+              "name": "Parade Dragon",
+              "description": "Parties, parades, and piñatas, the three things you can't live without...according to the Parade Dragon anyway! Are there smaller dragons controlling it from the inside? I guess we'll never know, so just join the fiesta and dance, dance, dance!",
+              "rarity": "rarity_ace_3",
+              "rarity_name": "Rarity Ace 3",
+              "rarity_type": "ace",
+              "diamonds": 3,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-3.png",
+              "probability": 23.752969
+            },
+            {
+              "id": 180058,
+              "name": "Parade Dragon",
+              "description": "Parties, parades, and piñatas, the three things you can't live without...according to the Parade Dragon anyway! Are there smaller dragons controlling it from the inside? I guess we'll never know, so just join the fiesta and dance, dance, dance!",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_50_4k_10k_10k_10k_9k",
+              "weight_vector": [
+                50,
+                4000,
+                10000,
+                10000,
+                10000,
+                9000
+              ],
+              "weight": 50,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 0.118765
+            },
+            {
+              "id": 180059,
+              "name": "Maraca Dragon",
+              "description": "\"My name is Mara and I shake my maracas\" is this dragon's famous catchphrase. She can be heard singing it in the parade, which she is a part of every year, of course!",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_50_4k_10k_10k_10k_9k",
+              "weight_vector": [
+                50,
+                4000,
+                10000,
+                10000,
+                10000,
+                9000
+              ],
+              "weight": 50,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 0.118765
+            },
+            {
+              "id": 180060,
+              "name": "Feather Boa Dragon",
+              "description": "When all you need is a little bit of a confidence boost, the Feather Boa Dragon is the perfect bestie to invite over for colorful glow-up! Her glamorous feathers are perfect for any Pride party!",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 9.501188
+            }
+          ],
+          "sticker_count": 10,
+          "pack_deeplink": [],
+          "rubber_banding": null
+        },
+        {
+          "id": 18007,
+          "name": "The celestial Court",
+          "lifetime": "permanent",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_15_set_g.png",
+          "asset_stickers": "album15_set_g",
+          "start_ts": 1799319600,
+          "end_ts": 1802948400,
+          "status": "upcoming",
+          "reward": [
+            {
+              "id": 3258,
+              "name": "Lucid Ally Dragon",
+              "rarity": "L",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3258_dragon_lucidally_1@2x.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3258_dragon_lucidally_1@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3258_dragon_lucidally_0@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3258_dragon_lucidally_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3258_dragon_lucidally_3@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 3258
+              },
+              "kind": "egg",
+              "amount": 1
+            },
+            {
+              "id": 3258,
+              "name": "Lucid Ally Orbs",
+              "rarity": "L",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3258_dragon_lucidally_3.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3258_dragon_lucidally_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3258_dragon_lucidally_3@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3258_dragon_lucidally_1@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 3258
+              },
+              "kind": "dragon_orbs",
+              "amount": 120
+            },
+            {
+              "kind": "perk",
+              "id": 4,
+              "name": "Phoenix Perk",
+              "amount": 3,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-phoenix-perk.png",
+              "frame_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk-frame-pro.png",
+              "perk_type": "combat",
+              "rarity_level": 3
+            }
+          ],
+          "stickers": [
+            {
+              "id": 180061,
+              "name": "Celestial Wind Dragon",
+              "description": "The Celestial Wind Dragon is an armored soldier of the heavens, working tirelessly to make sure the skies are a safe place for young Wind dragons. When called into action, this dragon will generate huge lightning bolts using the static in the air.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 8.693762
+            },
+            {
+              "id": 180062,
+              "name": "Celestial Wind Dragon",
+              "description": "The Celestial Wind Dragon is an armored soldier of the heavens, working tirelessly to make sure the skies are a safe place for young Wind dragons. When called into action, this dragon will generate huge lightning bolts using the static in the air.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 8.693762
+            },
+            {
+              "id": 180063,
+              "name": "Celestial Wind Dragon",
+              "description": "The Celestial Wind Dragon is an armored soldier of the heavens, working tirelessly to make sure the skies are a safe place for young Wind dragons. When called into action, this dragon will generate huge lightning bolts using the static in the air.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 8.693762
+            },
+            {
+              "id": 180064,
+              "name": "Opulent Dragon",
+              "description": "Producing some of the most valuable eggs in Dragon City, the Opulent Dragon must protect its nest from sweet-toothed thieves! Its jewel-encrusted chocolate treats can usually be found at the end of an egg hunt and can be sold for millions!",
+              "rarity": "rarity_ace_2",
+              "rarity_name": "Rarity Ace 2",
+              "rarity_type": "ace",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-2.png",
+              "probability": 21.734406
+            },
+            {
+              "id": 180065,
+              "name": "Noble Dragon",
+              "description": "The Noble Dragon took it upon herself to protect smaller dragons to ensure that they don’t get picked on. With her vibrant mane and floating pearl crown, this impressive dragon can’t help but demand attention whenever she's walking into a Habitat.",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 8.693762
+            },
+            {
+              "id": 180066,
+              "name": "Noble Dragon",
+              "description": "The Noble Dragon took it upon herself to protect smaller dragons to ensure that they don’t get picked on. With her vibrant mane and floating pearl crown, this impressive dragon can’t help but demand attention whenever she's walking into a Habitat.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 8.693762
+            },
+            {
+              "id": 180067,
+              "name": "Noble Dragon",
+              "description": "The Noble Dragon took it upon herself to protect smaller dragons to ensure that they don’t get picked on. With her vibrant mane and floating pearl crown, this impressive dragon can’t help but demand attention whenever she's walking into a Habitat.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 8.693762
+            },
+            {
+              "id": 180068,
+              "name": "High Celestial Dragon",
+              "description": "Heroic Dragons evolve to their young stage at level 10 and become adults at level 20.\n\nTo guard the gates of Heaven and keep the sinners out, one head isn’t enough! That’s why Deus has chosen the High Celestial Dragon and his four heads for the job.",
+              "rarity": "rarity_ace_3",
+              "rarity_name": "Rarity Ace 3",
+              "rarity_type": "ace",
+              "diamonds": 3,
+              "weight_id": "album18_w_8k_8k_8k_8k_8k_10k",
+              "weight_vector": [
+                8000,
+                8000,
+                8000,
+                8000,
+                8000,
+                10000
+              ],
+              "weight": 8000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-3.png",
+              "probability": 17.387524
+            },
+            {
+              "id": 180069,
+              "name": "High Celestial Dragon",
+              "description": "Heroic Dragons evolve to their young stage at level 10 and become adults at level 20.\n\nTo guard the gates of Heaven and keep the sinners out, one head isn’t enough! That’s why Deus has chosen the High Celestial Dragon and his four heads for the job.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 8.693762
+            },
+            {
+              "id": 180070,
+              "name": "High Celestial Dragon",
+              "description": "Heroic Dragons evolve to their young stage at level 10 and become adults at level 20.\n\nTo guard the gates of Heaven and keep the sinners out, one head isn’t enough! That’s why Deus has chosen the High Celestial Dragon and his four heads for the job.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_10_2k_4k_10k_10k_10k",
+              "weight_vector": [
+                10,
+                2000,
+                4000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 0.021734
+            }
+          ],
+          "sticker_count": 10,
+          "pack_deeplink": [],
+          "rubber_banding": null
+        },
+        {
+          "id": 18008,
+          "name": "Ember and Frost Truce",
+          "lifetime": "permanent",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_15_set_h.png",
+          "asset_stickers": "album15_set_h",
+          "start_ts": 1799319600,
+          "end_ts": 1802948400,
+          "status": "upcoming",
+          "reward": [
+            {
+              "id": 3258,
+              "name": "Lucid Ally Orbs",
+              "rarity": "L",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3258_dragon_lucidally_3.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3258_dragon_lucidally_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3258_dragon_lucidally_3@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3258_dragon_lucidally_1@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 3258
+              },
+              "kind": "dragon_orbs",
+              "amount": 200
+            },
+            {
+              "kind": "joker_orbs",
+              "rarity": "M",
+              "name": "Mythical Joker Orbs",
+              "amount": 40,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-joker-m.png"
+            },
+            {
+              "kind": "rank_up_coin",
+              "rarity": "legendary",
+              "name": "Legendary Rank Up Coin",
+              "amount": 300,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/rank-up-coins/ic-rank-up-coin-legendary.png"
+            }
+          ],
+          "stickers": [
+            {
+              "id": 180071,
+              "name": "Dark Elf Dragon",
+              "description": "The Dark Elf Dragon slips from the shadows of night to slay his enemies. He is as silent as an elephant and as persistent as a snake... or was it the other way around?",
+              "rarity": "rarity_2",
+              "rarity_name": "Rarity 2",
+              "rarity_type": "normal",
+              "diamonds": 2,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-2.png",
+              "probability": 9.086779
+            },
+            {
+              "id": 180072,
+              "name": "Dark Elf Dragon",
+              "description": "The Dark Elf Dragon slips from the shadows of night to slay his enemies. He is as silent as an elephant and as persistent as a snake... or was it the other way around?",
+              "rarity": "rarity_ace_2",
+              "rarity_name": "Rarity Ace 2",
+              "rarity_type": "ace",
+              "diamonds": 2,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-2.png",
+              "probability": 22.716947
+            },
+            {
+              "id": 180073,
+              "name": "Dark Elf Dragon",
+              "description": "The Dark Elf Dragon slips from the shadows of night to slay his enemies. He is as silent as an elephant and as persistent as a snake... or was it the other way around?",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 9.086779
+            },
+            {
+              "id": 180074,
+              "name": "Fire&Ice Dragon",
+              "description": "This dragon is a walking juxtaposition. He’s a fiery force to be reckoned with, but also a cool and calm caretaker. You can find him traveling with his best friend, the Ice&Fire Dragon, trying to maintain the peace between the two sides.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 9.086779
+            },
+            {
+              "id": 180075,
+              "name": "Fire&Ice Dragon",
+              "description": "This dragon is a walking juxtaposition. He’s a fiery force to be reckoned with, but also a cool and calm caretaker. You can find him traveling with his best friend, the Ice&Fire Dragon, trying to maintain the peace between the two sides.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 9.086779
+            },
+            {
+              "id": 180076,
+              "name": "Fire&Ice Dragon",
+              "description": "This dragon is a walking juxtaposition. He’s a fiery force to be reckoned with, but also a cool and calm caretaker. You can find him traveling with his best friend, the Ice&Fire Dragon, trying to maintain the peace between the two sides.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 9.086779
+            },
+            {
+              "id": 180077,
+              "name": "BlazeFrost Dragon",
+              "description": "The BlazeFrost Dragon is a powerful hybrid of fire and ice. It will provide heat and warmth for young dragons lost in the arctic tundra, unlike its malevolent cousin, the FrostFire Dragon...",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 9.086779
+            },
+            {
+              "id": 180078,
+              "name": "BlazeFrost Dragon",
+              "description": "The BlazeFrost Dragon is a powerful hybrid of fire and ice. It will provide heat and warmth for young dragons lost in the arctic tundra, unlike its malevolent cousin, the FrostFire Dragon...",
+              "rarity": "rarity_ace_3",
+              "rarity_name": "Rarity Ace 3",
+              "rarity_type": "ace",
+              "diamonds": 3,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-3.png",
+              "probability": 22.716947
+            },
+            {
+              "id": 180079,
+              "name": "BlazeFrost Dragon",
+              "description": "The BlazeFrost Dragon is a powerful hybrid of fire and ice. It will provide heat and warmth for young dragons lost in the arctic tundra, unlike its malevolent cousin, the FrostFire Dragon...",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_10_2k_4k_10k_10k_10k",
+              "weight_vector": [
+                10,
+                2000,
+                4000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 0.022717
+            },
+            {
+              "id": 180080,
+              "name": "Winter Sun Dragon",
+              "description": "The Winter Sun dragon knows what everyone thinks: That he’s just a dumb giant. But this witty dragon uses that to his advantage. With an IQ that’s off the charts, he is the strongest of the Legates and will always protect his friends, no matter what.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_10_2k_4k_10k_10k_10k",
+              "weight_vector": [
+                10,
+                2000,
+                4000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 0.022717
+            }
+          ],
+          "sticker_count": 10,
+          "pack_deeplink": [],
+          "rubber_banding": null
+        },
+        {
+          "id": 18009,
+          "name": "The Grand Illuminate",
+          "lifetime": "permanent",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_15_set_i.png",
+          "asset_stickers": "album15_set_i",
+          "start_ts": 1799319600,
+          "end_ts": 1802948400,
+          "status": "upcoming",
+          "reward": [
+            {
+              "id": 2381,
+              "name": "Primal Titan Orbs",
+              "rarity": "M",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2381_dragon_primaltitan_3.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2381_dragon_primaltitan_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_2381_dragon_primaltitan_3@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_2381_dragon_primaltitan_1@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 2381
+              },
+              "kind": "dragon_orbs",
+              "amount": 120
+            },
+            {
+              "id": 3526,
+              "name": "Snowmelt Phoenix Orbs",
+              "rarity": "L",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3526_dragon_snowmeltphoenix_3@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3526_dragon_snowmeltphoenix_1@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 3526
+              },
+              "kind": "dragon_orbs",
+              "amount": 320
+            },
+            {
+              "kind": "perk",
+              "id": 7,
+              "name": "Advanced Health Perk",
+              "amount": 4,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-health-perk.png",
+              "frame_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk-frame-standard.png",
+              "perk_type": "combat",
+              "rarity_level": 3
+            },
+            {
+              "kind": "perk",
+              "id": 8,
+              "name": "Advanced Damage Perk",
+              "amount": 4,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk.png",
+              "frame_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk-frame-standard.png",
+              "perk_type": "combat",
+              "rarity_level": 3
+            }
+          ],
+          "stickers": [
+            {
+              "id": 180081,
+              "name": "Embracing Dragon",
+              "description": "Using her huge wings, the Embracing Dragon can give you the coziest hugs! Her embraces heal, empower, strengthen, and motivate! She hopes to succeed in the Guardian Gauntlet and be paired with her Dragon Master.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 10.775862
+            },
+            {
+              "id": 180082,
+              "name": "Embracing Dragon",
+              "description": "Using her huge wings, the Embracing Dragon can give you the coziest hugs! Her embraces heal, empower, strengthen, and motivate! She hopes to succeed in the Guardian Gauntlet and be paired with her Dragon Master.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 10.775862
+            },
+            {
+              "id": 180083,
+              "name": "Wretched Dragon",
+              "description": "The Wretched Dragon almost feels sorry for the two sparring families of the Hanshock and Gretackle dragons, but then he'll let out a maniacal laugh and remember that he's the one behind it all. Their wretched fate lies in his hands.",
+              "rarity": "rarity_ace_3",
+              "rarity_name": "Rarity Ace 3",
+              "rarity_type": "ace",
+              "diamonds": 3,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-3.png",
+              "probability": 26.939655
+            },
+            {
+              "id": 180084,
+              "name": "Storyteller Dragon",
+              "description": "Hidden deep in the woods, the Storyteller Dragon recounts a twisted tale of romance, betrayal, and jealousy... Those who gather around will be cursed for eternity by his words, which can only be broken by an act of true love.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 10.775862
+            },
+            {
+              "id": 180085,
+              "name": "Halo Dragon",
+              "description": "Often sighted atop of Snowglobia's highest peak, the Halo Dragon will flutter her wings to cast a light dusting of powder snow over the town. She could prove to be Globalia's most useful ally during these dark times.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 10.775862
+            },
+            {
+              "id": 180086,
+              "name": "Halo Dragon",
+              "description": "Often sighted atop of Snowglobia's highest peak, the Halo Dragon will flutter her wings to cast a light dusting of powder snow over the town. She could prove to be Globalia's most useful ally during these dark times.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_4k_10k_10k_10k_9k_10k",
+              "weight_vector": [
+                4000,
+                10000,
+                10000,
+                10000,
+                9000,
+                10000
+              ],
+              "weight": 4000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 10.775862
+            },
+            {
+              "id": 180087,
+              "name": "Carnival Skill Skin",
+              "description": "By simply owning this Skin, your dragon's overall damage stat and life points will be boosted by 25%.",
+              "rarity": "rarity_ace_4",
+              "rarity_name": "Rarity Ace 4",
+              "rarity_type": "ace",
+              "diamonds": 4,
+              "weight_id": "album18_w_7k_7k_7k_7k_7k_10k",
+              "weight_vector": [
+                7000,
+                7000,
+                7000,
+                7000,
+                7000,
+                10000
+              ],
+              "weight": 7000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-4.png",
+              "probability": 18.857759
+            },
+            {
+              "id": 180088,
+              "name": "Duo-Dazzle Dragon",
+              "description": "Dynamic Duos unite! Master of the Light element, the Duo-Dazzle Dragon is here to valiantly defend his hometown during the Mecha Wars by dazzling the Mecha Mace Dragon with blinding lights.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_10_2k_4k_10k_10k_10k",
+              "weight_vector": [
+                10,
+                2000,
+                4000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 0.02694
+            },
+            {
+              "id": 180089,
+              "name": "Silhouette Dragon",
+              "description": "A strong silhouette isn't always easy to pull off, but naturally, the Silhouette Dragon is the king of refined shapes and crisp outlines. He may look stunning, but stare for too long and the light beaming from his chest will have you literally stunned!",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_10_2k_4k_10k_10k_10k",
+              "weight_vector": [
+                10,
+                2000,
+                4000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 0.02694
+            },
+            {
+              "id": 180090,
+              "name": "High Gammaguard Dragon",
+              "description": "Guard Guild: they defend their allies until the bitter end! When his gamma shield is fully activated, you'll be lucky to even get close to the High Gammaguard Dragon, let alone attack it. Most foes don't realize that the residual radiation has already started to damage their cells.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_100_100_500_500_500_10k",
+              "weight_vector": [
+                100,
+                100,
+                500,
+                500,
+                500,
+                10000
+              ],
+              "weight": 100,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 0.269397
+            }
+          ],
+          "sticker_count": 10,
+          "pack_deeplink": [],
+          "rubber_banding": null
+        },
+        {
+          "id": 18010,
+          "name": "Stardust Conjurers",
+          "lifetime": "permanent",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_15_set_j.png",
+          "asset_stickers": "album15_set_j",
+          "start_ts": 1799319600,
+          "end_ts": 1802948400,
+          "status": "upcoming",
+          "reward": [
+            {
+              "kind": "skin",
+              "id": 3464,
+              "name": "Skin 3464",
+              "amount": 1,
+              "image_url": "",
+              "popup": {
+                "kind": "skin",
+                "id": 3464
+              }
+            },
+            {
+              "kind": "joker_orbs",
+              "rarity": "H",
+              "name": "Heroic Joker Orbs",
+              "amount": 40,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-joker-h.png"
+            },
+            {
+              "kind": "rank_up_coin",
+              "rarity": "legendary",
+              "name": "Legendary Rank Up Coin",
+              "amount": 500,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/rank-up-coins/ic-rank-up-coin-legendary.png"
+            },
+            {
+              "kind": "chest",
+              "id": 10713,
+              "name": "Banquet Box",
+              "amount": 1,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_343_chest_tomato_xl@2x.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_343_chest_tomato_xl@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_343_chest_tomato_xl@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/343_chest_tomato_xl@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/343_chest_tomato_xl.png",
+                "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+              ],
+              "popup": {
+                "kind": "chest",
+                "id": 10713,
+                "type": "generic"
+              }
+            }
+          ],
+          "stickers": [
+            {
+              "id": 180091,
+              "name": "Ancient Magic Dragon",
+              "description": "The truth is, the Ancient Magic Dragon doesn’t really want to be bothered, but dragons across Dragon City seek him out and beg him to be their guru. He’s too nice to say no and would rather help than see younger dragons end up in the wrong hands.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 6.238303
+            },
+            {
+              "id": 180092,
+              "name": "Almaighty Dragon",
+              "description": "The Almaighty Dragon's name comes from 'alma', meaning soul, and 'almighty', meaning having complete power, which this God-like dragon certainly does! He can see all your dreams, but don't worry, he won't tell a soul.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 6.238303
+            },
+            {
+              "id": 180093,
+              "name": "Deadlock Plasma Dragon",
+              "description": "Warning: Plasma Colony outbreak! If you see a trail of tasty-looking flowers, don't touch them, and definitely don't consume them! Vampire dragons, however, find this hard to resist... One petal from the Deadlock Plasma Dragon leaves them paralyzed.",
+              "rarity": "rarity_3",
+              "rarity_name": "Rarity 3",
+              "rarity_type": "normal",
+              "diamonds": 3,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-3.png",
+              "probability": 6.238303
+            },
+            {
+              "id": 180094,
+              "name": "Colony Skill Skin",
+              "description": "By simply owning this Skin, your dragon will deal boosted damage for her Ruling Parasite skill & Dream attack and have 25% more life points! Please restart your game for this to take effect.",
+              "rarity": "rarity_ace_4",
+              "rarity_name": "Rarity Ace 4",
+              "rarity_type": "ace",
+              "diamonds": 4,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-4.png",
+              "probability": 31.191516
+            },
+            {
+              "id": 180095,
+              "name": "DragiFruit Dragon",
+              "description": "The DragiFruit Dragon's tribe is secretive, preferring to isolate themselves while hiding from the Gardener Dragon... They're famous for being beautiful, although other dragons find them a bit bland. But fighting skills matter more than conversation, anyways!",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 6.238303
+            },
+            {
+              "id": 180096,
+              "name": "Emperor Penguin Dragon",
+              "description": "With a sprinkle of Magic from the Magi Guild, even a Common Penguin Dragon can become something extraordinary! The Emperor Penguin Dragon protects its colony from predators like the Orca Dragon.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_50_100_100_500_500_10k",
+              "weight_vector": [
+                50,
+                100,
+                100,
+                500,
+                500,
+                10000
+              ],
+              "weight": 50,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 0.155958
+            },
+            {
+              "id": 180097,
+              "name": "Enchantress Dragon",
+              "description": "The Enchantress Dragon doesn't take too kind to city folk lost in her forest, her mind-controlling spells and deceiving looks can enslave souls forever, but it seems even she is intrigued by the Seratonic Dragon's quest for happiness.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 6.238303
+            },
+            {
+              "id": 180098,
+              "name": "Bubblegum Blades",
+              "description": "Sickly sweet blades to burst your enemy's bubble.",
+              "rarity": "rarity_ace_5",
+              "rarity_name": "Rarity Ace 5",
+              "rarity_type": "ace",
+              "diamonds": 5,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-5.png",
+              "probability": 31.191516
+            },
+            {
+              "id": 180099,
+              "name": "High Harpy Plasma Dragon",
+              "description": "Her howls, shrieks, and screams can deafen those in a 100-mile radius... The High Harpy Plasma Dragon is fast, very fast, and if a Vampire foe tries to harm her or her Plasma Colony, she'll bellow her parasitic breath onto their fang-toothed faces.",
+              "rarity": "rarity_5",
+              "rarity_name": "Rarity 5",
+              "rarity_type": "normal",
+              "diamonds": 5,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-5.png",
+              "probability": 6.238303
+            },
+            {
+              "id": 180100,
+              "name": "High Aurasphere Dragon",
+              "description": "As the New Year approaches, and towns like Snowglobia have rekindled the festive magic, it's time for the seldom-seen High Aurasphere Dragon to make her appearance and grant you your holiday wish. Look into her aura and count to 1... 2... 3!",
+              "rarity": "rarity_5",
+              "rarity_name": "Rarity 5",
+              "rarity_type": "normal",
+              "diamonds": 5,
+              "weight_id": "album18_w_10_2k_4k_10k_10k_10k",
+              "weight_vector": [
+                10,
+                2000,
+                4000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-5.png",
+              "probability": 0.031192
+            }
+          ],
+          "sticker_count": 10,
+          "pack_deeplink": [],
+          "rubber_banding": null
+        },
+        {
+          "id": 18011,
+          "name": "Twilight Heralds",
+          "lifetime": "permanent",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_15_set_k.png",
+          "asset_stickers": "album15_set_k",
+          "start_ts": 1799319600,
+          "end_ts": 1802948400,
+          "status": "upcoming",
+          "reward": [
+            {
+              "id": 2381,
+              "name": "Primal Titan Dragon",
+              "rarity": "M",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_2381_dragon_primaltitan_1@2x.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_2381_dragon_primaltitan_1@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_2381_dragon_primaltitan_0@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2381_dragon_primaltitan_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_2381_dragon_primaltitan_3@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 2381
+              },
+              "kind": "egg",
+              "amount": 1
+            },
+            {
+              "id": 3258,
+              "name": "Lucid Ally Orbs",
+              "rarity": "L",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3258_dragon_lucidally_3.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3258_dragon_lucidally_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3258_dragon_lucidally_3@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3258_dragon_lucidally_1@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 3258
+              },
+              "kind": "dragon_orbs",
+              "amount": 320
+            },
+            {
+              "kind": "rank_up_coin",
+              "rarity": "mythical",
+              "name": "Mythical Rank Up Coin",
+              "amount": 500,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/rank-up-coins/ic-rank-up-coin-mythical.png"
+            },
+            {
+              "kind": "chest",
+              "id": 10713,
+              "name": "Banquet Box",
+              "amount": 1,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_343_chest_tomato_xl@2x.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_343_chest_tomato_xl@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_343_chest_tomato_xl@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/343_chest_tomato_xl@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/343_chest_tomato_xl.png",
+                "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+              ],
+              "popup": {
+                "kind": "chest",
+                "id": 10713,
+                "type": "generic"
+              }
+            }
+          ],
+          "stickers": [
+            {
+              "id": 180101,
+              "name": "Timeless Dragon",
+              "description": "This dragon has been around for who knows how long. It is said that, whenever he starts to get old, he just turns around his magical hourglass and he goes back to the perfect age for dragons: 134 years old.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 7.98722
+            },
+            {
+              "id": 180102,
+              "name": "Timeless Dragon",
+              "description": "This dragon has been around for who knows how long. It is said that, whenever he starts to get old, he just turns around his magical hourglass and he goes back to the perfect age for dragons: 134 years old.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 7.98722
+            },
+            {
+              "id": 180103,
+              "name": "Timeless Dragon",
+              "description": "This dragon has been around for who knows how long. It is said that, whenever he starts to get old, he just turns around his magical hourglass and he goes back to the perfect age for dragons: 134 years old.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 7.98722
+            },
+            {
+              "id": 180104,
+              "name": "Shiny Adversary Skin",
+              "description": "By simply owning this Skin, your dragon's overall damage stat and life points will be boosted by 25%.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 7.98722
+            },
+            {
+              "id": 180105,
+              "name": "Hibiscus Hauberk",
+              "description": "A sacred suit of armor bursting with primordial energy.",
+              "rarity": "rarity_ace_4",
+              "rarity_name": "Rarity Ace 4",
+              "rarity_type": "ace",
+              "diamonds": 4,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-4.png",
+              "probability": 39.936102
+            },
+            {
+              "id": 180106,
+              "name": "Timetamer Dragon",
+              "description": "A regulator and mediator of time, the Timetamer Dragon believes in living in the moment and is happy to let 2025 do its thing. However, the present day is at risk... He needs to tame the flow of time before we end up in the past, or the future!",
+              "rarity": "rarity_5",
+              "rarity_name": "Rarity 5",
+              "rarity_type": "normal",
+              "diamonds": 5,
+              "weight_id": "album18_w_10_10_50_100_100_10k",
+              "weight_vector": [
+                10,
+                10,
+                50,
+                100,
+                100,
+                10000
+              ],
+              "weight": 10,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-5.png",
+              "probability": 0.039936
+            },
+            {
+              "id": 180107,
+              "name": "Timetamer Dragon",
+              "description": "A regulator and mediator of time, the Timetamer Dragon believes in living in the moment and is happy to let 2025 do its thing. However, the present day is at risk... He needs to tame the flow of time before we end up in the past, or the future!",
+              "rarity": "rarity_5",
+              "rarity_name": "Rarity 5",
+              "rarity_type": "normal",
+              "diamonds": 5,
+              "weight_id": "album18_w_10_2k_4k_10k_10k_10k",
+              "weight_vector": [
+                10,
+                2000,
+                4000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-5.png",
+              "probability": 0.039936
+            },
+            {
+              "id": 180108,
+              "name": "Timeturner Dragon",
+              "description": "The Timeturner Dragon is a fan of the past and he's got big plans for the New Year... When the clock strikes midnight he intends to use his time-turning powers to send the world back to the year 1025 when his species ruled the land.",
+              "rarity": "rarity_ace_5",
+              "rarity_name": "Rarity Ace 5",
+              "rarity_type": "ace",
+              "diamonds": 5,
+              "weight_id": "album18_w_7k_7k_7k_7k_7k_10k",
+              "weight_vector": [
+                7000,
+                7000,
+                7000,
+                7000,
+                7000,
+                10000
+              ],
+              "weight": 7000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-5.png",
+              "probability": 27.955272
+            },
+            {
+              "id": 180109,
+              "name": "Time Dragon",
+              "description": "It's 'time' to finally meet this little one; the Time Dragon! You may find her casually zipping through timelines and defeating the forces of evil (you'd be surprised!) but when she's got a few moments to spare, she prefers to just chill out with her Dragon Master!",
+              "rarity": "rarity_5",
+              "rarity_name": "Rarity 5",
+              "rarity_type": "normal",
+              "diamonds": 5,
+              "weight_id": "album18_w_10_50_100_100_500_10k",
+              "weight_vector": [
+                10,
+                50,
+                100,
+                100,
+                500,
+                10000
+              ],
+              "weight": 10,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-5.png",
+              "probability": 0.039936
+            },
+            {
+              "id": 180110,
+              "name": "High Destiny Dragon",
+              "description": "Each of this dragon's six strong arms connects to a different timeline, and from those timelines branch thousands more. With this power, the High Destiny Dragon can travel to and witness any moment, past or future. Those who see her appear are stunned silent by her beauty.",
+              "rarity": "rarity_5",
+              "rarity_name": "Rarity 5",
+              "rarity_type": "normal",
+              "diamonds": 5,
+              "weight_id": "album18_w_10_2k_4k_10k_10k_10k",
+              "weight_vector": [
+                10,
+                2000,
+                4000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-5.png",
+              "probability": 0.039936
+            }
+          ],
+          "sticker_count": 10,
+          "pack_deeplink": [],
+          "rubber_banding": null
+        },
+        {
+          "id": 18012,
+          "name": "Cleanse arrival ",
+          "lifetime": "permanent",
+          "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/sticker_album_sets/HD/album_15_set_l.png",
+          "asset_stickers": "album15_set_l",
+          "start_ts": 1799319600,
+          "end_ts": 1802948400,
+          "status": "upcoming",
+          "reward": [
+            {
+              "id": 3520,
+              "name": "High Aegis Brontide Orbs",
+              "rarity": "H",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3520_dragon_highaegisbrontide_3.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3520_dragon_highaegisbrontide_3.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3520_dragon_highaegisbrontide_3@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3520_dragon_highaegisbrontide_1@2x.png"
+              ],
+              "popup": {
+                "kind": "dragon",
+                "id": 3520
+              },
+              "kind": "dragon_orbs",
+              "amount": 120
+            },
+            {
+              "kind": "rank_up_coin",
+              "rarity": "heroic",
+              "name": "Heroic Rank Up Coin",
+              "amount": 500,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/rank-up-coins/ic-rank-up-coin-heroic.png"
+            },
+            {
+              "kind": "perk",
+              "id": 8,
+              "name": "Advanced Damage Perk",
+              "amount": 3,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk.png",
+              "frame_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/perks_resources/HD/ic-combat-perk-frame-standard.png",
+              "perk_type": "combat",
+              "rarity_level": 3
+            },
+            {
+              "kind": "chest",
+              "id": 10713,
+              "name": "Banquet Box",
+              "amount": 1,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_343_chest_tomato_xl@2x.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_343_chest_tomato_xl@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_343_chest_tomato_xl@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/343_chest_tomato_xl@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/343_chest_tomato_xl.png",
+                "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+              ],
+              "popup": {
+                "kind": "chest",
+                "id": 10713,
+                "type": "generic"
+              }
+            }
+          ],
+          "stickers": [
+            {
+              "id": 180111,
+              "name": "High Aegis Brontide Dragon",
+              "description": "Born inside the first thunderstorm of the Dragon Realm, the High Aegis Brontide answers every curse with a roar. Poison, doom and madness are torn from its body in a single breath, and the guard it raises holds the line for everyone behind it.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 4.997501
+            },
+            {
+              "id": 180112,
+              "name": "Aegis Radiance Dragon",
+              "description": "Where Aegis Radiance walks, shadows lose their grip. Its mirrored scales scatter every hex back into the light, leaving it untouched and ready for the next strike.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 4.997501
+            },
+            {
+              "id": 180113,
+              "name": "Aegis Cleansing Flame Dragon",
+              "description": "Aegis Cleansing Flame burns only what is rotten. Its pale fire sweeps across the battlefield, melting curses and fevers alike, and even as it falls the flames leap to its allies and wash them clean.",
+              "rarity": "rarity_4",
+              "rarity_name": "Rarity 4",
+              "rarity_type": "normal",
+              "diamonds": 4,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-4.png",
+              "probability": 4.997501
+            },
+            {
+              "id": 180114,
+              "name": "Gilded Aegis Skill Skin",
+              "description": "By simply owning this Skin, your dragon's Aegis Surge skill is improved.",
+              "rarity": "rarity_ace_4",
+              "rarity_name": "Rarity Ace 4",
+              "rarity_type": "ace",
+              "diamonds": 4,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-4.png",
+              "probability": 24.987506
+            },
+            {
+              "id": 180115,
+              "name": "Obsidian Storm Skill Skin",
+              "description": "Increases High Aegis Brontide's Health and Attack by 25%.",
+              "rarity": "rarity_5",
+              "rarity_name": "Rarity 5",
+              "rarity_type": "normal",
+              "diamonds": 5,
+              "weight_id": "album18_w_10_2k_4k_10k_10k_10k",
+              "weight_vector": [
+                10,
+                2000,
+                4000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-5.png",
+              "probability": 0.024988
+            },
+            {
+              "id": 180116,
+              "name": "Dawnlit Bulwark Skill Skin",
+              "description": "By simply owning this Skin, your dragon's overall damage stat and life points will be boosted by 25%.",
+              "rarity": "rarity_5",
+              "rarity_name": "Rarity 5",
+              "rarity_type": "normal",
+              "diamonds": 5,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-5.png",
+              "probability": 4.997501
+            },
+            {
+              "id": 180117,
+              "name": "Prism Warden Skill Skin",
+              "description": "By simply owning this Skin, your dragon's Mirror Aegis skill is improved.",
+              "rarity": "rarity_5",
+              "rarity_name": "Rarity 5",
+              "rarity_type": "normal",
+              "diamonds": 5,
+              "weight_id": "album18_w_10_10_50_100_100_10k",
+              "weight_vector": [
+                10,
+                10,
+                50,
+                100,
+                100,
+                10000
+              ],
+              "weight": 10,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-5.png",
+              "probability": 0.024988
+            },
+            {
+              "id": 180118,
+              "name": "Aegis Cleansing Flame Dragon",
+              "description": "Aegis Cleansing Flame burns only what is rotten. Its pale fire sweeps across the battlefield, melting curses and fevers alike, and even as it falls the flames leap to its allies and wash them clean.",
+              "rarity": "rarity_5",
+              "rarity_name": "Rarity 5",
+              "rarity_type": "normal",
+              "diamonds": 5,
+              "weight_id": "album18_w_2k_4k_10k_10k_10k_10k",
+              "weight_vector": [
+                2000,
+                4000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 2000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-not-owned-rarity-5.png",
+              "probability": 4.997501
+            },
+            {
+              "id": 180119,
+              "name": "Ember Vigil Skill Skin",
+              "description": "By simply owning this Skin, your dragon's overall damage stat and life points will be boosted by 25%.",
+              "rarity": "rarity_ace_5",
+              "rarity_name": "Rarity Ace 5",
+              "rarity_type": "ace",
+              "diamonds": 5,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-5.png",
+              "probability": 24.987506
+            },
+            {
+              "id": 180120,
+              "name": "Frostfire Chalice Skill Skin",
+              "description": "By simply owning this Skin, your dragon's Purifying Blaze skill is improved.",
+              "rarity": "rarity_ace_5",
+              "rarity_name": "Rarity Ace 5",
+              "rarity_type": "ace",
+              "diamonds": 5,
+              "weight_id": "album18_w_10k_10k_10k_10k_10k_10k",
+              "weight_vector": [
+                10000,
+                10000,
+                10000,
+                10000,
+                10000,
+                10000
+              ],
+              "weight": 10000,
+              "closed_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/sticker-ace-not-owned-rarity-5.png",
+              "probability": 24.987506
+            }
+          ],
+          "sticker_count": 10,
+          "pack_deeplink": [],
+          "rubber_banding": null
+        }
+      ],
+      "temporary_sets": [],
+      "shop": [
+        {
+          "id": 1801,
+          "cost": [
+            {
+              "kind": "resource",
+              "type": "album_dust",
+              "key": "album_dust",
+              "name": "Sticker Diamond",
+              "amount": 50,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/ic-album-dust-massive_c.png"
+            }
+          ],
+          "reward": [
+            {
+              "kind": "chest",
+              "id": 11737,
+              "name": "Small Gumball Chest",
+              "amount": 1,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_duplicate_machine_s@2x.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_duplicate_machine_s@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_duplicate_machine_s@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/duplicate_machine_s@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/duplicate_machine_s.png",
+                "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+              ],
+              "popup": {
+                "kind": "chest",
+                "id": 11737,
+                "type": "generic"
+              }
+            }
+          ],
+          "purchase_limit": 0,
+          "cooldown": "12h"
+        },
+        {
+          "id": 1802,
+          "cost": [
+            {
+              "kind": "resource",
+              "type": "album_dust",
+              "key": "album_dust",
+              "name": "Sticker Diamond",
+              "amount": 100,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/ic-album-dust-massive_c.png"
+            }
+          ],
+          "reward": [
+            {
+              "kind": "chest",
+              "id": 9765,
+              "name": "Medium Gumball Chest",
+              "amount": 1,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_duplicate_machine_m@2x.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_duplicate_machine_m@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_duplicate_machine_m@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/duplicate_machine_m@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/duplicate_machine_m.png",
+                "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+              ],
+              "popup": {
+                "kind": "chest",
+                "id": 9765,
+                "type": "generic"
+              }
+            }
+          ],
+          "purchase_limit": 0,
+          "cooldown": "12h"
+        },
+        {
+          "id": 1803,
+          "cost": [
+            {
+              "kind": "resource",
+              "type": "album_dust",
+              "key": "album_dust",
+              "name": "Sticker Diamond",
+              "amount": 300,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/ic-album-dust-massive_c.png"
+            }
+          ],
+          "reward": [
+            {
+              "kind": "chest",
+              "id": 19670,
+              "name": "Large Gumball Chest",
+              "amount": 1,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_duplicate_machine_l@2x.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_duplicate_machine_l@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_duplicate_machine_l@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/duplicate_machine_l@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/duplicate_machine_l.png",
+                "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+              ],
+              "popup": {
+                "kind": "chest",
+                "id": 19670,
+                "type": "generic"
+              }
+            }
+          ],
+          "purchase_limit": 0,
+          "cooldown": "12h"
+        },
+        {
+          "id": 1804,
+          "cost": [
+            {
+              "kind": "resource",
+              "type": "album_ace_dust",
+              "key": "album_ace_dust",
+              "name": "Ace Sticker Diamond",
+              "amount": 30,
+              "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/ic-album-dust-massive_c.png"
+            }
+          ],
+          "reward": [
+            {
+              "kind": "chest",
+              "id": 7634,
+              "name": "Shiny Gumball Chest",
+              "amount": 1,
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_duplicate_machine_ace@2x.png",
+              "image_candidates": [
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_duplicate_machine_ace@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_duplicate_machine_ace@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/duplicate_machine_ace@2x.png",
+                "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/duplicate_machine_ace.png",
+                "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+              ],
+              "popup": {
+                "kind": "chest",
+                "id": 7634,
+                "type": "generic"
+              }
+            }
+          ],
+          "purchase_limit": 0,
+          "cooldown": "12h"
+        }
+      ],
+      "rubber_banding": 1801
     }
   ],
   "packs": [
@@ -7039,7 +10441,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -7258,7 +10660,7 @@
               },
               {
                 "id": 170118,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_5",
                 "rarity_name": "Rarity 5",
@@ -9131,7 +12533,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -9341,7 +12743,7 @@
           },
           {
             "id": 170118,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_5",
             "rarity_name": "Rarity 5",
@@ -12225,7 +15627,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -12444,7 +15846,7 @@
               },
               {
                 "id": 170118,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_5",
                 "rarity_name": "Rarity 5",
@@ -14317,7 +17719,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -14527,7 +17929,7 @@
           },
           {
             "id": 170118,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_5",
             "rarity_name": "Rarity 5",
@@ -14910,7 +18312,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -15250,7 +18652,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -17159,7 +20561,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -17378,7 +20780,7 @@
               },
               {
                 "id": 170118,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_5",
                 "rarity_name": "Rarity 5",
@@ -19251,7 +22653,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -19461,7 +22863,7 @@
           },
           {
             "id": 170118,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_5",
             "rarity_name": "Rarity 5",
@@ -19719,7 +23121,7 @@
               },
               {
                 "id": 170118,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_5",
                 "rarity_name": "Rarity 5",
@@ -19933,7 +23335,7 @@
           },
           {
             "id": 170118,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_5",
             "rarity_name": "Rarity 5",
@@ -21842,7 +25244,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -22061,7 +25463,7 @@
               },
               {
                 "id": 170118,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_5",
                 "rarity_name": "Rarity 5",
@@ -23934,7 +27336,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -24144,7 +27546,7 @@
           },
           {
             "id": 170118,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_5",
             "rarity_name": "Rarity 5",
@@ -26275,7 +29677,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -26494,7 +29896,7 @@
               },
               {
                 "id": 170118,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_5",
                 "rarity_name": "Rarity 5",
@@ -28367,7 +31769,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -28577,7 +31979,7 @@
           },
           {
             "id": 170118,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_5",
             "rarity_name": "Rarity 5",
@@ -30750,7 +34152,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -32623,7 +36025,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -34754,7 +38156,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -34973,7 +38375,7 @@
               },
               {
                 "id": 170118,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_5",
                 "rarity_name": "Rarity 5",
@@ -36846,7 +40248,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -37056,7 +40458,7 @@
           },
           {
             "id": 170118,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_5",
             "rarity_name": "Rarity 5",
@@ -39187,7 +42589,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -39406,7 +42808,7 @@
               },
               {
                 "id": 170118,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_5",
                 "rarity_name": "Rarity 5",
@@ -41279,7 +44681,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -41489,7 +44891,7 @@
           },
           {
             "id": 170118,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_5",
             "rarity_name": "Rarity 5",
@@ -43620,7 +47022,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -43839,7 +47241,7 @@
               },
               {
                 "id": 170118,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_5",
                 "rarity_name": "Rarity 5",
@@ -45712,7 +49114,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -45922,7 +49324,7 @@
           },
           {
             "id": 170118,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_5",
             "rarity_name": "Rarity 5",
@@ -48807,7 +52209,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -49026,7 +52428,7 @@
               },
               {
                 "id": 170118,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_5",
                 "rarity_name": "Rarity 5",
@@ -50899,7 +54301,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -51109,7 +54511,7 @@
           },
           {
             "id": 170118,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_5",
             "rarity_name": "Rarity 5",
@@ -53994,7 +57396,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -54213,7 +57615,7 @@
               },
               {
                 "id": 170118,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_5",
                 "rarity_name": "Rarity 5",
@@ -56086,7 +59488,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -56296,7 +59698,7 @@
           },
           {
             "id": 170118,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_5",
             "rarity_name": "Rarity 5",
@@ -59274,7 +62676,7 @@
               },
               {
                 "id": 170113,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_4",
                 "rarity_name": "Rarity 4",
@@ -59493,7 +62895,7 @@
               },
               {
                 "id": 170118,
-                "name": "Hypno Doom Scroll",
+                "name": "Hypno Doomscroll",
                 "amount": 1,
                 "rarity": "rarity_5",
                 "rarity_name": "Rarity 5",
@@ -61366,7 +64768,7 @@
           },
           {
             "id": 170113,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_4",
             "rarity_name": "Rarity 4",
@@ -61576,7 +64978,7 @@
           },
           {
             "id": 170118,
-            "name": "Hypno Doom Scroll",
+            "name": "Hypno Doomscroll",
             "amount": 1,
             "rarity": "rarity_5",
             "rarity_name": "Rarity 5",

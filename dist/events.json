@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T11:44:05.974618Z",
+  "generated_at": "2026-12-15T18:14:30.012855Z",
   "source_file": "game_config.json",
-  "event_count": 94,
+  "event_count": 96,
   "events": [
     {
       "key": "event_island:1",
@@ -4000,7 +4000,7 @@
       "featured_dragon_count": 6,
       "event_season": "Hollow Winter",
       "building_id": 12153,
-      "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_10033_arctic_island_b@2x.png",
+      "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/decorations/ui_12153_deco_calendar2027@2x.png",
       "asset_zip": "/mobile/ui/maze_islands/mi_dragonmysteries.zip"
     },
     {
@@ -4290,6 +4290,155 @@
       "building_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/items/buildings/0837_heroic_island_generic.png",
       "featured_dragon_id": 3209,
       "asset_zip": "/mobile/ui/heroicraces_islands/mr_111_mythical_pterasoul.zip"
+    },
+    {
+      "key": "fog_island:326",
+      "id": 326,
+      "type": "fog_island",
+      "variant": "fog_island",
+      "type_label": "Fog Island",
+      "title": "Arctic Fog Island",
+      "subtitle": "",
+      "start_ts": 1798455600,
+      "end_ts": 1798801200,
+      "start_iso": "2026-12-28T11:00:00Z",
+      "end_iso": "2027-01-01T11:00:00Z",
+      "guide": "/p/fog-island-guide.html?id=326",
+      "schedule_source": "game_config",
+      "source_section": "fog_island",
+      "featured_dragons": [
+        {
+          "id": 2774,
+          "name": "Ballista Dragon",
+          "rarity": "L",
+          "img_name": "2774_dragon_ballista",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2774_dragon_ballista_3.png"
+        },
+        {
+          "id": 2141,
+          "name": "Multidimensional Dragon",
+          "rarity": "L",
+          "img_name": "2141_dragon_multidimensional",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2141_dragon_multidimensional_3.png"
+        },
+        {
+          "id": 2656,
+          "name": "Projectile Dragon",
+          "rarity": "V",
+          "img_name": "2656_dragon_projectile",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2656_dragon_projectile_3.png"
+        },
+        {
+          "id": 1143,
+          "name": "Wurm Dragon",
+          "rarity": "R",
+          "img_name": "1143_dragon_wurm_b",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1143_dragon_wurm_b_3.png"
+        },
+        {
+          "id": 1110,
+          "name": "Great White Dragon",
+          "rarity": "C",
+          "img_name": "1110_dragon_great_white_b",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1110_dragon_great_white_b_3.png"
+        }
+      ],
+      "featured_dragon_count": 5,
+      "building_id": 912,
+      "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_0904_lighthouse_island@2x.png",
+      "asset_zip": "/mobile/ui/fog_islands/fi_arctic.zip"
+    },
+    {
+      "key": "maze_island:331",
+      "id": 331,
+      "type": "maze_island",
+      "variant": "maze_island",
+      "type_label": "Maze Island",
+      "title": "New Years Hatching Maze Island 2027",
+      "subtitle": "",
+      "start_ts": 1798801200,
+      "end_ts": 1799319600,
+      "start_iso": "2027-01-01T11:00:00Z",
+      "end_iso": "2027-01-07T11:00:00Z",
+      "guide": "/p/maze-island-guide.html?id=331",
+      "schedule_source": "game_config",
+      "source_section": "maze_island",
+      "featured_dragons": [
+        {
+          "id": 2123,
+          "name": "Book Dragon",
+          "rarity": "L",
+          "img_name": "2123_dragon_book",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2123_dragon_book_3.png"
+        },
+        {
+          "id": 2209,
+          "name": "Impure Dragon",
+          "rarity": "L",
+          "img_name": "2209_dragon_impure",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2209_dragon_impure_3.png"
+        },
+        {
+          "id": 2121,
+          "name": "Init Dragon",
+          "rarity": "L",
+          "img_name": "2121_dragon_init",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2121_dragon_init_3.png"
+        },
+        {
+          "id": 2115,
+          "name": "Paper Fold Dragon",
+          "rarity": "E",
+          "img_name": "2115_dragon_paperscut",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2115_dragon_paperscut_3.png"
+        },
+        {
+          "id": 2178,
+          "name": "Winter Star Dragon",
+          "rarity": "E",
+          "img_name": "2178_dragon_winterstar",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2178_dragon_winterstar_3.png"
+        },
+        {
+          "id": 2157,
+          "name": "Chariot Dragon",
+          "rarity": "E",
+          "img_name": "2157_dragon_chariot",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2157_dragon_chariot_3.png"
+        },
+        {
+          "id": 1725,
+          "name": "Archer Dragon",
+          "rarity": "V",
+          "img_name": "1725_dragon_archer",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1725_dragon_archer_3.png"
+        },
+        {
+          "id": 1289,
+          "name": "Joseon Dragon",
+          "rarity": "V",
+          "img_name": "1289_dragon_imugi",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1289_dragon_imugi_3.png"
+        },
+        {
+          "id": 1154,
+          "name": "Predator Dragon",
+          "rarity": "R",
+          "img_name": "1154_dragon_carnivore_b",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1154_dragon_carnivore_b_3.png"
+        },
+        {
+          "id": 1156,
+          "name": "Hades Dragon",
+          "rarity": "R",
+          "img_name": "1156_dragon_hades_b",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1156_dragon_hades_b_3.png"
+        }
+      ],
+      "featured_dragon_count": 10,
+      "building_id": 10217,
+      "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_10217_christmas2020_island@2x.png",
+      "asset_zip": "/mobile/ui/maze_islands/mi_dragonmysteries.zip"
     },
     {
       "key": "grid_island:321",

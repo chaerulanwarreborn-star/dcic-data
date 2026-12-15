@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T11:44:38Z",
+  "generated_at": "2026-12-15T18:14:55Z",
   "count": 2613,
   "detail_shards": 32,
   "collections": [
@@ -40711,7 +40711,7 @@
     {
       "id": 2463,
       "time_pool_id": 2463,
-      "status": "current",
+      "status": "past",
       "start_ts": 1796986800,
       "end_ts": 1797073200,
       "start_iso": "2026-12-11T11:00:00Z",
@@ -40727,7 +40727,7 @@
     {
       "id": 2464,
       "time_pool_id": 2464,
-      "status": "upcoming",
+      "status": "past",
       "start_ts": 1797073200,
       "end_ts": 1797159600,
       "start_iso": "2026-12-12T11:00:00Z",
@@ -40743,7 +40743,7 @@
     {
       "id": 2465,
       "time_pool_id": 2465,
-      "status": "upcoming",
+      "status": "past",
       "start_ts": 1797159600,
       "end_ts": 1797246000,
       "start_iso": "2026-12-13T11:00:00Z",
@@ -40759,7 +40759,7 @@
     {
       "id": 2466,
       "time_pool_id": 2466,
-      "status": "upcoming",
+      "status": "past",
       "start_ts": 1797246000,
       "end_ts": 1797332400,
       "start_iso": "2026-12-14T11:00:00Z",
@@ -40775,7 +40775,7 @@
     {
       "id": 2467,
       "time_pool_id": 2467,
-      "status": "upcoming",
+      "status": "current",
       "start_ts": 1797332400,
       "end_ts": 1797418800,
       "start_iso": "2026-12-15T11:00:00Z",

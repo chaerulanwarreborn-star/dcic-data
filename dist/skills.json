@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T11:44:47Z",
+  "generated_at": "2026-12-15T18:15:02Z",
   "schema_version": 3,
-  "count": 653,
+  "count": 654,
   "linked_count": 342,
-  "attack_count": 1835,
-  "skilled_attack_count": 759,
+  "attack_count": 1836,
+  "skilled_attack_count": 760,
   "passive_count": 220,
-  "effect_count": 833,
+  "effect_count": 835,
   "world_count": 8,
   "status_icons": [
     "asset:skills-icon/effects/ic-status-silence.png",
@@ -208,7 +208,7 @@
       },
       {
         "key": "aegis",
-        "asset": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/generic_sprites/dc-ui-family-insignia_hypno/HD/dc-ui-family-insignia_hypno.png",
+        "asset": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/generic_sprites/dc-ui-family-insignia_aegis/HD/dc-ui-family-insignia_aegis.png",
         "label": "Aegis Family"
       },
       {
@@ -29679,7 +29679,7 @@
       ]
     ],
     "3515": [
-      "Hypno Doom Scroll",
+      "Hypno Doomscroll",
       "M",
       "3515_dragon_hypnodoomscroll",
       [
@@ -29871,7 +29871,7 @@
       [
         "vip"
       ],
-      0,
+      2255,
       [
         "i",
         "ti",
@@ -29881,17 +29881,28 @@
     ],
     "3526": [
       "Snowmelt Phoenix",
-      "H",
-      "3518_dragon_highdrakefrost",
-      [
-        "vip"
-      ],
+      "L",
+      "3526_dragon_snowmeltphoenix",
+      [],
       0,
       [
+        "d",
         "i",
-        "ti",
-        "wd",
-        "w"
+        "so",
+        "f"
+      ]
+    ],
+    "3528": [
+      "High Flamewarden",
+      "H",
+      "3528_dragon_flamewarden",
+      [],
+      0,
+      [
+        "l",
+        "el",
+        "e",
+        "f"
       ]
     ]
   },
@@ -32805,6 +32816,11 @@
       "Hypno Whisperer Surge Skin",
       3512,
       "3512_dragon_hypnowhisperer"
+    ],
+    "3461": [
+      "Glacial Sentinel Skin",
+      3518,
+      "3518_dragon_highdrakefrost_skin1"
     ]
   },
   "titan_index": {
@@ -40199,12 +40215,12 @@
       "skins": [
         [
           3049,
-          "b",
+          "t",
           3141
         ],
         [
           3049,
-          "t",
+          "b",
           3141
         ]
       ],
@@ -40352,12 +40368,12 @@
       "skins": [
         [
           3048,
-          "b",
+          "t",
           3191
         ],
         [
           3048,
-          "t",
+          "b",
           3191
         ]
       ],
@@ -40713,12 +40729,12 @@
       "skins": [
         [
           3109,
-          "b",
+          "t",
           334
         ],
         [
           3109,
-          "t",
+          "b",
           334
         ]
       ],
@@ -41094,12 +41110,12 @@
       "skins": [
         [
           3058,
-          "b",
+          "t",
           3661
         ],
         [
           3058,
-          "t",
+          "b",
           3661
         ]
       ],
@@ -41607,13 +41623,13 @@
       "skins": [
         [
           3066,
-          "b",
-          5321
+          "t",
+          5361
         ],
         [
           3066,
-          "t",
-          5361
+          "b",
+          5321
         ]
       ],
       "titan_count": 0,
@@ -45160,22 +45176,22 @@
       "skins": [
         [
           3104,
-          "b",
+          "t",
           749
         ],
         [
           3104,
-          "t",
+          "b",
           749
         ],
         [
           3112,
-          "b",
+          "t",
           771
         ],
         [
           3112,
-          "t",
+          "b",
           771
         ]
       ],
@@ -45499,12 +45515,12 @@
       "skins": [
         [
           3090,
-          "b",
+          "t",
           6871
         ],
         [
           3090,
-          "t",
+          "b",
           6871
         ]
       ],
@@ -45669,12 +45685,12 @@
       "skins": [
         [
           3091,
-          "b",
+          "t",
           6941
         ],
         [
           3091,
-          "t",
+          "b",
           6941
         ]
       ],
@@ -45763,12 +45779,12 @@
       "skins": [
         [
           3096,
-          "b",
+          "t",
           7101
         ],
         [
           3096,
-          "t",
+          "b",
           7101
         ]
       ],
@@ -45840,12 +45856,12 @@
       "skins": [
         [
           3097,
-          "b",
+          "t",
           7111
         ],
         [
           3097,
-          "t",
+          "b",
           7111
         ]
       ],
@@ -45928,12 +45944,12 @@
       "skins": [
         [
           3088,
-          "b",
+          "t",
           6801
         ],
         [
           3088,
-          "t",
+          "b",
           6801
         ]
       ],
@@ -46089,12 +46105,12 @@
       "skins": [
         [
           3099,
-          "b",
+          "t",
           7281
         ],
         [
           3099,
-          "t",
+          "b",
           7281
         ]
       ],
@@ -46166,12 +46182,12 @@
       "skins": [
         [
           3099,
-          "b",
+          "t",
           7291
         ],
         [
           3099,
-          "t",
+          "b",
           7291
         ]
       ],
@@ -46588,12 +46604,12 @@
       "skins": [
         [
           3115,
-          "b",
+          "t",
           794
         ],
         [
           3115,
-          "t",
+          "b",
           794
         ]
       ],
@@ -46839,12 +46855,12 @@
       "skins": [
         [
           3116,
-          "b",
+          "t",
           804
         ],
         [
           3116,
-          "t",
+          "b",
           804
         ]
       ],
@@ -47095,12 +47111,12 @@
       "skins": [
         [
           3118,
-          "b",
+          "t",
           824
         ],
         [
           3118,
-          "t",
+          "b",
           824
         ]
       ],
@@ -47668,12 +47684,12 @@
       "skins": [
         [
           3220,
-          "b",
+          "t",
           846
         ],
         [
           3220,
-          "t",
+          "b",
           846
         ]
       ],
@@ -47956,12 +47972,12 @@
       "skins": [
         [
           3222,
-          "b",
+          "t",
           869
         ],
         [
           3222,
-          "t",
+          "b",
           869
         ]
       ],
@@ -48133,12 +48149,12 @@
       "skins": [
         [
           3223,
-          "b",
+          "t",
           879
         ],
         [
           3223,
-          "t",
+          "b",
           879
         ]
       ],
@@ -48209,12 +48225,12 @@
       "skins": [
         [
           3224,
-          "b",
+          "t",
           880
         ],
         [
           3224,
-          "t",
+          "b",
           880
         ]
       ],
@@ -48448,12 +48464,12 @@
       "skins": [
         [
           3111,
-          "b",
+          "t",
           861
         ],
         [
           3111,
-          "t",
+          "b",
           861
         ]
       ],
@@ -49051,12 +49067,12 @@
       "skins": [
         [
           3230,
-          "b",
+          "t",
           4281
         ],
         [
           3230,
-          "t",
+          "b",
           4281
         ]
       ],
@@ -49143,12 +49159,12 @@
       "skins": [
         [
           3227,
-          "b",
+          "t",
           910
         ],
         [
           3227,
-          "t",
+          "b",
           910
         ]
       ],
@@ -49357,12 +49373,12 @@
       "skins": [
         [
           3228,
-          "b",
+          "t",
           913
         ],
         [
           3228,
-          "t",
+          "b",
           913
         ]
       ],
@@ -49753,12 +49769,12 @@
       "skins": [
         [
           3056,
-          "b",
+          "t",
           2711
         ],
         [
           3056,
-          "t",
+          "b",
           2711
         ]
       ],
@@ -49829,12 +49845,12 @@
       "skins": [
         [
           3063,
-          "b",
+          "t",
           5061
         ],
         [
           3063,
-          "t",
+          "b",
           5061
         ]
       ],
@@ -49987,12 +50003,12 @@
       "skins": [
         [
           3062,
-          "b",
+          "t",
           5051
         ],
         [
           3062,
-          "t",
+          "b",
           5051
         ]
       ],
@@ -50140,12 +50156,12 @@
       "skins": [
         [
           3070,
-          "b",
+          "t",
           5991
         ],
         [
           3070,
-          "t",
+          "b",
           5991
         ],
         [
@@ -50461,12 +50477,12 @@
       "skins": [
         [
           3074,
-          "b",
+          "t",
           6251
         ],
         [
           3074,
-          "t",
+          "b",
           6251
         ]
       ],
@@ -50536,12 +50552,12 @@
       "skins": [
         [
           3075,
-          "b",
+          "t",
           2831
         ],
         [
           3075,
-          "t",
+          "b",
           2831
         ]
       ],
@@ -50767,12 +50783,12 @@
       "skins": [
         [
           3084,
-          "b",
+          "t",
           6591
         ],
         [
           3084,
-          "t",
+          "b",
           6591
         ]
       ],
@@ -50842,12 +50858,12 @@
       "skins": [
         [
           3085,
-          "b",
+          "t",
           6631
         ],
         [
           3085,
-          "t",
+          "b",
           6631
         ]
       ],
@@ -50917,12 +50933,12 @@
       "skins": [
         [
           3078,
-          "b",
+          "t",
           6351
         ],
         [
           3078,
-          "t",
+          "b",
           6351
         ]
       ],
@@ -50992,12 +51008,12 @@
       "skins": [
         [
           3079,
-          "b",
+          "t",
           6371
         ],
         [
           3079,
-          "t",
+          "b",
           6371
         ]
       ],
@@ -51065,12 +51081,12 @@
       "skins": [
         [
           3080,
-          "b",
+          "t",
           6411
         ],
         [
           3080,
-          "t",
+          "b",
           6411
         ]
       ],
@@ -51153,12 +51169,12 @@
       "skins": [
         [
           3081,
-          "b",
+          "t",
           6421
         ],
         [
           3081,
-          "t",
+          "b",
           6421
         ]
       ],
@@ -51313,12 +51329,12 @@
       "skins": [
         [
           3087,
-          "b",
+          "t",
           6741
         ],
         [
           3087,
-          "t",
+          "b",
           6741
         ]
       ],
@@ -51388,12 +51404,12 @@
       "skins": [
         [
           3093,
-          "b",
+          "t",
           6981
         ],
         [
           3093,
-          "t",
+          "b",
           6981
         ]
       ],
@@ -51562,12 +51578,12 @@
       "skins": [
         [
           3094,
-          "b",
+          "t",
           7091
         ],
         [
           3094,
-          "t",
+          "b",
           7091
         ]
       ],
@@ -51654,12 +51670,12 @@
       "skins": [
         [
           3094,
-          "b",
+          "t",
           7051
         ],
         [
           3094,
-          "t",
+          "b",
           7051
         ]
       ],
@@ -51729,12 +51745,12 @@
       "skins": [
         [
           3108,
-          "b",
+          "t",
           7611
         ],
         [
           3108,
-          "t",
+          "b",
           7611
         ]
       ],
@@ -51821,12 +51837,12 @@
       "skins": [
         [
           3107,
-          "b",
+          "t",
           7601
         ],
         [
           3107,
-          "t",
+          "b",
           7601
         ]
       ],
@@ -51914,12 +51930,12 @@
       "skins": [
         [
           3100,
-          "b",
+          "t",
           7311
         ],
         [
           3100,
-          "t",
+          "b",
           7311
         ]
       ],
@@ -51989,12 +52005,12 @@
       "skins": [
         [
           3100,
-          "b",
+          "t",
           7321
         ],
         [
           3100,
-          "t",
+          "b",
           7321
         ]
       ],
@@ -52062,12 +52078,12 @@
       "skins": [
         [
           3098,
-          "b",
+          "t",
           7161
         ],
         [
           3098,
-          "t",
+          "b",
           7161
         ]
       ],
@@ -52137,12 +52153,12 @@
       "skins": [
         [
           3103,
-          "b",
+          "t",
           7451
         ],
         [
           3103,
-          "t",
+          "b",
           7451
         ]
       ],
@@ -52398,7 +52414,7 @@
       "skins": [
         [
           3237,
-          "b",
+          "t",
           9491
         ]
       ],
@@ -54547,12 +54563,12 @@
       "skins": [
         [
           3253,
-          "b",
+          "t",
           1018
         ],
         [
           3253,
-          "t",
+          "b",
           1018
         ]
       ],
@@ -55288,12 +55304,12 @@
       "skins": [
         [
           3260,
-          "b",
+          "t",
           1043
         ],
         [
           3260,
-          "t",
+          "b",
           1043
         ]
       ],
@@ -56077,12 +56093,12 @@
       "skins": [
         [
           3265,
-          "b",
+          "t",
           1076
         ],
         [
           3265,
-          "t",
+          "b",
           1076
         ]
       ],
@@ -56150,12 +56166,12 @@
       "skins": [
         [
           3265,
-          "b",
+          "t",
           1078
         ],
         [
           3265,
-          "t",
+          "b",
           1078
         ]
       ],
@@ -57249,12 +57265,12 @@
       "skins": [
         [
           3276,
-          "b",
+          "t",
           1102
         ],
         [
           3276,
-          "t",
+          "b",
           1102
         ]
       ],
@@ -57345,12 +57361,12 @@
       "skins": [
         [
           3278,
-          "b",
+          "t",
           1065
         ],
         [
           3278,
-          "t",
+          "b",
           1065
         ]
       ],
@@ -57435,12 +57451,12 @@
       "skins": [
         [
           3276,
-          "b",
+          "t",
           1101
         ],
         [
           3276,
-          "t",
+          "b",
           1101
         ]
       ],
@@ -58084,12 +58100,12 @@
       "skins": [
         [
           3341,
-          "b",
+          "t",
           9901
         ],
         [
           3341,
-          "t",
+          "b",
           9901
         ]
       ],
@@ -58767,22 +58783,22 @@
         ],
         [
           3385,
-          "b",
+          "t",
           1264
         ],
         [
           3385,
-          "t",
+          "b",
           1264
         ],
         [
           3402,
-          "b",
+          "t",
           1250
         ],
         [
           3402,
-          "t",
+          "b",
           1250
         ]
       ],
@@ -59028,12 +59044,12 @@
       "skins": [
         [
           3381,
-          "b",
+          "t",
           1465
         ],
         [
           3381,
-          "t",
+          "b",
           1465
         ]
       ],
@@ -59436,12 +59452,12 @@
       "skins": [
         [
           3290,
-          "b",
+          "t",
           1323
         ],
         [
           3290,
-          "t",
+          "b",
           1323
         ]
       ],
@@ -63017,12 +63033,12 @@
       "skins": [
         [
           3317,
-          "b",
+          "t",
           1335
         ],
         [
           3317,
-          "t",
+          "b",
           1335
         ]
       ],
@@ -63152,12 +63168,12 @@
       "skins": [
         [
           3318,
-          "b",
+          "t",
           1338
         ],
         [
           3318,
-          "t",
+          "b",
           1338
         ]
       ],
@@ -66750,12 +66766,12 @@
       "skins": [
         [
           3351,
-          "b",
+          "t",
           1371
         ],
         [
           3351,
-          "t",
+          "b",
           1371
         ]
       ],
@@ -66908,12 +66924,12 @@
       "skins": [
         [
           3352,
-          "b",
+          "t",
           1372
         ],
         [
           3352,
-          "t",
+          "b",
           1372
         ]
       ],
@@ -66983,12 +66999,12 @@
       "skins": [
         [
           3354,
-          "b",
+          "t",
           1374
         ],
         [
           3354,
-          "t",
+          "b",
           1374
         ]
       ],
@@ -67153,12 +67169,12 @@
       "skins": [
         [
           3353,
-          "b",
+          "t",
           1376
         ],
         [
           3353,
-          "t",
+          "b",
           1376
         ]
       ],
@@ -67440,12 +67456,12 @@
       "skins": [
         [
           3360,
-          "b",
+          "t",
           1444
         ],
         [
           3360,
-          "t",
+          "b",
           1444
         ]
       ],
@@ -67901,32 +67917,32 @@
       "skins": [
         [
           3392,
-          "b",
+          "t",
           1430
         ],
         [
           3392,
-          "t",
+          "b",
           1430
         ],
         [
           3410,
-          "b",
+          "t",
           1433
         ],
         [
           3410,
-          "t",
+          "b",
           1433
         ],
         [
           3436,
-          "b",
+          "t",
           1635
         ],
         [
           3436,
-          "t",
+          "b",
           1635
         ]
       ],
@@ -68584,12 +68600,12 @@
       "skins": [
         [
           3362,
-          "b",
+          "t",
           1443
         ],
         [
           3362,
-          "t",
+          "b",
           1443
         ]
       ],
@@ -69717,12 +69733,12 @@
       "skins": [
         [
           3394,
-          "b",
+          "t",
           347707
         ],
         [
           3394,
-          "t",
+          "b",
           347707
         ]
       ],
@@ -69883,27 +69899,42 @@
       "id": 34782,
       "order": 425,
       "name": "Hush of Dusk",
-      "description": "Silences the Battlefield upon entry.",
+      "description": "Exhausts the opponent upon entry, reducing the damage of their attacks for 3 turns.",
       "cooldown": 0,
       "effects": [
         {
-          "id": 34782,
-          "type": "SILENCE",
-          "target": "ENEMY_TEAM",
+          "id": 858,
+          "type": "GIVE_PASSIVE",
+          "target": "ENEMY",
           "hit_chance": 1,
           "parameters": {
-            "vfx": "silenced_shield_3"
+            "passiveIds": [
+              129
+            ],
+            "numPassives": 1,
+            "passiveStacks": true,
+            "numStacks": 1,
+            "maxStacks": 1,
+            "addRandomly": false,
+            "dragonAnimation": "special1",
+            "vfx": "void_skill",
+            "giveToDragons": "any",
+            "vfxAttachedToTarget": "true"
           },
-          "trigger": [],
-          "passives": [],
+          "trigger": [
+            "onEnterCombat"
+          ],
+          "passives": [
+            129
+          ],
           "auras": []
         }
       ],
       "effect_types": [
-        "SILENCE"
+        "GIVE_PASSIVE"
       ],
       "targets": [
-        "ENEMY_TEAM"
+        "ENEMY"
       ],
       "move_types": [
         "passive"
@@ -69917,7 +69948,7 @@
       "post_ids": [],
       "aura_ids": [],
       "status_icons": [
-        0
+        5
       ],
       "usage_count": 1,
       "dragon_count": 1,
@@ -69942,8 +69973,7 @@
         "passive"
       ],
       "categories": [
-        "Debuff",
-        "Control & Tempo"
+        "Debuff"
       ],
       "is_perk": false
     },
@@ -70050,7 +70080,7 @@
       "id": 34784,
       "order": 427,
       "name": "Evensong",
-      "description": "Deals damage and cleanses the user and all allies of negative effects.",
+      "description": "Deals damage, cleanses the user and all allies of negative effects, and silences all enemies for 2 turns.",
       "cooldown": 2,
       "effects": [
         {
@@ -70089,15 +70119,29 @@
           "trigger": [],
           "passives": [],
           "auras": []
+        },
+        {
+          "id": 341,
+          "type": "SILENCE",
+          "target": "ENEMY_TEAM",
+          "hit_chance": 1,
+          "parameters": {
+            "vfx": "silenced_shield_3"
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": []
         }
       ],
       "effect_types": [
         "CLEANSE",
-        "DAMAGE"
+        "DAMAGE",
+        "SILENCE"
       ],
       "targets": [
         "ALLY_TEAM",
-        "ENEMY"
+        "ENEMY",
+        "ENEMY_TEAM"
       ],
       "move_types": [
         "basic",
@@ -70115,7 +70159,9 @@
       "passive_ids": [],
       "post_ids": [],
       "aura_ids": [],
-      "status_icons": [],
+      "status_icons": [
+        0
+      ],
       "usage_count": 2,
       "dragon_count": 1,
       "skin_count": 0,
@@ -70147,7 +70193,9 @@
       "categories": [
         "Offense",
         "Recovery",
-        "Support"
+        "Support",
+        "Debuff",
+        "Control & Tempo"
       ],
       "is_perk": false
     },
@@ -71651,12 +71699,12 @@
       "skins": [
         [
           3372,
-          "b",
+          "t",
           1457
         ],
         [
           3372,
-          "t",
+          "b",
           1457
         ]
       ],
@@ -72373,12 +72421,12 @@
       "skins": [
         [
           3376,
-          "b",
+          "t",
           1464
         ],
         [
           3376,
-          "t",
+          "b",
           1464
         ]
       ],
@@ -74409,12 +74457,12 @@
       "skins": [
         [
           3395,
-          "b",
+          "t",
           1483
         ],
         [
           3395,
-          "t",
+          "b",
           1483
         ]
       ],
@@ -80498,10 +80546,10 @@
       ],
       "move_types": [],
       "elements": [
-        "dr"
+        "ti"
       ],
       "element_names": [
-        "Dream"
+        "Time"
       ],
       "attack_ids": [
         1574
@@ -82387,12 +82435,12 @@
       "skins": [
         [
           3417,
-          "b",
+          "t",
           1602
         ],
         [
           3417,
-          "t",
+          "b",
           1602
         ]
       ],
@@ -83239,12 +83287,12 @@
       "skins": [
         [
           3421,
-          "b",
+          "t",
           1610
         ],
         [
           3421,
-          "t",
+          "b",
           1610
         ]
       ],
@@ -83866,12 +83914,12 @@
       "skins": [
         [
           3423,
-          "b",
+          "t",
           1618
         ],
         [
           3423,
-          "t",
+          "b",
           1618
         ]
       ],
@@ -84950,7 +84998,7 @@
     {
       "id": 599,
       "order": 612,
-      "name": "Hushed Verdict",
+      "name": "Veil of Clarity",
       "description": "Deals damage. It gains a chance to evade attacks and an armor layer for a few turns.",
       "cooldown": 4,
       "effects": [
@@ -85069,7 +85117,7 @@
       "order": 613,
       "name": "Mind Break",
       "description": "Copies an attack against the enemy and heals the whole team.",
-      "cooldown": 3,
+      "cooldown": 2,
       "effects": [
         {
           "id": 870,
@@ -85078,7 +85126,7 @@
           "hit_chance": 1,
           "parameters": {
             "damage": 1900,
-            "multiplier": 1.1,
+            "multiplier": 1.2,
             "waitTime": 500
           },
           "trigger": [],
@@ -85092,7 +85140,7 @@
           "hit_chance": 1,
           "parameters": {
             "damage": 1950,
-            "multiplier": 1.3,
+            "multiplier": 1.7,
             "waitTime": 500
           },
           "trigger": [],
@@ -87843,12 +87891,12 @@
       "skins": [
         [
           3407,
-          "b",
+          "t",
           1702
         ],
         [
           3407,
-          "t",
+          "b",
           1702
         ]
       ],
@@ -88186,12 +88234,12 @@
       "skins": [
         [
           3460,
-          "b",
+          "t",
           1706
         ],
         [
           3460,
-          "t",
+          "b",
           1706
         ]
       ],
@@ -88315,12 +88363,12 @@
       "skins": [
         [
           3459,
-          "b",
+          "t",
           1705
         ],
         [
           3459,
-          "t",
+          "b",
           1705
         ]
       ],
@@ -88404,8 +88452,8 @@
       "status_icons": [
         3
       ],
-      "usage_count": 4,
-      "dragon_count": 2,
+      "usage_count": 2,
+      "dragon_count": 1,
       "skin_count": 0,
       "dragons": [
         [
@@ -88416,18 +88464,6 @@
         ],
         [
           3518,
-          "t",
-          1707,
-          2000
-        ],
-        [
-          3526,
-          "b",
-          1707,
-          2000
-        ],
-        [
-          3526,
           "t",
           1707,
           2000
@@ -88492,18 +88528,12 @@
       "status_icons": [
         1
       ],
-      "usage_count": 2,
-      "dragon_count": 2,
+      "usage_count": 1,
+      "dragon_count": 1,
       "skin_count": 0,
       "dragons": [
         [
           3518,
-          "p",
-          147,
-          null
-        ],
-        [
-          3526,
           "p",
           147,
           null
@@ -88588,9 +88618,20 @@
       ],
       "usage_count": 0,
       "dragon_count": 0,
-      "skin_count": 0,
+      "skin_count": 1,
       "dragons": [],
-      "skins": [],
+      "skins": [
+        [
+          3461,
+          "t",
+          1714
+        ],
+        [
+          3461,
+          "b",
+          1714
+        ]
+      ],
       "titan_count": 0,
       "titans": [],
       "icon": "mix",
@@ -88692,6 +88733,86 @@
       "categories": [
         "Debuff",
         "Offense"
+      ],
+      "is_perk": false
+    },
+    {
+      "id": 932,
+      "order": 653,
+      "name": "Copy Attack + Heal+",
+      "description": "Copies the enemy's attack and heals your whole team for even more.",
+      "cooldown": 2,
+      "effects": [
+        {
+          "id": 935,
+          "type": "COPY_ATTACK",
+          "target": "ENEMY",
+          "hit_chance": 1,
+          "parameters": {
+            "damage": 1900,
+            "multiplier": 1.2,
+            "waitTime": 500
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": []
+        },
+        {
+          "id": 936,
+          "type": "HEAL",
+          "target": "ALLY_TEAM",
+          "hit_chance": 1,
+          "parameters": {
+            "damage": 1950,
+            "multiplier": 2.2,
+            "waitTime": 500
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": []
+        }
+      ],
+      "effect_types": [
+        "COPY_ATTACK",
+        "HEAL"
+      ],
+      "targets": [
+        "ALLY_TEAM",
+        "ENEMY"
+      ],
+      "move_types": [],
+      "elements": [
+        "hp"
+      ],
+      "element_names": [
+        "Happy"
+      ],
+      "attack_ids": [
+        1716
+      ],
+      "passive_ids": [],
+      "post_ids": [],
+      "aura_ids": [],
+      "status_icons": [],
+      "usage_count": 0,
+      "dragon_count": 0,
+      "skin_count": 0,
+      "dragons": [],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "icon": "active",
+      "icons": [
+        "active"
+      ],
+      "icon_source": "rules",
+      "kinds": [
+        "active"
+      ],
+      "categories": [
+        "Control & Tempo",
+        "Recovery",
+        "Support"
       ],
       "is_perk": false
     }
@@ -98590,8 +98711,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 8,
-      "usage_count": 255,
-      "dragon_count": 252,
+      "usage_count": 257,
+      "dragon_count": 254,
       "skin_count": 0,
       "dragons": [
         [
@@ -100108,6 +100229,18 @@
         ],
         [
           3504,
+          "b",
+          1050,
+          null
+        ],
+        [
+          3526,
+          "b",
+          1050,
+          null
+        ],
+        [
+          3528,
           "b",
           1050,
           null
@@ -111739,8 +111872,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 20,
-      "usage_count": 181,
-      "dragon_count": 181,
+      "usage_count": 182,
+      "dragon_count": 182,
       "skin_count": 0,
       "dragons": [
         [
@@ -112795,6 +112928,12 @@
         ],
         [
           3519,
+          "b",
+          1050,
+          null
+        ],
+        [
+          3526,
           "b",
           1050,
           null
@@ -114580,8 +114719,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 23,
-      "usage_count": 225,
-      "dragon_count": 225,
+      "usage_count": 226,
+      "dragon_count": 226,
       "skin_count": 0,
       "dragons": [
         [
@@ -115918,6 +116057,12 @@
         ],
         [
           3497,
+          "b",
+          1050,
+          null
+        ],
+        [
+          3528,
           "b",
           1050,
           null
@@ -118150,8 +118295,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 26,
-      "usage_count": 261,
-      "dragon_count": 261,
+      "usage_count": 262,
+      "dragon_count": 262,
       "skin_count": 0,
       "dragons": [
         [
@@ -119716,6 +119861,12 @@
         ],
         [
           3508,
+          "b",
+          1050,
+          null
+        ],
+        [
+          3526,
           "b",
           1050,
           null
@@ -147616,8 +147767,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 53,
-      "usage_count": 146,
-      "dragon_count": 146,
+      "usage_count": 147,
+      "dragon_count": 147,
       "skin_count": 0,
       "dragons": [
         [
@@ -148492,6 +148643,12 @@
         ],
         [
           2799,
+          "t",
+          2300,
+          172800
+        ],
+        [
+          3528,
           "t",
           2300,
           172800
@@ -165196,8 +165353,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 83,
-      "usage_count": 12,
-      "dragon_count": 12,
+      "usage_count": 13,
+      "dragon_count": 13,
       "skin_count": 0,
       "dragons": [
         [
@@ -165268,6 +165425,12 @@
         ],
         [
           3221,
+          "b",
+          1175,
+          null
+        ],
+        [
+          3526,
           "b",
           1175,
           null
@@ -169603,8 +169766,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 109,
-      "usage_count": 97,
-      "dragon_count": 97,
+      "usage_count": 98,
+      "dragon_count": 98,
       "skin_count": 0,
       "dragons": [
         [
@@ -170185,6 +170348,12 @@
         ],
         [
           3505,
+          "t",
+          1950,
+          172800
+        ],
+        [
+          3528,
           "t",
           1950,
           172800
@@ -175658,8 +175827,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 145,
-      "usage_count": 94,
-      "dragon_count": 94,
+      "usage_count": 95,
+      "dragon_count": 95,
       "skin_count": 0,
       "dragons": [
         [
@@ -176222,6 +176391,12 @@
         ],
         [
           3519,
+          "t",
+          1950,
+          172800
+        ],
+        [
+          3526,
           "t",
           1950,
           172800
@@ -197667,11 +197842,11 @@
       "skins": [
         [
           3109,
-          "b"
+          "t"
         ],
         [
           3109,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -197746,11 +197921,11 @@
       "skins": [
         [
           3110,
-          "b"
+          "t"
         ],
         [
           3110,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -197799,11 +197974,11 @@
       "skins": [
         [
           3110,
-          "b"
+          "t"
         ],
         [
           3110,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -197882,11 +198057,11 @@
       "skins": [
         [
           3110,
-          "b"
+          "t"
         ],
         [
           3110,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -208205,8 +208380,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 487,
-      "usage_count": 10,
-      "dragon_count": 10,
+      "usage_count": 11,
+      "dragon_count": 11,
       "skin_count": 0,
       "dragons": [
         [
@@ -208265,6 +208440,12 @@
         ],
         [
           3505,
+          "t",
+          2100,
+          86400
+        ],
+        [
+          3526,
           "t",
           2100,
           86400
@@ -211396,8 +211577,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 533,
-      "usage_count": 16,
-      "dragon_count": 16,
+      "usage_count": 17,
+      "dragon_count": 17,
       "skin_count": 0,
       "dragons": [
         [
@@ -211492,6 +211673,12 @@
         ],
         [
           3444,
+          "b",
+          1250,
+          null
+        ],
+        [
+          3528,
           "b",
           1250,
           null
@@ -221423,8 +221610,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 718,
-      "usage_count": 6,
-      "dragon_count": 6,
+      "usage_count": 7,
+      "dragon_count": 7,
       "skin_count": 0,
       "dragons": [
         [
@@ -221459,6 +221646,12 @@
         ],
         [
           3467,
+          "t",
+          2200,
+          172800
+        ],
+        [
+          3526,
           "t",
           2200,
           172800
@@ -221659,8 +221852,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 722,
-      "usage_count": 3,
-      "dragon_count": 3,
+      "usage_count": 4,
+      "dragon_count": 4,
       "skin_count": 0,
       "dragons": [
         [
@@ -221677,6 +221870,12 @@
         ],
         [
           3439,
+          "t",
+          2000,
+          172800
+        ],
+        [
+          3528,
           "t",
           2000,
           172800
@@ -222477,12 +222676,18 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 737,
-      "usage_count": 1,
-      "dragon_count": 1,
+      "usage_count": 2,
+      "dragon_count": 2,
       "skin_count": 0,
       "dragons": [
         [
           3275,
+          "b",
+          1300,
+          null
+        ],
+        [
+          3528,
           "b",
           1300,
           null
@@ -222878,11 +223083,11 @@
       "skins": [
         [
           3104,
-          "b"
+          "t"
         ],
         [
           3104,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -223419,11 +223624,11 @@
       "skins": [
         [
           3049,
-          "b"
+          "t"
         ],
         [
           3049,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -223536,11 +223741,11 @@
       "skins": [
         [
           3049,
-          "b"
+          "t"
         ],
         [
           3049,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -223679,11 +223884,11 @@
       "skins": [
         [
           3048,
-          "b"
+          "t"
         ],
         [
           3048,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -223815,11 +224020,11 @@
       "skins": [
         [
           3048,
-          "b"
+          "t"
         ],
         [
           3048,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -224058,11 +224263,11 @@
       "skins": [
         [
           3090,
-          "b"
+          "t"
         ],
         [
           3090,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -224298,11 +224503,11 @@
       "skins": [
         [
           3091,
-          "b"
+          "t"
         ],
         [
           3091,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -224438,11 +224643,11 @@
       "skins": [
         [
           3096,
-          "b"
+          "t"
         ],
         [
           3096,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -224618,11 +224823,11 @@
       "skins": [
         [
           3097,
-          "b"
+          "t"
         ],
         [
           3097,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -224714,11 +224919,11 @@
       "skins": [
         [
           3088,
-          "b"
+          "t"
         ],
         [
           3088,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -225021,11 +225226,11 @@
       "skins": [
         [
           3099,
-          "b"
+          "t"
         ],
         [
           3099,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -225131,11 +225336,11 @@
       "skins": [
         [
           3099,
-          "b"
+          "t"
         ],
         [
           3099,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -225280,11 +225485,11 @@
       "skins": [
         [
           3112,
-          "b"
+          "t"
         ],
         [
           3112,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -225787,8 +225992,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 805,
-      "usage_count": 5,
-      "dragon_count": 5,
+      "usage_count": 6,
+      "dragon_count": 6,
       "skin_count": 0,
       "dragons": [
         [
@@ -225817,6 +226022,12 @@
         ],
         [
           3483,
+          "t",
+          2000,
+          172800
+        ],
+        [
+          3526,
           "t",
           2000,
           172800
@@ -226546,11 +226757,11 @@
       "skins": [
         [
           3115,
-          "b"
+          "t"
         ],
         [
           3115,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -227146,11 +227357,11 @@
       "skins": [
         [
           3116,
-          "b"
+          "t"
         ],
         [
           3116,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -227917,11 +228128,11 @@
       "skins": [
         [
           3118,
-          "b"
+          "t"
         ],
         [
           3118,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -228829,11 +229040,11 @@
       "skins": [
         [
           3220,
-          "b"
+          "t"
         ],
         [
           3220,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -229754,11 +229965,11 @@
       "skins": [
         [
           3222,
-          "b"
+          "t"
         ],
         [
           3222,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -230241,11 +230452,11 @@
       "skins": [
         [
           3223,
-          "b"
+          "t"
         ],
         [
           3223,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -230294,11 +230505,11 @@
       "skins": [
         [
           3224,
-          "b"
+          "t"
         ],
         [
           3224,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -230544,11 +230755,11 @@
       "skins": [
         [
           3111,
-          "b"
+          "t"
         ],
         [
           3111,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -232003,11 +232214,11 @@
       "skins": [
         [
           3230,
-          "b"
+          "t"
         ],
         [
           3230,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -232057,11 +232268,11 @@
       "skins": [
         [
           3227,
-          "b"
+          "t"
         ],
         [
           3227,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -232107,11 +232318,11 @@
       "skins": [
         [
           3227,
-          "b"
+          "t"
         ],
         [
           3227,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -232209,11 +232420,11 @@
       "skins": [
         [
           3228,
-          "b"
+          "t"
         ],
         [
           3228,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -232259,11 +232470,11 @@
       "skins": [
         [
           3228,
-          "b"
+          "t"
         ],
         [
           3228,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233172,11 +233383,11 @@
       "skins": [
         [
           3056,
-          "b"
+          "t"
         ],
         [
           3056,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233388,11 +233599,11 @@
       "skins": [
         [
           3056,
-          "b"
+          "t"
         ],
         [
           3056,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233484,11 +233695,11 @@
       "skins": [
         [
           3058,
-          "b"
+          "t"
         ],
         [
           3058,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233533,11 +233744,11 @@
       "skins": [
         [
           3058,
-          "b"
+          "t"
         ],
         [
           3058,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233579,11 +233790,11 @@
       "skins": [
         [
           3057,
-          "b"
+          "t"
         ],
         [
           3057,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233669,11 +233880,11 @@
       "skins": [
         [
           3057,
-          "b"
+          "t"
         ],
         [
           3057,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233721,11 +233932,11 @@
       "skins": [
         [
           3062,
-          "b"
+          "t"
         ],
         [
           3062,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233774,11 +233985,11 @@
       "skins": [
         [
           3063,
-          "b"
+          "t"
         ],
         [
           3063,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233822,11 +234033,11 @@
       "skins": [
         [
           3062,
-          "b"
+          "t"
         ],
         [
           3062,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233868,11 +234079,11 @@
       "skins": [
         [
           3063,
-          "b"
+          "t"
         ],
         [
           3063,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -234534,11 +234745,11 @@
       "skins": [
         [
           3070,
-          "b"
+          "t"
         ],
         [
           3070,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -234972,11 +235183,11 @@
       "skins": [
         [
           3074,
-          "b"
+          "t"
         ],
         [
           3074,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -235115,11 +235326,11 @@
       "skins": [
         [
           3075,
-          "b"
+          "t"
         ],
         [
           3075,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -235310,11 +235521,11 @@
       "skins": [
         [
           3084,
-          "b"
+          "t"
         ],
         [
           3084,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -235640,11 +235851,11 @@
       "skins": [
         [
           3085,
-          "b"
+          "t"
         ],
         [
           3085,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -235951,11 +236162,11 @@
       "skins": [
         [
           3078,
-          "b"
+          "t"
         ],
         [
           3078,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236003,11 +236214,11 @@
       "skins": [
         [
           3079,
-          "b"
+          "t"
         ],
         [
           3079,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236139,11 +236350,11 @@
       "skins": [
         [
           3080,
-          "b"
+          "t"
         ],
         [
           3080,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236267,11 +236478,11 @@
       "skins": [
         [
           3081,
-          "b"
+          "t"
         ],
         [
           3081,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236526,11 +236737,11 @@
       "skins": [
         [
           3087,
-          "b"
+          "t"
         ],
         [
           3087,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236740,11 +236951,11 @@
       "skins": [
         [
           3093,
-          "b"
+          "t"
         ],
         [
           3093,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236886,11 +237097,11 @@
       "skins": [
         [
           3094,
-          "b"
+          "t"
         ],
         [
           3094,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236984,11 +237195,11 @@
       "skins": [
         [
           3094,
-          "b"
+          "t"
         ],
         [
           3094,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237122,11 +237333,11 @@
       "skins": [
         [
           3107,
-          "b"
+          "t"
         ],
         [
           3107,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237259,11 +237470,11 @@
       "skins": [
         [
           3108,
-          "b"
+          "t"
         ],
         [
           3108,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237397,11 +237608,11 @@
       "skins": [
         [
           3100,
-          "b"
+          "t"
         ],
         [
           3100,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237451,11 +237662,11 @@
       "skins": [
         [
           3100,
-          "b"
+          "t"
         ],
         [
           3100,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237587,11 +237798,11 @@
       "skins": [
         [
           3098,
-          "b"
+          "t"
         ],
         [
           3098,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237723,11 +237934,11 @@
       "skins": [
         [
           3103,
-          "b"
+          "t"
         ],
         [
           3103,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237813,8 +238024,8 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1059,
-      "usage_count": 3,
-      "dragon_count": 3,
+      "usage_count": 4,
+      "dragon_count": 4,
       "skin_count": 1,
       "dragons": [
         [
@@ -237831,6 +238042,12 @@
         ],
         [
           3500,
+          "t",
+          2250,
+          172800
+        ],
+        [
+          3528,
           "t",
           2250,
           172800
@@ -238156,7 +238373,7 @@
       "skins": [
         [
           3237,
-          "b"
+          "t"
         ]
       ],
       "titan_count": 0,
@@ -241250,11 +241467,11 @@
       "skins": [
         [
           3253,
-          "b"
+          "t"
         ],
         [
           3253,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -242328,11 +242545,11 @@
       "skins": [
         [
           3260,
-          "b"
+          "t"
         ],
         [
           3260,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -242376,11 +242593,11 @@
       "skins": [
         [
           3260,
-          "b"
+          "t"
         ],
         [
           3260,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -243358,11 +243575,11 @@
       "skins": [
         [
           3265,
-          "b"
+          "t"
         ],
         [
           3265,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -243411,11 +243628,11 @@
       "skins": [
         [
           3265,
-          "b"
+          "t"
         ],
         [
           3265,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -244247,11 +244464,11 @@
       "skins": [
         [
           3276,
-          "b"
+          "t"
         ],
         [
           3276,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -244603,11 +244820,11 @@
       "skins": [
         [
           3276,
-          "b"
+          "t"
         ],
         [
           3276,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -244913,11 +245130,11 @@
       "skins": [
         [
           3278,
-          "b"
+          "t"
         ],
         [
           3278,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -251265,11 +251482,11 @@
       "skins": [
         [
           3402,
-          "b"
+          "t"
         ],
         [
           3402,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -252381,11 +252598,11 @@
       "skins": [
         [
           3385,
-          "b"
+          "t"
         ],
         [
           3385,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -254647,11 +254864,11 @@
       "skins": [
         [
           3290,
-          "b"
+          "t"
         ],
         [
           3290,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -255997,11 +256214,11 @@
       "skins": [
         [
           3317,
-          "b"
+          "t"
         ],
         [
           3317,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -256157,11 +256374,11 @@
       "skins": [
         [
           3318,
-          "b"
+          "t"
         ],
         [
           3318,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -257552,11 +257769,11 @@
       "skins": [
         [
           3341,
-          "b"
+          "t"
         ],
         [
           3341,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -258082,11 +258299,11 @@
       "skins": [
         [
           3351,
-          "b"
+          "t"
         ],
         [
           3351,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -258136,11 +258353,11 @@
       "skins": [
         [
           3352,
-          "b"
+          "t"
         ],
         [
           3352,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -258301,11 +258518,11 @@
       "skins": [
         [
           3354,
-          "b"
+          "t"
         ],
         [
           3354,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -258356,11 +258573,11 @@
       "skins": [
         [
           3353,
-          "b"
+          "t"
         ],
         [
           3353,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -261055,11 +261272,11 @@
       "skins": [
         [
           3410,
-          "b"
+          "t"
         ],
         [
           3410,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -261113,11 +261330,11 @@
       "skins": [
         [
           3392,
-          "b"
+          "t"
         ],
         [
           3392,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -261750,11 +261967,11 @@
       "skins": [
         [
           3362,
-          "b"
+          "t"
         ],
         [
           3362,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -262040,11 +262257,11 @@
       "skins": [
         [
           3360,
-          "b"
+          "t"
         ],
         [
           3360,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -262809,11 +263026,11 @@
       "skins": [
         [
           3372,
-          "b"
+          "t"
         ],
         [
           3372,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -263200,11 +263417,11 @@
       "skins": [
         [
           3376,
-          "b"
+          "t"
         ],
         [
           3376,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -263256,11 +263473,11 @@
       "skins": [
         [
           3381,
-          "b"
+          "t"
         ],
         [
           3381,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -264295,11 +264512,11 @@
       "skins": [
         [
           3394,
-          "b"
+          "t"
         ],
         [
           3394,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -264860,11 +265077,11 @@
       "skins": [
         [
           3395,
-          "b"
+          "t"
         ],
         [
           3395,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -269905,8 +270122,8 @@
       "name": "Void Drain",
       "ingame_name": "Void Drain",
       "config_name": "Void Drain",
-      "element": "dr",
-      "element_name": "Dream",
+      "element": "ti",
+      "element_name": "Time",
       "skill_id": 539,
       "skilled": true,
       "kind": "active",
@@ -270138,11 +270355,11 @@
       "skins": [
         [
           3417,
-          "b"
+          "t"
         ],
         [
           3417,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -270639,11 +270856,11 @@
       "skins": [
         [
           3421,
-          "b"
+          "t"
         ],
         [
           3421,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -271054,11 +271271,11 @@
       "skins": [
         [
           3423,
-          "b"
+          "t"
         ],
         [
           3423,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -271279,16 +271496,22 @@
       "training_time": 172800,
       "effect_types": [
         "CLEANSE",
-        "DAMAGE"
+        "DAMAGE",
+        "SILENCE"
       ],
       "targets": [
         "ALLY_TEAM",
-        "ENEMY"
+        "ENEMY",
+        "ENEMY_TEAM"
       ],
-      "effect_count": 2,
+      "effect_count": 3,
       "multiplier": 1.3,
-      "status_icons": [],
-      "card_status_icons": [],
+      "status_icons": [
+        0
+      ],
+      "card_status_icons": [
+        0
+      ],
       "order": 1736,
       "usage_count": 2,
       "dragon_count": 1,
@@ -271318,7 +271541,9 @@
       "categories": [
         "Offense",
         "Recovery",
-        "Support"
+        "Support",
+        "Debuff",
+        "Control & Tempo"
       ]
     },
     {
@@ -272412,11 +272637,11 @@
       "skins": [
         [
           3436,
-          "b"
+          "t"
         ],
         [
           3436,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -272840,8 +273065,8 @@
     },
     {
       "id": 1648,
-      "name": "Gale Whisper+",
-      "ingame_name": "Gale Whisper+",
+      "name": "Thorn Whirl+",
+      "ingame_name": "Thorn Whirl+",
       "config_name": "Hypno Spiral - Attack 4 - Trained",
       "element": "p",
       "element_name": "Nature",
@@ -272884,8 +273109,8 @@
     },
     {
       "id": 1646,
-      "name": "Gale Whisper",
-      "ingame_name": "Gale Whisper",
+      "name": "Thorn Whirl",
+      "ingame_name": "Thorn Whirl",
       "config_name": "Hypno Spiral - Attack 4",
       "element": "p",
       "element_name": "Nature",
@@ -273094,8 +273319,8 @@
     },
     {
       "id": 1645,
-      "name": "Soul Ember",
-      "ingame_name": "Soul Ember",
+      "name": "Gleam Spiral",
+      "ingame_name": "Gleam Spiral",
       "config_name": "Hypno Spiral - Attack 3",
       "element": "li",
       "element_name": "Light",
@@ -273138,8 +273363,8 @@
     },
     {
       "id": 1644,
-      "name": "Hushed Verdict",
-      "ingame_name": "Hushed Verdict",
+      "name": "Veil of Clarity",
+      "ingame_name": "Veil of Clarity",
       "config_name": "Hypno Spiral - Evasion + Armor + Damage",
       "element": "pu",
       "element_name": "Pure",
@@ -273254,7 +273479,7 @@
       "skill_id": 600,
       "skilled": true,
       "kind": "active",
-      "cooldown": 3,
+      "cooldown": 2,
       "button_style": 3,
       "special_icon": 1,
       "damage": 2100,
@@ -273269,7 +273494,7 @@
         "ENEMY"
       ],
       "effect_count": 2,
-      "multiplier": 1.3,
+      "multiplier": 1.7,
       "status_icons": [],
       "card_status_icons": [],
       "order": 1774,
@@ -273350,8 +273575,8 @@
     },
     {
       "id": 1647,
-      "name": "Soul Ember+",
-      "ingame_name": "Soul Ember+",
+      "name": "Gleam Spiral +",
+      "ingame_name": "Gleam Spiral +",
       "config_name": "Hypno Spiral - Attack 3 - Trained",
       "element": "li",
       "element_name": "Light",
@@ -275586,11 +275811,11 @@
       "skins": [
         [
           3407,
-          "b"
+          "t"
         ],
         [
           3407,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -275755,11 +275980,11 @@
       "skins": [
         [
           3460,
-          "b"
+          "t"
         ],
         [
           3460,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -275816,11 +276041,11 @@
       "skins": [
         [
           3459,
-          "b"
+          "t"
         ],
         [
           3459,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -275868,8 +276093,8 @@
         3
       ],
       "order": 1826,
-      "usage_count": 4,
-      "dragon_count": 2,
+      "usage_count": 2,
+      "dragon_count": 1,
       "skin_count": 0,
       "dragons": [
         [
@@ -275880,18 +276105,6 @@
         ],
         [
           3518,
-          "t",
-          2000,
-          172800
-        ],
-        [
-          3526,
-          "b",
-          2000,
-          null
-        ],
-        [
-          3526,
           "t",
           2000,
           172800
@@ -275934,18 +276147,12 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1827,
-      "usage_count": 2,
-      "dragon_count": 2,
+      "usage_count": 1,
+      "dragon_count": 1,
       "skin_count": 0,
       "dragons": [
         [
           3518,
-          "b",
-          1050,
-          null
-        ],
-        [
-          3526,
           "b",
           1050,
           null
@@ -275984,18 +276191,12 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1828,
-      "usage_count": 2,
-      "dragon_count": 2,
+      "usage_count": 1,
+      "dragon_count": 1,
       "skin_count": 0,
       "dragons": [
         [
           3518,
-          "b",
-          1200,
-          null
-        ],
-        [
-          3526,
           "b",
           1200,
           null
@@ -276034,18 +276235,12 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1829,
-      "usage_count": 2,
-      "dragon_count": 2,
+      "usage_count": 1,
+      "dragon_count": 1,
       "skin_count": 0,
       "dragons": [
         [
           3518,
-          "b",
-          1100,
-          null
-        ],
-        [
-          3526,
           "b",
           1100,
           null
@@ -276084,18 +276279,12 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1830,
-      "usage_count": 2,
-      "dragon_count": 2,
+      "usage_count": 1,
+      "dragon_count": 1,
       "skin_count": 0,
       "dragons": [
         [
           3518,
-          "t",
-          1900,
-          43200
-        ],
-        [
-          3526,
           "t",
           1900,
           43200
@@ -276134,18 +276323,12 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1831,
-      "usage_count": 2,
-      "dragon_count": 2,
+      "usage_count": 1,
+      "dragon_count": 1,
       "skin_count": 0,
       "dragons": [
         [
           3518,
-          "t",
-          2000,
-          43200
-        ],
-        [
-          3526,
           "t",
           2000,
           43200
@@ -276184,18 +276367,12 @@
       "status_icons": [],
       "card_status_icons": [],
       "order": 1832,
-      "usage_count": 2,
-      "dragon_count": 2,
+      "usage_count": 1,
+      "dragon_count": 1,
       "skin_count": 0,
       "dragons": [
         [
           3518,
-          "t",
-          1950,
-          43200
-        ],
-        [
-          3526,
           "t",
           1950,
           43200
@@ -276246,9 +276423,18 @@
       "order": 1833,
       "usage_count": 0,
       "dragon_count": 0,
-      "skin_count": 0,
+      "skin_count": 1,
       "dragons": [],
-      "skins": [],
+      "skins": [
+        [
+          3461,
+          "t"
+        ],
+        [
+          3461,
+          "b"
+        ]
+      ],
       "titan_count": 0,
       "titans": [],
       "triggers": [
@@ -276310,6 +276496,53 @@
       "categories": [
         "Debuff",
         "Offense"
+      ]
+    },
+    {
+      "id": 1716,
+      "name": "Copy Attack + Heal+",
+      "ingame_name": "Copy Attack + Heal+",
+      "config_name": "Hypno Doomscroll Skin - Copy Attack + Heal+",
+      "element": "hp",
+      "element_name": "Happy",
+      "skill_id": 932,
+      "skilled": true,
+      "kind": "active",
+      "cooldown": 2,
+      "button_style": 3,
+      "special_icon": 1,
+      "damage": 2100,
+      "ui_damage": 2100,
+      "training_time": 172800,
+      "effect_types": [
+        "COPY_ATTACK",
+        "HEAL"
+      ],
+      "targets": [
+        "ALLY_TEAM",
+        "ENEMY"
+      ],
+      "effect_count": 2,
+      "multiplier": 2.2,
+      "status_icons": [],
+      "card_status_icons": [],
+      "order": 1835,
+      "usage_count": 0,
+      "dragon_count": 0,
+      "skin_count": 0,
+      "dragons": [],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "triggers": [
+        "special"
+      ],
+      "random_from": [],
+      "random_to": [],
+      "categories": [
+        "Control & Tempo",
+        "Recovery",
+        "Support"
       ]
     }
   ],
@@ -299838,7 +300071,8 @@
       "attack_ids": [
         1038,
         1330,
-        1629
+        1629,
+        347802
       ],
       "passive_ids": [],
       "post_ids": [],
@@ -299860,7 +300094,8 @@
       "skill_ids": [
         254,
         349,
-        590
+        590,
+        34784
       ],
       "cooldown": 3,
       "kinds": [
@@ -299875,13 +300110,14 @@
       "label": null,
       "dragons": [
         3341,
+        3478,
         3512
       ],
       "skins": [
         3303
       ],
       "titans": [],
-      "dragon_count": 2,
+      "dragon_count": 3,
       "skin_count": 1,
       "titan_count": 0,
       "order": 342,
@@ -311680,12 +311916,11 @@
       "label": null,
       "dragons": [
         3461,
-        3518,
-        3526
+        3518
       ],
       "skins": [],
       "titans": [],
-      "dragon_count": 3,
+      "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
       "order": 507,
@@ -328033,7 +328268,7 @@
         "damage": 2200
       },
       "name": "Evensong",
-      "description": "Deals damage and cleanses the user and all allies of negative effects.",
+      "description": "Deals damage, cleanses the user and all allies of negative effects, and silences all enemies for 2 turns.",
       "skill_id": 34784,
       "skill_ids": [
         34784
@@ -328200,7 +328435,7 @@
       "icon_fit": "status"
     },
     {
-      "icon": "passive",
+      "icon": "active",
       "card": {
         "desc": "Has a 100% chance to prevent all opponents from using skills for 2 turns.",
         "source": "template",
@@ -328217,9 +328452,7 @@
         "note": null
       },
       "attack_ids": [],
-      "passive_ids": [
-        347822
-      ],
+      "passive_ids": [],
       "post_ids": [],
       "gives": [],
       "id": 34782,
@@ -328233,16 +328466,12 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Hush of Dusk",
-      "description": "Silences the Battlefield upon entry.",
-      "skill_id": 34782,
-      "skill_ids": [
-        34782
-      ],
-      "cooldown": 0,
-      "kinds": [
-        "passive"
-      ],
+      "name": "Special Effect",
+      "description": "",
+      "skill_id": null,
+      "skill_ids": [],
+      "cooldown": null,
+      "kinds": [],
       "multiplier": null,
       "effect_count": 1,
       "status_icons": [
@@ -328250,12 +328479,10 @@
       ],
       "give_icons": [],
       "label": null,
-      "dragons": [
-        3478
-      ],
+      "dragons": [],
       "skins": [],
       "titans": [],
-      "dragon_count": 1,
+      "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
       "order": 748,
@@ -328692,7 +328919,8 @@
       },
       "attack_ids": [],
       "passive_ids": [
-        130
+        130,
+        347822
       ],
       "post_ids": [],
       "gives": [
@@ -328715,7 +328943,8 @@
       "description": "Applies Exhaust to the target, draining their energy and reducing their effectiveness in battle upon entrance.",
       "skill_id": 592,
       "skill_ids": [
-        592
+        592,
+        34782
       ],
       "cooldown": 0,
       "kinds": [
@@ -328729,11 +328958,12 @@
       ],
       "label": null,
       "dragons": [
+        3478,
         3512
       ],
       "skins": [],
       "titans": [],
-      "dragon_count": 1,
+      "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
       "order": 755,
@@ -329535,7 +329765,7 @@
         "multiplier": 1.5,
         "damage": 1900
       },
-      "name": "Hushed Verdict",
+      "name": "Veil of Clarity",
       "description": "Deals damage. It gains a chance to evade attacks and an armor layer for a few turns.",
       "skill_id": 599,
       "skill_ids": [
@@ -329711,12 +329941,12 @@
     {
       "icon": "active",
       "card": {
-        "desc": "Copies the last attack or skill from an opponent and uses it at 110% of the user's damage.",
+        "desc": "Copies the last attack or skill from an opponent and uses it at 120% of the user's damage.",
         "source": "template",
         "params": [
           {
             "label": "Multiplier",
-            "value": "1.1x"
+            "value": "1.2x"
           },
           {
             "label": "Damage",
@@ -329742,7 +329972,7 @@
       ],
       "hit_chance": 1,
       "params": {
-        "multiplier": 1.1,
+        "multiplier": 1.2,
         "damage": 1900
       },
       "name": "Mind Break",
@@ -329751,11 +329981,11 @@
       "skill_ids": [
         600
       ],
-      "cooldown": 3,
+      "cooldown": 2,
       "kinds": [
         "active"
       ],
-      "multiplier": 1.1,
+      "multiplier": 1.2,
       "effect_count": 1,
       "status_icons": [],
       "give_icons": [],
@@ -329813,7 +330043,7 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Hushed Verdict",
+      "name": "Veil of Clarity",
       "description": "Deals damage. It gains a chance to evade attacks and an armor layer for a few turns.",
       "skill_id": 599,
       "skill_ids": [
@@ -329915,12 +330145,12 @@
     {
       "icon": "active",
       "card": {
-        "desc": "Restores all allies' health equal to a total of 130% of the user's damage, divided evenly among all allies.",
+        "desc": "Restores all allies' health equal to a total of 170% of the user's damage, divided evenly among all allies.",
         "source": "template",
         "params": [
           {
             "label": "Multiplier",
-            "value": "1.3x"
+            "value": "1.7x"
           },
           {
             "label": "Damage",
@@ -329948,7 +330178,7 @@
       ],
       "hit_chance": 1,
       "params": {
-        "multiplier": 1.3,
+        "multiplier": 1.7,
         "damage": 1950
       },
       "name": "Mind Break",
@@ -329957,11 +330187,11 @@
       "skill_ids": [
         600
       ],
-      "cooldown": 3,
+      "cooldown": 2,
       "kinds": [
         "active"
       ],
-      "multiplier": 1.3,
+      "multiplier": 1.7,
       "effect_count": 1,
       "status_icons": [],
       "give_icons": [],
@@ -330091,7 +330321,7 @@
       "params": {
         "activeTurns": 3
       },
-      "name": "Hushed Verdict",
+      "name": "Veil of Clarity",
       "description": "Deals damage. It gains a chance to evade attacks and an armor layer for a few turns.",
       "skill_id": 599,
       "skill_ids": [
@@ -333732,12 +333962,11 @@
       "give_icons": [],
       "label": null,
       "dragons": [
-        3518,
-        3526
+        3518
       ],
       "skins": [],
       "titans": [],
-      "dragon_count": 2,
+      "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
       "order": 829,
@@ -333802,12 +334031,11 @@
       "give_icons": [],
       "label": null,
       "dragons": [
-        3518,
-        3526
+        3518
       ],
       "skins": [],
       "titans": [],
-      "dragon_count": 2,
+      "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
       "order": 830,
@@ -333870,10 +334098,12 @@
       "give_icons": [],
       "label": null,
       "dragons": [],
-      "skins": [],
+      "skins": [
+        3461
+      ],
       "titans": [],
       "dragon_count": 0,
-      "skin_count": 0,
+      "skin_count": 1,
       "titan_count": 0,
       "order": 831,
       "categories": [
@@ -333937,10 +334167,12 @@
       "give_icons": [],
       "label": null,
       "dragons": [],
-      "skins": [],
+      "skins": [
+        3461
+      ],
       "titans": [],
       "dragon_count": 0,
-      "skin_count": 0,
+      "skin_count": 1,
       "titan_count": 0,
       "order": 832,
       "categories": [
@@ -333948,6 +334180,141 @@
         "Support"
       ],
       "is_perk": false
+    },
+    {
+      "icon": "active",
+      "card": {
+        "desc": "Restores all allies' health equal to a total of 220% of the user's damage, divided evenly among all allies.",
+        "source": "template",
+        "params": [
+          {
+            "label": "Multiplier",
+            "value": "2.2x"
+          },
+          {
+            "label": "Damage",
+            "value": "1,950",
+            "cls": "green",
+            "info": "msg:This effect restores health instead of dealing damage, so this value is not damage."
+          }
+        ],
+        "note": null
+      },
+      "attack_ids": [
+        1716
+      ],
+      "passive_ids": [],
+      "post_ids": [],
+      "gives": [],
+      "id": 936,
+      "effect_type": "HEAL",
+      "effect_types": [
+        "HEAL"
+      ],
+      "target": "ALLY_TEAM",
+      "targets": [
+        "ALLY_TEAM"
+      ],
+      "hit_chance": 1,
+      "params": {
+        "multiplier": 2.2,
+        "damage": 1950
+      },
+      "name": "Copy Attack + Heal+",
+      "description": "Copies the enemy's attack and heals your whole team for even more.",
+      "skill_id": 932,
+      "skill_ids": [
+        932
+      ],
+      "cooldown": 2,
+      "kinds": [
+        "active"
+      ],
+      "multiplier": 2.2,
+      "effect_count": 1,
+      "status_icons": [],
+      "give_icons": [],
+      "label": null,
+      "dragons": [],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 0,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 833,
+      "categories": [
+        "Recovery",
+        "Support"
+      ],
+      "is_perk": false,
+      "icon_file": "skills-icon/effects/ic-effect-heal.png",
+      "icon_fit": "status"
+    },
+    {
+      "icon": "active",
+      "card": {
+        "desc": "Copies the last attack or skill from an opponent and uses it at 120% of the user's damage.",
+        "source": "template",
+        "params": [
+          {
+            "label": "Multiplier",
+            "value": "1.2x"
+          },
+          {
+            "label": "Damage",
+            "value": "1,900"
+          }
+        ],
+        "note": null
+      },
+      "attack_ids": [
+        1716
+      ],
+      "passive_ids": [],
+      "post_ids": [],
+      "gives": [],
+      "id": 935,
+      "effect_type": "COPY_ATTACK",
+      "effect_types": [
+        "COPY_ATTACK"
+      ],
+      "target": "ENEMY",
+      "targets": [
+        "ENEMY"
+      ],
+      "hit_chance": 1,
+      "params": {
+        "multiplier": 1.2,
+        "damage": 1900
+      },
+      "name": "Copy Attack + Heal+",
+      "description": "Copies the enemy's attack and heals your whole team for even more.",
+      "skill_id": 932,
+      "skill_ids": [
+        932
+      ],
+      "cooldown": 2,
+      "kinds": [
+        "active"
+      ],
+      "multiplier": 1.2,
+      "effect_count": 1,
+      "status_icons": [],
+      "give_icons": [],
+      "label": null,
+      "dragons": [],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 0,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 834,
+      "categories": [
+        "Control & Tempo"
+      ],
+      "is_perk": false,
+      "icon_file": "skills-icon/effects/ic-effect-copy-attack.png",
+      "icon_fit": "flat"
     }
   ],
   "passives": [
@@ -340291,20 +340658,20 @@
       "kind": "passive",
       "id": 347822,
       "name": "Hush of Dusk",
-      "description": "Silences the Battlefield upon entry.",
+      "description": "Exhausts the opponent upon entry, reducing the damage of their attacks for 3 turns.",
       "skill_id": 34782,
       "special_icon": 1,
       "cooldown": 0,
       "effect_types": [
-        "SILENCE"
+        "GIVE_PASSIVE"
       ],
       "targets": [
-        "ENEMY_TEAM"
+        "ENEMY"
       ],
       "effect_count": 1,
       "multiplier": null,
       "status_icons": [
-        0
+        5
       ],
       "dragons": [
         3478
@@ -340315,21 +340682,25 @@
       "skin_count": 0,
       "titan_count": 0,
       "order": 130,
-      "trigger": null,
-      "durations": [],
+      "trigger": "Upon Enter Battle",
+      "durations": [
+        3
+      ],
       "effects": [
         {
-          "id": 34782,
-          "type": "SILENCE",
-          "target": "ENEMY_TEAM"
+          "id": 858,
+          "type": "GIVE_PASSIVE",
+          "target": "ENEMY",
+          "passives": [
+            129
+          ]
         }
       ],
       "config_name": "Apex of Dusk Passive - 2",
       "effect_vfx": "generic_hidden_vfx",
       "ingame_name": "Hush of Dusk",
       "categories": [
-        "Debuff",
-        "Control & Tempo"
+        "Debuff"
       ],
       "is_perk": false
     },
@@ -340448,11 +340819,12 @@
         5
       ],
       "dragons": [
+        3478,
         3512
       ],
       "skins": [],
       "titans": [],
-      "dragon_count": 1,
+      "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
       "order": 133,
@@ -341299,12 +341671,11 @@
         1
       ],
       "dragons": [
-        3518,
-        3526
+        3518
       ],
       "skins": [],
       "titans": [],
-      "dragon_count": 2,
+      "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
       "order": 151,
@@ -346346,7 +346717,7 @@
         377,
         504,
         590,
-        34782
+        34784
       ],
       "dragons": [
         3341,
@@ -346764,12 +347135,11 @@
       ],
       "dragons": [
         3461,
-        3518,
-        3526
+        3518
       ],
       "skins": [],
       "titans": [],
-      "dragon_count": 3,
+      "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
       "is_perk": false
