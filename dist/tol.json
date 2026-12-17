@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:50:44Z",
+  "generated_at": "2026-12-17T14:51:45Z",
   "rarities": [
     {
       "rarity": "C",
@@ -21795,6 +21795,64 @@
         ],
         "stats_boost": 0.23,
         "master_points_boost": 0.4
+      }
+    },
+    {
+      "dragon": {
+        "id": 3478,
+        "name": "Apex of Dusk",
+        "rarity": "H",
+        "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3478_dragon_apexofdusk_3.png",
+        "image_candidates": [
+          "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3478_dragon_apexofdusk_3.png",
+          "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3478_dragon_apexofdusk_3@2x.png",
+          "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3478_dragon_apexofdusk_1@2x.png"
+        ],
+        "popup": {
+          "kind": "dragon",
+          "id": 3478
+        }
+      },
+      "summon": {},
+      "empower": {
+        "dragon": 3478,
+        "id": 3,
+        "master_points_boost": 0.4,
+        "seeds_per_grade": [
+          200,
+          350,
+          550,
+          800,
+          1100
+        ],
+        "stats_boost": 0.23
+      }
+    },
+    {
+      "dragon": {
+        "id": 3479,
+        "name": "Dragon 3479",
+        "rarity": "",
+        "image_url": "",
+        "image_candidates": [],
+        "popup": {
+          "kind": "dragon",
+          "id": 3479
+        }
+      },
+      "summon": {},
+      "empower": {
+        "dragon": 3479,
+        "id": 4,
+        "master_points_boost": 0.4,
+        "seeds_per_grade": [
+          200,
+          350,
+          550,
+          800,
+          1100
+        ],
+        "stats_boost": 0.23
       }
     }
   ],
