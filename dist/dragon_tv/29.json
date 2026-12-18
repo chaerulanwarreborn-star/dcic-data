@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:51:48Z",
+  "generated_at": "2026-12-18T12:48:51Z",
   "collections": [
     {
       "id": 3005,
@@ -58304,25 +58304,17 @@
             },
             {
               "position": 10,
-              "reward_id": 496,
+              "reward_id": 848,
               "rewards": [
                 {
-                  "kind": "chest",
-                  "id": 12267,
-                  "name": "Sea DTV Chest",
+                  "kind": "pet_food_basket",
+                  "size": "m",
+                  "name": "M Pet Food Basket",
                   "amount": 1,
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_557_chest_sea_dtv@2x.png",
-                  "image_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_557_chest_sea_dtv@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_557_chest_sea_dtv@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/557_chest_sea_dtv@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/557_chest_sea_dtv.png",
-                    "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
-                  ],
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pet-food/ui_chest_pet_food_m.png",
                   "popup": {
-                    "kind": "chest",
-                    "id": 12267,
-                    "type": "generic"
+                    "kind": "pet_food_basket",
+                    "id": "m"
                   }
                 }
               ]
@@ -58676,43 +58668,43 @@
           "rewards": [
             {
               "position": 1,
-              "reward_id": 2,
+              "reward_id": 148,
               "rewards": [
                 {
                   "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "type": "event_points",
+                  "key": "ep",
+                  "name": "Event Points",
+                  "amount": 45,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/coin-mix.png"
                 }
               ]
             },
             {
               "position": 2,
-              "reward_id": 2,
+              "reward_id": 148,
               "rewards": [
                 {
                   "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "type": "event_points",
+                  "key": "ep",
+                  "name": "Event Points",
+                  "amount": 45,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/coin-mix.png"
                 }
               ]
             },
             {
               "position": 3,
-              "reward_id": 2,
+              "reward_id": 148,
               "rewards": [
                 {
                   "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "type": "event_points",
+                  "key": "ep",
+                  "name": "Event Points",
+                  "amount": 45,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/coin-mix.png"
                 }
               ]
             },
@@ -58735,24 +58727,24 @@
             },
             {
               "position": 5,
-              "reward_id": 285,
+              "reward_id": 286,
               "rewards": [
                 {
                   "kind": "chest",
-                  "id": 11351,
+                  "id": 11352,
                   "name": "Roulette Chest",
                   "amount": 1,
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_269_chest_food_chest@2x.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_259_chest_roulette_b@2x.png",
                   "image_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_269_chest_food_chest@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_269_chest_food_chest@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/269_chest_food_chest@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/269_chest_food_chest.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_259_chest_roulette_b@2x.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_259_chest_roulette_b@2x.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/259_chest_roulette_b@2x.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/259_chest_roulette_b.png",
                     "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
                   ],
                   "popup": {
                     "kind": "chest",
-                    "id": 11351,
+                    "id": 11352,
                     "type": "generic"
                   }
                 }
@@ -58760,43 +58752,43 @@
             },
             {
               "position": 6,
-              "reward_id": 2,
+              "reward_id": 148,
               "rewards": [
                 {
                   "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "type": "event_points",
+                  "key": "ep",
+                  "name": "Event Points",
+                  "amount": 45,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/coin-mix.png"
                 }
               ]
             },
             {
               "position": 7,
-              "reward_id": 2,
+              "reward_id": 148,
               "rewards": [
                 {
                   "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "type": "event_points",
+                  "key": "ep",
+                  "name": "Event Points",
+                  "amount": 45,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/coin-mix.png"
                 }
               ]
             },
             {
               "position": 8,
-              "reward_id": 2,
+              "reward_id": 148,
               "rewards": [
                 {
                   "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "type": "event_points",
+                  "key": "ep",
+                  "name": "Event Points",
+                  "amount": 45,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/coin-mix.png"
                 }
               ]
             },
@@ -58827,18 +58819,15 @@
             },
             {
               "position": 10,
-              "reward_id": 856,
+              "reward_id": 953,
               "rewards": [
                 {
-                  "kind": "sticker_pack",
-                  "size": "valentine",
-                  "name": "Featured Pack",
-                  "amount": 1,
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/economy_system/ic_stickers_pack_saintvalentine/HD/ic_stickers_pack_saintvalentine.png",
-                  "popup": {
-                    "kind": "sticker_pack",
-                    "id": "valentine"
-                  }
+                  "kind": "resource",
+                  "type": "currency",
+                  "key": "permanent_gacha.legendary",
+                  "name": "Legendary Treasure Key",
+                  "amount": 10,
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/economy_system/ic_gachakey_silver/HD/ic-gachakey-silver-massive.png"
                 }
               ]
             }
@@ -58849,29 +58838,29 @@
           "rewards": [
             {
               "position": 1,
-              "reward_id": 2,
+              "reward_id": 148,
               "rewards": [
                 {
                   "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "type": "event_points",
+                  "key": "ep",
+                  "name": "Event Points",
+                  "amount": 45,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/coin-mix.png"
                 }
               ]
             },
             {
               "position": 2,
-              "reward_id": 2,
+              "reward_id": 148,
               "rewards": [
                 {
                   "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "type": "event_points",
+                  "key": "ep",
+                  "name": "Event Points",
+                  "amount": 45,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/coin-mix.png"
                 }
               ]
             },
@@ -58894,38 +58883,38 @@
             },
             {
               "position": 4,
-              "reward_id": 2,
+              "reward_id": 148,
               "rewards": [
                 {
                   "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "type": "event_points",
+                  "key": "ep",
+                  "name": "Event Points",
+                  "amount": 45,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/coin-mix.png"
                 }
               ]
             },
             {
               "position": 5,
-              "reward_id": 285,
+              "reward_id": 286,
               "rewards": [
                 {
                   "kind": "chest",
-                  "id": 11351,
+                  "id": 11352,
                   "name": "Roulette Chest",
                   "amount": 1,
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_269_chest_food_chest@2x.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_259_chest_roulette_b@2x.png",
                   "image_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_269_chest_food_chest@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_269_chest_food_chest@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/269_chest_food_chest@2x.png",
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/269_chest_food_chest.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_259_chest_roulette_b@2x.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_259_chest_roulette_b@2x.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/259_chest_roulette_b@2x.png",
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/259_chest_roulette_b.png",
                     "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
                   ],
                   "popup": {
                     "kind": "chest",
-                    "id": 11351,
+                    "id": 11352,
                     "type": "generic"
                   }
                 }
@@ -58933,43 +58922,43 @@
             },
             {
               "position": 6,
-              "reward_id": 2,
+              "reward_id": 148,
               "rewards": [
                 {
                   "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "type": "event_points",
+                  "key": "ep",
+                  "name": "Event Points",
+                  "amount": 45,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/coin-mix.png"
                 }
               ]
             },
             {
               "position": 7,
-              "reward_id": 2,
+              "reward_id": 148,
               "rewards": [
                 {
                   "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "type": "event_points",
+                  "key": "ep",
+                  "name": "Event Points",
+                  "amount": 45,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/coin-mix.png"
                 }
               ]
             },
             {
               "position": 8,
-              "reward_id": 2,
+              "reward_id": 148,
               "rewards": [
                 {
                   "kind": "resource",
-                  "type": "food",
-                  "key": "f",
-                  "name": "Food",
-                  "amount": 2000,
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
+                  "type": "event_points",
+                  "key": "ep",
+                  "name": "Event Points",
+                  "amount": 45,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/coin-mix.png"
                 }
               ]
             },

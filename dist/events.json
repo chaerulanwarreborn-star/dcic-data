@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T14:51:21.203877Z",
+  "generated_at": "2026-12-18T12:48:22.308594Z",
   "source_file": "game_config.json",
-  "event_count": 86,
+  "event_count": 89,
   "events": [
     {
       "key": "event_island:1",
@@ -3510,8 +3510,8 @@
         }
       ],
       "featured_dragon_count": 5,
-      "building_id": 912,
-      "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_0904_lighthouse_island@2x.png",
+      "building_id": 11058,
+      "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_10042_blizzardsecondary_island@2x.png",
       "asset_zip": "/mobile/ui/fog_islands/fi_arctic.zip"
     },
     {
@@ -3570,6 +3570,178 @@
       "building_id": 398,
       "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_0398_winterfarm_island_c@2x.png",
       "asset_zip": "/mobile/ui/grid_islands/gi_frost_conspiracy.zip"
+    },
+    {
+      "key": "tower_island:328",
+      "id": 328,
+      "type": "tower_island",
+      "variant": "tower_island",
+      "type_label": "Tower Island",
+      "title": "Norse Gods Tower Island",
+      "subtitle": "",
+      "start_ts": 1799924400,
+      "end_ts": 1800183600,
+      "start_iso": "2027-01-14T11:00:00Z",
+      "end_iso": "2027-01-17T11:00:00Z",
+      "guide": "/p/tower-island-guide.html?id=328",
+      "schedule_source": "game_config",
+      "source_section": "tower_island",
+      "featured_dragons": [
+        {
+          "id": 2403,
+          "name": "Creation Dragon",
+          "rarity": "L",
+          "img_name": "2403_dragon_creation",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2403_dragon_creation_3.png"
+        },
+        {
+          "id": 2993,
+          "name": "Tree of Life Dragon",
+          "rarity": "L",
+          "img_name": "2993_dragon_treeoflife",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2993_dragon_treeoflife_3.png"
+        },
+        {
+          "id": 1075,
+          "name": "Pure Sea Dragon",
+          "rarity": "E",
+          "img_name": "1075_dragon_water_pure_b",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1075_dragon_water_pure_b_3.png"
+        },
+        {
+          "id": 2244,
+          "name": "Troll Dragon",
+          "rarity": "V",
+          "img_name": "2244_dragon_troll",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2244_dragon_troll_3.png"
+        },
+        {
+          "id": 1040,
+          "name": "Dark Dragon",
+          "rarity": "R",
+          "img_name": "1040_dragon_dark_c",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1040_dragon_dark_c_3.png"
+        }
+      ],
+      "featured_dragon_count": 5,
+      "building_id": 10177,
+      "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_10177_glacial_secondary_island@2x.png",
+      "asset_zip": "/mobile/ui/tower_islands/ti_norsegods_b.zip"
+    },
+    {
+      "key": "heroic_race:325",
+      "id": 325,
+      "type": "heroic_race",
+      "variant": "heroic_race",
+      "type_label": "Heroic Race",
+      "title": "High Flamewarden Heroic Race",
+      "subtitle": "",
+      "start_ts": 1799924400,
+      "end_ts": 1800874800,
+      "start_iso": "2027-01-14T11:00:00Z",
+      "end_iso": "2027-01-25T11:00:00Z",
+      "guide": "/p/heroic-race-guide.html?id=325",
+      "schedule_source": "game_config",
+      "source_section": "heroic_races",
+      "featured_dragons": [
+        {
+          "id": 3528,
+          "name": "High Flamewarden",
+          "rarity": "H",
+          "img_name": "3526_dragon_snowmeltphoenix",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png"
+        },
+        {
+          "id": 3518,
+          "name": "High Drake Frost",
+          "rarity": "H",
+          "img_name": "3518_dragon_highdrakefrost",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3518_dragon_highdrakefrost_3.png"
+        },
+        {
+          "id": 3127,
+          "name": "Impostor Dragon",
+          "rarity": "L",
+          "img_name": "3127_dragon_impostor",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3127_dragon_impostor_3.png"
+        },
+        {
+          "id": 1963,
+          "name": "Nice Dragon",
+          "rarity": "E",
+          "img_name": "1963_dragon_nice",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1963_dragon_nice_3.png"
+        },
+        {
+          "id": 2203,
+          "name": "Vibrant Dragon",
+          "rarity": "V",
+          "img_name": "2203_dragon_vibrant",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2203_dragon_vibrant_3.png"
+        }
+      ],
+      "featured_dragon_count": 5,
+      "building_id": 11088,
+      "building_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/items/buildings/0837_heroic_island_generic.png",
+      "featured_dragon_id": 3528,
+      "asset_zip": "/mobile/ui/heroicraces_islands/hr_firstlight_race.zip"
+    },
+    {
+      "key": "fog_island:327",
+      "id": 327,
+      "type": "fog_island",
+      "variant": "fog_island",
+      "type_label": "Fog Island",
+      "title": "Fae Castle Fog Island",
+      "subtitle": "",
+      "start_ts": 1800529200,
+      "end_ts": 1800874800,
+      "start_iso": "2027-01-21T11:00:00Z",
+      "end_iso": "2027-01-25T11:00:00Z",
+      "guide": "/p/fog-island-guide.html?id=327",
+      "schedule_source": "game_config",
+      "source_section": "fog_island",
+      "featured_dragons": [
+        {
+          "id": 2865,
+          "name": "Ramsey Dragon",
+          "rarity": "L",
+          "img_name": "2865_dragon_ramsey",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2865_dragon_ramsey_3.png"
+        },
+        {
+          "id": 2065,
+          "name": "Pollution Dragon",
+          "rarity": "E",
+          "img_name": "2065_dragon_pollution",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2065_dragon_pollution_3.png"
+        },
+        {
+          "id": 1482,
+          "name": "Recycling Dragon",
+          "rarity": "V",
+          "img_name": "1482_dragon_recycling",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1482_dragon_recycling_3.png"
+        },
+        {
+          "id": 1447,
+          "name": "Mermaid Dragon",
+          "rarity": "R",
+          "img_name": "1447_dragon_mermaid",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1447_dragon_mermaid_3.png"
+        },
+        {
+          "id": 1039,
+          "name": "Metal Dragon",
+          "rarity": "C",
+          "img_name": "1039_dragon_metal_c",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_1039_dragon_metal_c_3.png"
+        }
+      ],
+      "featured_dragon_count": 5,
+      "building_id": 10129,
+      "building_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/buildings/ui_island_fae_queen_castle_b@2x.png",
+      "asset_zip": "/mobile/ui/fog_islands/fi_fae_castle_c.zip"
     }
   ],
   "warnings": [
@@ -3583,6 +3755,7 @@
     "Skipped maze_island:327: incomplete schedule start=0, end=0. Child paths indicate end_ts=1795690800 (2026-11-26T11:00:00Z), but start is missing.",
     "Skipped maze_island:330: incomplete schedule start=0, end=0. Child paths indicate end_ts=1796900400 (2026-12-10T11:00:00Z), but start is missing.",
     "Skipped maze_island:331: incomplete schedule start=0, end=0. Child paths indicate end_ts=1799319600 (2027-01-07T11:00:00Z), but start is missing.",
+    "Skipped maze_island:332: incomplete schedule start=0, end=0. Child paths indicate end_ts=1800529200 (2027-01-21T11:00:00Z), but start is missing.",
     "Skipped event_island:37: incomplete schedule start=0, end=1.",
     "Skipped event_island:38: incomplete schedule start=0, end=1.",
     "Skipped event_island:39: incomplete schedule start=0, end=1.",

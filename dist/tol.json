@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:51:45Z",
+  "generated_at": "2026-12-18T12:48:47Z",
   "rarities": [
     {
       "rarity": "C",
@@ -21831,10 +21831,14 @@
     {
       "dragon": {
         "id": 3479,
-        "name": "Dragon 3479",
-        "rarity": "",
-        "image_url": "",
-        "image_candidates": [],
+        "name": "Apex of Night Dragon",
+        "rarity": "H",
+        "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3479_dragon_apexofnightreveal1_3.png",
+        "image_candidates": [
+          "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3479_dragon_apexofnightreveal1_3.png",
+          "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3479_dragon_apexofnightreveal1_3@2x.png",
+          "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3479_dragon_apexofnightreveal1_1@2x.png"
+        ],
         "popup": {
           "kind": "dragon",
           "id": 3479
@@ -23234,7 +23238,8 @@
     3519,
     3508,
     3518,
-    3515
+    3515,
+    3479
   ],
   "recall": [
     {

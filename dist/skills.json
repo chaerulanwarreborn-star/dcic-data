@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T14:51:55Z",
+  "generated_at": "2026-12-18T12:49:01Z",
   "schema_version": 3,
-  "count": 654,
-  "linked_count": 342,
-  "attack_count": 1836,
-  "skilled_attack_count": 760,
-  "passive_count": 220,
-  "effect_count": 835,
+  "count": 664,
+  "linked_count": 346,
+  "attack_count": 1845,
+  "skilled_attack_count": 765,
+  "passive_count": 225,
+  "effect_count": 843,
   "world_count": 8,
   "status_icons": [
     "asset:skills-icon/effects/ic-status-silence.png",
@@ -29715,7 +29715,7 @@
         "hypno",
         "vip"
       ],
-      2259,
+      2261,
       [
         "i",
         "pu",
@@ -29895,7 +29895,7 @@
     "3528": [
       "High Flamewarden",
       "H",
-      "3528_dragon_flamewarden",
+      "3526_dragon_snowmeltphoenix",
       [],
       0,
       [
@@ -29903,6 +29903,21 @@
         "el",
         "e",
         "f"
+      ]
+    ],
+    "3479": [
+      "Apex of Night Dragon",
+      "H",
+      "3479_dragon_apexofnightreveal1",
+      [
+        "vip"
+      ],
+      0,
+      [
+        "d",
+        "d",
+        "d",
+        "d"
       ]
     ]
   },
@@ -40225,12 +40240,12 @@
       "skins": [
         [
           3049,
-          "b",
+          "t",
           3141
         ],
         [
           3049,
-          "t",
+          "b",
           3141
         ]
       ],
@@ -40378,12 +40393,12 @@
       "skins": [
         [
           3048,
-          "b",
+          "t",
           3191
         ],
         [
           3048,
-          "t",
+          "b",
           3191
         ]
       ],
@@ -40739,12 +40754,12 @@
       "skins": [
         [
           3109,
-          "b",
+          "t",
           334
         ],
         [
           3109,
-          "t",
+          "b",
           334
         ]
       ],
@@ -41120,12 +41135,12 @@
       "skins": [
         [
           3058,
-          "b",
+          "t",
           3661
         ],
         [
           3058,
-          "t",
+          "b",
           3661
         ]
       ],
@@ -41633,13 +41648,13 @@
       "skins": [
         [
           3066,
-          "b",
-          5321
+          "t",
+          5361
         ],
         [
           3066,
-          "t",
-          5361
+          "b",
+          5321
         ]
       ],
       "titan_count": 0,
@@ -45186,22 +45201,22 @@
       "skins": [
         [
           3104,
-          "b",
+          "t",
           749
         ],
         [
           3104,
-          "t",
+          "b",
           749
         ],
         [
           3112,
-          "b",
+          "t",
           771
         ],
         [
           3112,
-          "t",
+          "b",
           771
         ]
       ],
@@ -45525,12 +45540,12 @@
       "skins": [
         [
           3090,
-          "b",
+          "t",
           6871
         ],
         [
           3090,
-          "t",
+          "b",
           6871
         ]
       ],
@@ -45695,12 +45710,12 @@
       "skins": [
         [
           3091,
-          "b",
+          "t",
           6941
         ],
         [
           3091,
-          "t",
+          "b",
           6941
         ]
       ],
@@ -45789,12 +45804,12 @@
       "skins": [
         [
           3096,
-          "b",
+          "t",
           7101
         ],
         [
           3096,
-          "t",
+          "b",
           7101
         ]
       ],
@@ -45866,12 +45881,12 @@
       "skins": [
         [
           3097,
-          "b",
+          "t",
           7111
         ],
         [
           3097,
-          "t",
+          "b",
           7111
         ]
       ],
@@ -45954,12 +45969,12 @@
       "skins": [
         [
           3088,
-          "b",
+          "t",
           6801
         ],
         [
           3088,
-          "t",
+          "b",
           6801
         ]
       ],
@@ -46115,12 +46130,12 @@
       "skins": [
         [
           3099,
-          "b",
+          "t",
           7281
         ],
         [
           3099,
-          "t",
+          "b",
           7281
         ]
       ],
@@ -46192,12 +46207,12 @@
       "skins": [
         [
           3099,
-          "b",
+          "t",
           7291
         ],
         [
           3099,
-          "t",
+          "b",
           7291
         ]
       ],
@@ -46614,12 +46629,12 @@
       "skins": [
         [
           3115,
-          "b",
+          "t",
           794
         ],
         [
           3115,
-          "t",
+          "b",
           794
         ]
       ],
@@ -46865,12 +46880,12 @@
       "skins": [
         [
           3116,
-          "b",
+          "t",
           804
         ],
         [
           3116,
-          "t",
+          "b",
           804
         ]
       ],
@@ -47121,12 +47136,12 @@
       "skins": [
         [
           3118,
-          "b",
+          "t",
           824
         ],
         [
           3118,
-          "t",
+          "b",
           824
         ]
       ],
@@ -47694,12 +47709,12 @@
       "skins": [
         [
           3220,
-          "b",
+          "t",
           846
         ],
         [
           3220,
-          "t",
+          "b",
           846
         ]
       ],
@@ -47982,12 +47997,12 @@
       "skins": [
         [
           3222,
-          "b",
+          "t",
           869
         ],
         [
           3222,
-          "t",
+          "b",
           869
         ]
       ],
@@ -48159,12 +48174,12 @@
       "skins": [
         [
           3223,
-          "b",
+          "t",
           879
         ],
         [
           3223,
-          "t",
+          "b",
           879
         ]
       ],
@@ -48235,12 +48250,12 @@
       "skins": [
         [
           3224,
-          "b",
+          "t",
           880
         ],
         [
           3224,
-          "t",
+          "b",
           880
         ]
       ],
@@ -48474,12 +48489,12 @@
       "skins": [
         [
           3111,
-          "b",
+          "t",
           861
         ],
         [
           3111,
-          "t",
+          "b",
           861
         ]
       ],
@@ -49077,12 +49092,12 @@
       "skins": [
         [
           3230,
-          "b",
+          "t",
           4281
         ],
         [
           3230,
-          "t",
+          "b",
           4281
         ]
       ],
@@ -49169,12 +49184,12 @@
       "skins": [
         [
           3227,
-          "b",
+          "t",
           910
         ],
         [
           3227,
-          "t",
+          "b",
           910
         ]
       ],
@@ -49383,12 +49398,12 @@
       "skins": [
         [
           3228,
-          "b",
+          "t",
           913
         ],
         [
           3228,
-          "t",
+          "b",
           913
         ]
       ],
@@ -49779,12 +49794,12 @@
       "skins": [
         [
           3056,
-          "b",
+          "t",
           2711
         ],
         [
           3056,
-          "t",
+          "b",
           2711
         ]
       ],
@@ -49855,12 +49870,12 @@
       "skins": [
         [
           3063,
-          "b",
+          "t",
           5061
         ],
         [
           3063,
-          "t",
+          "b",
           5061
         ]
       ],
@@ -50013,12 +50028,12 @@
       "skins": [
         [
           3062,
-          "b",
+          "t",
           5051
         ],
         [
           3062,
-          "t",
+          "b",
           5051
         ]
       ],
@@ -50166,12 +50181,12 @@
       "skins": [
         [
           3070,
-          "b",
+          "t",
           5991
         ],
         [
           3070,
-          "t",
+          "b",
           5991
         ],
         [
@@ -50487,12 +50502,12 @@
       "skins": [
         [
           3074,
-          "b",
+          "t",
           6251
         ],
         [
           3074,
-          "t",
+          "b",
           6251
         ]
       ],
@@ -50562,12 +50577,12 @@
       "skins": [
         [
           3075,
-          "b",
+          "t",
           2831
         ],
         [
           3075,
-          "t",
+          "b",
           2831
         ]
       ],
@@ -50793,12 +50808,12 @@
       "skins": [
         [
           3084,
-          "b",
+          "t",
           6591
         ],
         [
           3084,
-          "t",
+          "b",
           6591
         ]
       ],
@@ -50868,12 +50883,12 @@
       "skins": [
         [
           3085,
-          "b",
+          "t",
           6631
         ],
         [
           3085,
-          "t",
+          "b",
           6631
         ]
       ],
@@ -50943,12 +50958,12 @@
       "skins": [
         [
           3078,
-          "b",
+          "t",
           6351
         ],
         [
           3078,
-          "t",
+          "b",
           6351
         ]
       ],
@@ -51018,12 +51033,12 @@
       "skins": [
         [
           3079,
-          "b",
+          "t",
           6371
         ],
         [
           3079,
-          "t",
+          "b",
           6371
         ]
       ],
@@ -51091,12 +51106,12 @@
       "skins": [
         [
           3080,
-          "b",
+          "t",
           6411
         ],
         [
           3080,
-          "t",
+          "b",
           6411
         ]
       ],
@@ -51179,12 +51194,12 @@
       "skins": [
         [
           3081,
-          "b",
+          "t",
           6421
         ],
         [
           3081,
-          "t",
+          "b",
           6421
         ]
       ],
@@ -51339,12 +51354,12 @@
       "skins": [
         [
           3087,
-          "b",
+          "t",
           6741
         ],
         [
           3087,
-          "t",
+          "b",
           6741
         ]
       ],
@@ -51414,12 +51429,12 @@
       "skins": [
         [
           3093,
-          "b",
+          "t",
           6981
         ],
         [
           3093,
-          "t",
+          "b",
           6981
         ]
       ],
@@ -51588,12 +51603,12 @@
       "skins": [
         [
           3094,
-          "b",
+          "t",
           7091
         ],
         [
           3094,
-          "t",
+          "b",
           7091
         ]
       ],
@@ -51680,12 +51695,12 @@
       "skins": [
         [
           3094,
-          "b",
+          "t",
           7051
         ],
         [
           3094,
-          "t",
+          "b",
           7051
         ]
       ],
@@ -51755,12 +51770,12 @@
       "skins": [
         [
           3108,
-          "b",
+          "t",
           7611
         ],
         [
           3108,
-          "t",
+          "b",
           7611
         ]
       ],
@@ -51847,12 +51862,12 @@
       "skins": [
         [
           3107,
-          "b",
+          "t",
           7601
         ],
         [
           3107,
-          "t",
+          "b",
           7601
         ]
       ],
@@ -51940,12 +51955,12 @@
       "skins": [
         [
           3100,
-          "b",
+          "t",
           7311
         ],
         [
           3100,
-          "t",
+          "b",
           7311
         ]
       ],
@@ -52015,12 +52030,12 @@
       "skins": [
         [
           3100,
-          "b",
+          "t",
           7321
         ],
         [
           3100,
-          "t",
+          "b",
           7321
         ]
       ],
@@ -52088,12 +52103,12 @@
       "skins": [
         [
           3098,
-          "b",
+          "t",
           7161
         ],
         [
           3098,
-          "t",
+          "b",
           7161
         ]
       ],
@@ -52163,12 +52178,12 @@
       "skins": [
         [
           3103,
-          "b",
+          "t",
           7451
         ],
         [
           3103,
-          "t",
+          "b",
           7451
         ]
       ],
@@ -54573,12 +54588,12 @@
       "skins": [
         [
           3253,
-          "b",
+          "t",
           1018
         ],
         [
           3253,
-          "t",
+          "b",
           1018
         ]
       ],
@@ -55314,12 +55329,12 @@
       "skins": [
         [
           3260,
-          "b",
+          "t",
           1043
         ],
         [
           3260,
-          "t",
+          "b",
           1043
         ]
       ],
@@ -56103,12 +56118,12 @@
       "skins": [
         [
           3265,
-          "b",
+          "t",
           1076
         ],
         [
           3265,
-          "t",
+          "b",
           1076
         ]
       ],
@@ -56176,12 +56191,12 @@
       "skins": [
         [
           3265,
-          "b",
+          "t",
           1078
         ],
         [
           3265,
-          "t",
+          "b",
           1078
         ]
       ],
@@ -57275,12 +57290,12 @@
       "skins": [
         [
           3276,
-          "b",
+          "t",
           1102
         ],
         [
           3276,
-          "t",
+          "b",
           1102
         ]
       ],
@@ -57371,12 +57386,12 @@
       "skins": [
         [
           3278,
-          "b",
+          "t",
           1065
         ],
         [
           3278,
-          "t",
+          "b",
           1065
         ]
       ],
@@ -57461,12 +57476,12 @@
       "skins": [
         [
           3276,
-          "b",
+          "t",
           1101
         ],
         [
           3276,
-          "t",
+          "b",
           1101
         ]
       ],
@@ -58110,12 +58125,12 @@
       "skins": [
         [
           3341,
-          "b",
+          "t",
           9901
         ],
         [
           3341,
-          "t",
+          "b",
           9901
         ]
       ],
@@ -58793,22 +58808,22 @@
         ],
         [
           3385,
-          "b",
+          "t",
           1264
         ],
         [
           3385,
-          "t",
+          "b",
           1264
         ],
         [
           3402,
-          "b",
+          "t",
           1250
         ],
         [
           3402,
-          "t",
+          "b",
           1250
         ]
       ],
@@ -59054,12 +59069,12 @@
       "skins": [
         [
           3381,
-          "b",
+          "t",
           1465
         ],
         [
           3381,
-          "t",
+          "b",
           1465
         ]
       ],
@@ -59462,12 +59477,12 @@
       "skins": [
         [
           3290,
-          "b",
+          "t",
           1323
         ],
         [
           3290,
-          "t",
+          "b",
           1323
         ]
       ],
@@ -63043,12 +63058,12 @@
       "skins": [
         [
           3317,
-          "b",
+          "t",
           1335
         ],
         [
           3317,
-          "t",
+          "b",
           1335
         ]
       ],
@@ -63178,12 +63193,12 @@
       "skins": [
         [
           3318,
-          "b",
+          "t",
           1338
         ],
         [
           3318,
-          "t",
+          "b",
           1338
         ]
       ],
@@ -66776,12 +66791,12 @@
       "skins": [
         [
           3351,
-          "b",
+          "t",
           1371
         ],
         [
           3351,
-          "t",
+          "b",
           1371
         ]
       ],
@@ -66934,12 +66949,12 @@
       "skins": [
         [
           3352,
-          "b",
+          "t",
           1372
         ],
         [
           3352,
-          "t",
+          "b",
           1372
         ]
       ],
@@ -67009,12 +67024,12 @@
       "skins": [
         [
           3354,
-          "b",
+          "t",
           1374
         ],
         [
           3354,
-          "t",
+          "b",
           1374
         ]
       ],
@@ -67179,12 +67194,12 @@
       "skins": [
         [
           3353,
-          "b",
+          "t",
           1376
         ],
         [
           3353,
-          "t",
+          "b",
           1376
         ]
       ],
@@ -67466,12 +67481,12 @@
       "skins": [
         [
           3360,
-          "b",
+          "t",
           1444
         ],
         [
           3360,
-          "t",
+          "b",
           1444
         ]
       ],
@@ -67927,32 +67942,32 @@
       "skins": [
         [
           3392,
-          "b",
+          "t",
           1430
         ],
         [
           3392,
-          "t",
+          "b",
           1430
         ],
         [
           3410,
-          "b",
+          "t",
           1433
         ],
         [
           3410,
-          "t",
+          "b",
           1433
         ],
         [
           3436,
-          "b",
+          "t",
           1635
         ],
         [
           3436,
-          "t",
+          "b",
           1635
         ]
       ],
@@ -68610,12 +68625,12 @@
       "skins": [
         [
           3362,
-          "b",
+          "t",
           1443
         ],
         [
           3362,
-          "t",
+          "b",
           1443
         ]
       ],
@@ -69743,12 +69758,12 @@
       "skins": [
         [
           3394,
-          "b",
+          "t",
           347707
         ],
         [
           3394,
-          "t",
+          "b",
           347707
         ]
       ],
@@ -71709,12 +71724,12 @@
       "skins": [
         [
           3372,
-          "b",
+          "t",
           1457
         ],
         [
           3372,
-          "t",
+          "b",
           1457
         ]
       ],
@@ -72431,12 +72446,12 @@
       "skins": [
         [
           3376,
-          "b",
+          "t",
           1464
         ],
         [
           3376,
-          "t",
+          "b",
           1464
         ]
       ],
@@ -74467,12 +74482,12 @@
       "skins": [
         [
           3395,
-          "b",
+          "t",
           1483
         ],
         [
           3395,
-          "t",
+          "b",
           1483
         ]
       ],
@@ -82445,12 +82460,12 @@
       "skins": [
         [
           3417,
-          "b",
+          "t",
           1602
         ],
         [
           3417,
-          "t",
+          "b",
           1602
         ]
       ],
@@ -83297,12 +83312,12 @@
       "skins": [
         [
           3421,
-          "b",
+          "t",
           1610
         ],
         [
           3421,
-          "t",
+          "b",
           1610
         ]
       ],
@@ -83924,12 +83939,12 @@
       "skins": [
         [
           3423,
-          "b",
+          "t",
           1618
         ],
         [
           3423,
-          "t",
+          "b",
           1618
         ]
       ],
@@ -87901,12 +87916,12 @@
       "skins": [
         [
           3407,
-          "b",
+          "t",
           1702
         ],
         [
           3407,
-          "t",
+          "b",
           1702
         ]
       ],
@@ -88244,12 +88259,12 @@
       "skins": [
         [
           3460,
-          "b",
+          "t",
           1706
         ],
         [
           3460,
-          "t",
+          "b",
           1706
         ]
       ],
@@ -88373,12 +88388,12 @@
       "skins": [
         [
           3459,
-          "b",
+          "t",
           1705
         ],
         [
           3459,
-          "t",
+          "b",
           1705
         ]
       ],
@@ -88828,6 +88843,756 @@
       "categories": [
         "Control & Tempo",
         "Recovery",
+        "Support"
+      ],
+      "is_perk": false
+    },
+    {
+      "id": 34791,
+      "order": 654,
+      "name": "tid_skill_name_apexofnight_active_1",
+      "description": "tid_skill_description_apexofnight_active_1",
+      "cooldown": 2,
+      "effects": [
+        {
+          "id": 347911,
+          "type": "DAMAGE",
+          "target": "ENEMY",
+          "hit_chance": 1,
+          "parameters": {
+            "damage": 2000,
+            "multiplier": 1.5
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": []
+        }
+      ],
+      "effect_types": [
+        "DAMAGE"
+      ],
+      "targets": [
+        "ENEMY"
+      ],
+      "move_types": [
+        "basic",
+        "trained"
+      ],
+      "elements": [
+        "d"
+      ],
+      "element_names": [
+        "Dark"
+      ],
+      "attack_ids": [
+        347901
+      ],
+      "passive_ids": [],
+      "post_ids": [],
+      "aura_ids": [],
+      "status_icons": [],
+      "usage_count": 2,
+      "dragon_count": 1,
+      "skin_count": 0,
+      "dragons": [
+        [
+          3479,
+          "b",
+          347901,
+          2800
+        ],
+        [
+          3479,
+          "t",
+          347901,
+          2800
+        ]
+      ],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "icon": "active",
+      "icons": [
+        "active"
+      ],
+      "icon_source": "rules",
+      "kinds": [
+        "active"
+      ],
+      "categories": [
+        "Offense"
+      ],
+      "is_perk": false
+    },
+    {
+      "id": 34793,
+      "order": 655,
+      "name": "tid_skill_name_apexofnight_passive_1",
+      "description": "tid_skill_description_apexofnight_passive_1",
+      "cooldown": 0,
+      "effects": [
+        {
+          "id": 347931,
+          "type": "MEGA_CRIT",
+          "target": "ENEMY_TEAM",
+          "hit_chance": 1,
+          "parameters": {
+            "benchDragonsDamagePercentage": 0.4,
+            "bonusDamagePercentage": 1.25,
+            "maxBenchTargets": 2,
+            "benchTargetMode": "sequential",
+            "fg_vfx_screen_effectname": "megacrit_speedlines",
+            "vfx_text_effectname": "megacrit_skill"
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": []
+        }
+      ],
+      "effect_types": [
+        "MEGA_CRIT"
+      ],
+      "targets": [
+        "ENEMY_TEAM"
+      ],
+      "move_types": [
+        "passive"
+      ],
+      "elements": [],
+      "element_names": [],
+      "attack_ids": [],
+      "passive_ids": [
+        347931
+      ],
+      "post_ids": [],
+      "aura_ids": [],
+      "status_icons": [],
+      "usage_count": 1,
+      "dragon_count": 1,
+      "skin_count": 0,
+      "dragons": [
+        [
+          3479,
+          "p",
+          347931,
+          null
+        ]
+      ],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "icon": "mix",
+      "icons": [
+        "mix"
+      ],
+      "icon_source": "rules",
+      "kinds": [
+        "mix"
+      ],
+      "categories": [
+        "Offense"
+      ],
+      "is_perk": false
+    },
+    {
+      "id": 34794,
+      "order": 656,
+      "name": "tid_skill_name_apexofnight_passive_2",
+      "description": "tid_skill_description_apexofnight_passive_2",
+      "cooldown": 0,
+      "effects": [
+        {
+          "id": 347941,
+          "type": "REINCARNATION",
+          "target": "ALLY_TEAM",
+          "hit_chance": 1,
+          "parameters": {
+            "healPercent": 0.7
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": []
+        }
+      ],
+      "effect_types": [
+        "REINCARNATION"
+      ],
+      "targets": [
+        "ALLY_TEAM"
+      ],
+      "move_types": [
+        "passive"
+      ],
+      "elements": [],
+      "element_names": [],
+      "attack_ids": [],
+      "passive_ids": [
+        347942
+      ],
+      "post_ids": [],
+      "aura_ids": [],
+      "status_icons": [],
+      "usage_count": 1,
+      "dragon_count": 1,
+      "skin_count": 0,
+      "dragons": [
+        [
+          3479,
+          "p",
+          347942,
+          null
+        ]
+      ],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "icon": "passive",
+      "icons": [
+        "passive"
+      ],
+      "icon_source": "rules",
+      "kinds": [
+        "passive"
+      ],
+      "categories": [
+        "Revival",
+        "Recovery",
+        "Support"
+      ],
+      "is_perk": false
+    },
+    {
+      "id": 34792,
+      "order": 657,
+      "name": "tid_skill_name_apexofnight_active_2",
+      "description": "tid_skill_description_apexofnight_active_2",
+      "cooldown": 3,
+      "effects": [
+        {
+          "id": 347921,
+          "type": "DAMAGE",
+          "target": "ENEMY",
+          "hit_chance": 1,
+          "parameters": {
+            "damage": 2000,
+            "multiplier": 1.5
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": []
+        }
+      ],
+      "effect_types": [
+        "DAMAGE"
+      ],
+      "targets": [
+        "ENEMY"
+      ],
+      "move_types": [
+        "basic",
+        "trained"
+      ],
+      "elements": [
+        "ph"
+      ],
+      "element_names": [
+        "Physical"
+      ],
+      "attack_ids": [
+        347902
+      ],
+      "passive_ids": [],
+      "post_ids": [],
+      "aura_ids": [],
+      "status_icons": [],
+      "usage_count": 2,
+      "dragon_count": 1,
+      "skin_count": 0,
+      "dragons": [
+        [
+          3479,
+          "b",
+          347902,
+          2700
+        ],
+        [
+          3479,
+          "t",
+          347902,
+          2700
+        ]
+      ],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "icon": "active",
+      "icons": [
+        "active"
+      ],
+      "icon_source": "rules",
+      "kinds": [
+        "active"
+      ],
+      "categories": [
+        "Offense"
+      ],
+      "is_perk": false
+    },
+    {
+      "id": 641,
+      "order": 658,
+      "name": "Staff of Ferocity+",
+      "description": "Steals life points from the opponent",
+      "cooldown": 2,
+      "effects": [
+        {
+          "id": 550,
+          "type": "LIFE_STEAL",
+          "target": "ENEMY",
+          "hit_chance": 1,
+          "parameters": {
+            "damage": 2100,
+            "multiplier": 1.2,
+            "lifeSteal": 1,
+            "waitTime": 500,
+            "counterAttackEffectName": "plasma_skill_impact"
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": []
+        }
+      ],
+      "effect_types": [
+        "LIFE_STEAL"
+      ],
+      "targets": [
+        "ENEMY"
+      ],
+      "move_types": [],
+      "elements": [
+        "pr"
+      ],
+      "element_names": [
+        "Primal"
+      ],
+      "attack_ids": [
+        1717
+      ],
+      "passive_ids": [],
+      "post_ids": [],
+      "aura_ids": [],
+      "status_icons": [],
+      "usage_count": 0,
+      "dragon_count": 0,
+      "skin_count": 0,
+      "dragons": [],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "icon": "active",
+      "icons": [
+        "active"
+      ],
+      "icon_source": "rules",
+      "kinds": [
+        "active"
+      ],
+      "categories": [
+        "Offense",
+        "Recovery"
+      ],
+      "is_perk": false
+    },
+    {
+      "id": 642,
+      "order": 659,
+      "name": "Mech Scepter",
+      "description": "A heavy, shield-breaking blow that trades power for exhaustion.",
+      "cooldown": 3,
+      "effects": [
+        {
+          "id": 529,
+          "type": "OVERDRIVE",
+          "target": "ENEMY",
+          "hit_chance": 1,
+          "parameters": {
+            "damage": 2100,
+            "multiplier": 1.8,
+            "shieldMultiplier": 0.7,
+            "armorMultiplier": 1.5,
+            "carryDamage": true,
+            "avoidSkills": [
+              "VENGEFUL",
+              "EVASION",
+              "SHIELD"
+            ],
+            "destroySkills": [
+              "SHIELD",
+              "BUNKER"
+            ],
+            "vfx": ""
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": []
+        },
+        {
+          "id": 528,
+          "type": "GIVE_PASSIVE",
+          "target": "SELF",
+          "hit_chance": 1,
+          "parameters": {
+            "passiveIds": [
+              90
+            ],
+            "numPassives": 1,
+            "passiveStacks": true,
+            "numStacks": 1,
+            "maxStacks": 1,
+            "vfx": "",
+            "addRandomly": false
+          },
+          "trigger": [],
+          "passives": [
+            90
+          ],
+          "auras": []
+        }
+      ],
+      "effect_types": [
+        "GIVE_PASSIVE",
+        "OVERDRIVE"
+      ],
+      "targets": [
+        "ENEMY",
+        "SELF"
+      ],
+      "move_types": [],
+      "elements": [
+        "i"
+      ],
+      "element_names": [
+        "Ice"
+      ],
+      "attack_ids": [
+        1718
+      ],
+      "passive_ids": [],
+      "post_ids": [],
+      "aura_ids": [],
+      "status_icons": [
+        5
+      ],
+      "usage_count": 0,
+      "dragon_count": 0,
+      "skin_count": 0,
+      "dragons": [],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "icon": "active",
+      "icons": [
+        "active"
+      ],
+      "icon_source": "rules",
+      "kinds": [
+        "active"
+      ],
+      "categories": [
+        "Offense"
+      ],
+      "is_perk": false
+    },
+    {
+      "id": 643,
+      "order": 660,
+      "name": "tid_skill_name_hypnomindbreak_mindbreak_passive",
+      "description": "Mindbroken dragons have a chance to misdirect their skills for a few turns.",
+      "cooldown": 0,
+      "effects": [
+        {
+          "id": 937,
+          "type": "MINDBREAK",
+          "target": "SELF",
+          "hit_chance": 1,
+          "parameters": {
+            "procChance": 0.3,
+            "duration": 3,
+            "vfx": "mindbreak_skill_apply",
+            "missTid": "tid_miss",
+            "calloutTid": "tid_minbreak"
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": []
+        }
+      ],
+      "effect_types": [
+        "MINDBREAK"
+      ],
+      "targets": [
+        "SELF"
+      ],
+      "move_types": [],
+      "elements": [],
+      "element_names": [],
+      "attack_ids": [],
+      "passive_ids": [
+        148
+      ],
+      "post_ids": [],
+      "aura_ids": [],
+      "status_icons": [
+        8
+      ],
+      "usage_count": 0,
+      "dragon_count": 0,
+      "skin_count": 0,
+      "dragons": [],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "icon": "passive",
+      "icons": [
+        "passive"
+      ],
+      "icon_source": "rules",
+      "kinds": [
+        "passive"
+      ],
+      "categories": [
+        "Control & Tempo",
+        "Debuff"
+      ],
+      "is_perk": false
+    },
+    {
+      "id": 644,
+      "order": 661,
+      "name": "Mindbreak on Enter",
+      "description": "When it enters combat, it inflicts Mindbreak on an enemy dragon.",
+      "cooldown": 0,
+      "effects": [
+        {
+          "id": 938,
+          "type": "GIVE_PASSIVE",
+          "target": "ENEMY",
+          "hit_chance": 1,
+          "parameters": {
+            "passiveIds": [
+              148
+            ],
+            "numPassives": 1,
+            "passiveStacks": true,
+            "numStacks": 1,
+            "maxStacks": 1,
+            "addRandomly": false,
+            "dragonAnimation": "special1",
+            "vfx": "mindbreak_skill_hit",
+            "giveToDragons": "any",
+            "vfxAttachedToTarget": "true"
+          },
+          "trigger": [
+            "onEnterCombat"
+          ],
+          "passives": [
+            148
+          ],
+          "auras": []
+        }
+      ],
+      "effect_types": [
+        "GIVE_PASSIVE"
+      ],
+      "targets": [
+        "ENEMY"
+      ],
+      "move_types": [],
+      "elements": [],
+      "element_names": [],
+      "attack_ids": [],
+      "passive_ids": [
+        149
+      ],
+      "post_ids": [],
+      "aura_ids": [],
+      "status_icons": [
+        8
+      ],
+      "usage_count": 0,
+      "dragon_count": 0,
+      "skin_count": 0,
+      "dragons": [],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "icon": "passive",
+      "icons": [
+        "passive"
+      ],
+      "icon_source": "rules",
+      "kinds": [
+        "passive"
+      ],
+      "categories": [
+        "Control & Tempo",
+        "Debuff"
+      ],
+      "is_perk": false
+    },
+    {
+      "id": 645,
+      "order": 662,
+      "name": "Mindbreak on Death",
+      "description": "When it dies, it inflicts Mindbreak on an enemy dragon.",
+      "cooldown": 0,
+      "effects": [
+        {
+          "id": 939,
+          "type": "GIVE_PASSIVE",
+          "target": "ENEMY",
+          "hit_chance": 1,
+          "parameters": {
+            "passiveIds": [
+              148
+            ],
+            "numPassives": 1,
+            "passiveStacks": true,
+            "numStacks": 1,
+            "maxStacks": 1,
+            "addRandomly": false,
+            "dragonAnimation": "special1",
+            "vfx": "mindbreak_skill_hit",
+            "giveToDragons": "any",
+            "vfxAttachedToTarget": "true"
+          },
+          "trigger": [
+            "onDie"
+          ],
+          "passives": [
+            148
+          ],
+          "auras": []
+        }
+      ],
+      "effect_types": [
+        "GIVE_PASSIVE"
+      ],
+      "targets": [
+        "ENEMY"
+      ],
+      "move_types": [],
+      "elements": [],
+      "element_names": [],
+      "attack_ids": [],
+      "passive_ids": [
+        150
+      ],
+      "post_ids": [],
+      "aura_ids": [],
+      "status_icons": [
+        8
+      ],
+      "usage_count": 0,
+      "dragon_count": 0,
+      "skin_count": 0,
+      "dragons": [],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "icon": "passive",
+      "icons": [
+        "passive"
+      ],
+      "icon_source": "rules",
+      "kinds": [
+        "passive"
+      ],
+      "categories": [
+        "Control & Tempo",
+        "Debuff"
+      ],
+      "is_perk": false
+    },
+    {
+      "id": 646,
+      "order": 663,
+      "name": "Thunder Ward",
+      "description": "Deals damage and reduces damage dealt to the user and allies for several turns.",
+      "cooldown": 3,
+      "effects": [
+        {
+          "id": 940,
+          "type": "DAMAGE",
+          "target": "ENEMY",
+          "hit_chance": 1,
+          "parameters": {
+            "damage": 2000,
+            "multiplier": 1.9
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": []
+        },
+        {
+          "id": 881,
+          "type": "ACTIVATE_AURA",
+          "target": "ALLY_TEAM",
+          "hit_chance": 1,
+          "parameters": {
+            "auraIds": [
+              2
+            ]
+          },
+          "trigger": [],
+          "passives": [],
+          "auras": [
+            2
+          ]
+        }
+      ],
+      "effect_types": [
+        "ACTIVATE_AURA",
+        "DAMAGE"
+      ],
+      "targets": [
+        "ALLY_TEAM",
+        "ENEMY"
+      ],
+      "move_types": [],
+      "elements": [
+        "d"
+      ],
+      "element_names": [
+        "Dark"
+      ],
+      "attack_ids": [
+        1719
+      ],
+      "passive_ids": [],
+      "post_ids": [],
+      "aura_ids": [
+        2
+      ],
+      "status_icons": [],
+      "usage_count": 0,
+      "dragon_count": 0,
+      "skin_count": 0,
+      "dragons": [],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "icon": "mix",
+      "icons": [
+        "mix"
+      ],
+      "icon_source": "rules",
+      "kinds": [
+        "mix"
+      ],
+      "categories": [
+        "Offense",
+        "Defense",
         "Support"
       ],
       "is_perk": false
@@ -197858,11 +198623,11 @@
       "skins": [
         [
           3109,
-          "b"
+          "t"
         ],
         [
           3109,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -197937,11 +198702,11 @@
       "skins": [
         [
           3110,
-          "b"
+          "t"
         ],
         [
           3110,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -197990,11 +198755,11 @@
       "skins": [
         [
           3110,
-          "b"
+          "t"
         ],
         [
           3110,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -198073,11 +198838,11 @@
       "skins": [
         [
           3110,
-          "b"
+          "t"
         ],
         [
           3110,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -223099,11 +223864,11 @@
       "skins": [
         [
           3104,
-          "b"
+          "t"
         ],
         [
           3104,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -223640,11 +224405,11 @@
       "skins": [
         [
           3049,
-          "b"
+          "t"
         ],
         [
           3049,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -223757,11 +224522,11 @@
       "skins": [
         [
           3049,
-          "b"
+          "t"
         ],
         [
           3049,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -223900,11 +224665,11 @@
       "skins": [
         [
           3048,
-          "b"
+          "t"
         ],
         [
           3048,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -224036,11 +224801,11 @@
       "skins": [
         [
           3048,
-          "b"
+          "t"
         ],
         [
           3048,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -224279,11 +225044,11 @@
       "skins": [
         [
           3090,
-          "b"
+          "t"
         ],
         [
           3090,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -224519,11 +225284,11 @@
       "skins": [
         [
           3091,
-          "b"
+          "t"
         ],
         [
           3091,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -224659,11 +225424,11 @@
       "skins": [
         [
           3096,
-          "b"
+          "t"
         ],
         [
           3096,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -224839,11 +225604,11 @@
       "skins": [
         [
           3097,
-          "b"
+          "t"
         ],
         [
           3097,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -224935,11 +225700,11 @@
       "skins": [
         [
           3088,
-          "b"
+          "t"
         ],
         [
           3088,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -225242,11 +226007,11 @@
       "skins": [
         [
           3099,
-          "b"
+          "t"
         ],
         [
           3099,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -225352,11 +226117,11 @@
       "skins": [
         [
           3099,
-          "b"
+          "t"
         ],
         [
           3099,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -225501,11 +226266,11 @@
       "skins": [
         [
           3112,
-          "b"
+          "t"
         ],
         [
           3112,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -226773,11 +227538,11 @@
       "skins": [
         [
           3115,
-          "b"
+          "t"
         ],
         [
           3115,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -227373,11 +228138,11 @@
       "skins": [
         [
           3116,
-          "b"
+          "t"
         ],
         [
           3116,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -228144,11 +228909,11 @@
       "skins": [
         [
           3118,
-          "b"
+          "t"
         ],
         [
           3118,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -229056,11 +229821,11 @@
       "skins": [
         [
           3220,
-          "b"
+          "t"
         ],
         [
           3220,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -229981,11 +230746,11 @@
       "skins": [
         [
           3222,
-          "b"
+          "t"
         ],
         [
           3222,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -230468,11 +231233,11 @@
       "skins": [
         [
           3223,
-          "b"
+          "t"
         ],
         [
           3223,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -230521,11 +231286,11 @@
       "skins": [
         [
           3224,
-          "b"
+          "t"
         ],
         [
           3224,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -230771,11 +231536,11 @@
       "skins": [
         [
           3111,
-          "b"
+          "t"
         ],
         [
           3111,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -232230,11 +232995,11 @@
       "skins": [
         [
           3230,
-          "b"
+          "t"
         ],
         [
           3230,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -232284,11 +233049,11 @@
       "skins": [
         [
           3227,
-          "b"
+          "t"
         ],
         [
           3227,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -232334,11 +233099,11 @@
       "skins": [
         [
           3227,
-          "b"
+          "t"
         ],
         [
           3227,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -232436,11 +233201,11 @@
       "skins": [
         [
           3228,
-          "b"
+          "t"
         ],
         [
           3228,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -232486,11 +233251,11 @@
       "skins": [
         [
           3228,
-          "b"
+          "t"
         ],
         [
           3228,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233399,11 +234164,11 @@
       "skins": [
         [
           3056,
-          "b"
+          "t"
         ],
         [
           3056,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233615,11 +234380,11 @@
       "skins": [
         [
           3056,
-          "b"
+          "t"
         ],
         [
           3056,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233711,11 +234476,11 @@
       "skins": [
         [
           3058,
-          "b"
+          "t"
         ],
         [
           3058,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233760,11 +234525,11 @@
       "skins": [
         [
           3058,
-          "b"
+          "t"
         ],
         [
           3058,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233806,11 +234571,11 @@
       "skins": [
         [
           3057,
-          "b"
+          "t"
         ],
         [
           3057,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233896,11 +234661,11 @@
       "skins": [
         [
           3057,
-          "b"
+          "t"
         ],
         [
           3057,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -233948,11 +234713,11 @@
       "skins": [
         [
           3062,
-          "b"
+          "t"
         ],
         [
           3062,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -234001,11 +234766,11 @@
       "skins": [
         [
           3063,
-          "b"
+          "t"
         ],
         [
           3063,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -234049,11 +234814,11 @@
       "skins": [
         [
           3062,
-          "b"
+          "t"
         ],
         [
           3062,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -234095,11 +234860,11 @@
       "skins": [
         [
           3063,
-          "b"
+          "t"
         ],
         [
           3063,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -234761,11 +235526,11 @@
       "skins": [
         [
           3070,
-          "b"
+          "t"
         ],
         [
           3070,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -235199,11 +235964,11 @@
       "skins": [
         [
           3074,
-          "b"
+          "t"
         ],
         [
           3074,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -235342,11 +236107,11 @@
       "skins": [
         [
           3075,
-          "b"
+          "t"
         ],
         [
           3075,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -235537,11 +236302,11 @@
       "skins": [
         [
           3084,
-          "b"
+          "t"
         ],
         [
           3084,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -235867,11 +236632,11 @@
       "skins": [
         [
           3085,
-          "b"
+          "t"
         ],
         [
           3085,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236178,11 +236943,11 @@
       "skins": [
         [
           3078,
-          "b"
+          "t"
         ],
         [
           3078,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236230,11 +236995,11 @@
       "skins": [
         [
           3079,
-          "b"
+          "t"
         ],
         [
           3079,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236366,11 +237131,11 @@
       "skins": [
         [
           3080,
-          "b"
+          "t"
         ],
         [
           3080,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236494,11 +237259,11 @@
       "skins": [
         [
           3081,
-          "b"
+          "t"
         ],
         [
           3081,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236753,11 +237518,11 @@
       "skins": [
         [
           3087,
-          "b"
+          "t"
         ],
         [
           3087,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -236967,11 +237732,11 @@
       "skins": [
         [
           3093,
-          "b"
+          "t"
         ],
         [
           3093,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237113,11 +237878,11 @@
       "skins": [
         [
           3094,
-          "b"
+          "t"
         ],
         [
           3094,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237211,11 +237976,11 @@
       "skins": [
         [
           3094,
-          "b"
+          "t"
         ],
         [
           3094,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237349,11 +238114,11 @@
       "skins": [
         [
           3107,
-          "b"
+          "t"
         ],
         [
           3107,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237486,11 +238251,11 @@
       "skins": [
         [
           3108,
-          "b"
+          "t"
         ],
         [
           3108,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237624,11 +238389,11 @@
       "skins": [
         [
           3100,
-          "b"
+          "t"
         ],
         [
           3100,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237678,11 +238443,11 @@
       "skins": [
         [
           3100,
-          "b"
+          "t"
         ],
         [
           3100,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237814,11 +238579,11 @@
       "skins": [
         [
           3098,
-          "b"
+          "t"
         ],
         [
           3098,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -237950,11 +238715,11 @@
       "skins": [
         [
           3103,
-          "b"
+          "t"
         ],
         [
           3103,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -241483,11 +242248,11 @@
       "skins": [
         [
           3253,
-          "b"
+          "t"
         ],
         [
           3253,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -242561,11 +243326,11 @@
       "skins": [
         [
           3260,
-          "b"
+          "t"
         ],
         [
           3260,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -242609,11 +243374,11 @@
       "skins": [
         [
           3260,
-          "b"
+          "t"
         ],
         [
           3260,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -243591,11 +244356,11 @@
       "skins": [
         [
           3265,
-          "b"
+          "t"
         ],
         [
           3265,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -243644,11 +244409,11 @@
       "skins": [
         [
           3265,
-          "b"
+          "t"
         ],
         [
           3265,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -244480,11 +245245,11 @@
       "skins": [
         [
           3276,
-          "b"
+          "t"
         ],
         [
           3276,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -244836,11 +245601,11 @@
       "skins": [
         [
           3276,
-          "b"
+          "t"
         ],
         [
           3276,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -245146,11 +245911,11 @@
       "skins": [
         [
           3278,
-          "b"
+          "t"
         ],
         [
           3278,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -251498,11 +252263,11 @@
       "skins": [
         [
           3402,
-          "b"
+          "t"
         ],
         [
           3402,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -252614,11 +253379,11 @@
       "skins": [
         [
           3385,
-          "b"
+          "t"
         ],
         [
           3385,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -254880,11 +255645,11 @@
       "skins": [
         [
           3290,
-          "b"
+          "t"
         ],
         [
           3290,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -256230,11 +256995,11 @@
       "skins": [
         [
           3317,
-          "b"
+          "t"
         ],
         [
           3317,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -256390,11 +257155,11 @@
       "skins": [
         [
           3318,
-          "b"
+          "t"
         ],
         [
           3318,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -257785,11 +258550,11 @@
       "skins": [
         [
           3341,
-          "b"
+          "t"
         ],
         [
           3341,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -258315,11 +259080,11 @@
       "skins": [
         [
           3351,
-          "b"
+          "t"
         ],
         [
           3351,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -258369,11 +259134,11 @@
       "skins": [
         [
           3352,
-          "b"
+          "t"
         ],
         [
           3352,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -258534,11 +259299,11 @@
       "skins": [
         [
           3354,
-          "b"
+          "t"
         ],
         [
           3354,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -258589,11 +259354,11 @@
       "skins": [
         [
           3353,
-          "b"
+          "t"
         ],
         [
           3353,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -261288,11 +262053,11 @@
       "skins": [
         [
           3410,
-          "b"
+          "t"
         ],
         [
           3410,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -261346,11 +262111,11 @@
       "skins": [
         [
           3392,
-          "b"
+          "t"
         ],
         [
           3392,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -261983,11 +262748,11 @@
       "skins": [
         [
           3362,
-          "b"
+          "t"
         ],
         [
           3362,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -262273,11 +263038,11 @@
       "skins": [
         [
           3360,
-          "b"
+          "t"
         ],
         [
           3360,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -263042,11 +263807,11 @@
       "skins": [
         [
           3372,
-          "b"
+          "t"
         ],
         [
           3372,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -263433,11 +264198,11 @@
       "skins": [
         [
           3376,
-          "b"
+          "t"
         ],
         [
           3376,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -263489,11 +264254,11 @@
       "skins": [
         [
           3381,
-          "b"
+          "t"
         ],
         [
           3381,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -264528,11 +265293,11 @@
       "skins": [
         [
           3394,
-          "b"
+          "t"
         ],
         [
           3394,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -265093,11 +265858,11 @@
       "skins": [
         [
           3395,
-          "b"
+          "t"
         ],
         [
           3395,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -270371,11 +271136,11 @@
       "skins": [
         [
           3417,
-          "b"
+          "t"
         ],
         [
           3417,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -270872,11 +271637,11 @@
       "skins": [
         [
           3421,
-          "b"
+          "t"
         ],
         [
           3421,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -271287,11 +272052,11 @@
       "skins": [
         [
           3423,
-          "b"
+          "t"
         ],
         [
           3423,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -272653,11 +273418,11 @@
       "skins": [
         [
           3436,
-          "b"
+          "t"
         ],
         [
           3436,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -275827,11 +276592,11 @@
       "skins": [
         [
           3407,
-          "b"
+          "t"
         ],
         [
           3407,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -275996,11 +276761,11 @@
       "skins": [
         [
           3460,
-          "b"
+          "t"
         ],
         [
           3460,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -276057,11 +276822,11 @@
       "skins": [
         [
           3459,
-          "b"
+          "t"
         ],
         [
           3459,
-          "t"
+          "b"
         ]
       ],
       "titan_count": 0,
@@ -276563,6 +277328,434 @@
       "categories": [
         "Control & Tempo",
         "Recovery",
+        "Support"
+      ]
+    },
+    {
+      "id": 347903,
+      "name": "Apex of Night Attack 3",
+      "ingame_name": "tid_skiill_name_apexofnight3",
+      "config_name": "Apex of Night Attack 3",
+      "element": "ph",
+      "element_name": "Physical",
+      "skill_id": null,
+      "skilled": false,
+      "kind": "",
+      "cooldown": null,
+      "button_style": 1,
+      "special_icon": 0,
+      "damage": 2700,
+      "ui_damage": 2700,
+      "training_time": 172800,
+      "effect_types": [],
+      "targets": [],
+      "effect_count": 0,
+      "multiplier": null,
+      "status_icons": [],
+      "card_status_icons": [],
+      "order": 1836,
+      "usage_count": 1,
+      "dragon_count": 1,
+      "skin_count": 0,
+      "dragons": [
+        [
+          3479,
+          "b",
+          2700,
+          null
+        ]
+      ],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "triggers": [
+        "regular"
+      ],
+      "random_from": [],
+      "random_to": [],
+      "categories": []
+    },
+    {
+      "id": 347902,
+      "name": "Apex of Night Attack 2",
+      "ingame_name": "tid_skill_name_apexofnight_active_2",
+      "config_name": "Apex of Night Attack 2",
+      "element": "ph",
+      "element_name": "Physical",
+      "skill_id": 34792,
+      "skilled": true,
+      "kind": "active",
+      "cooldown": 3,
+      "button_style": 3,
+      "special_icon": 1,
+      "damage": 2700,
+      "ui_damage": 2700,
+      "training_time": 172800,
+      "effect_types": [
+        "DAMAGE"
+      ],
+      "targets": [
+        "ENEMY"
+      ],
+      "effect_count": 1,
+      "multiplier": 1.5,
+      "status_icons": [],
+      "card_status_icons": [],
+      "order": 1837,
+      "usage_count": 2,
+      "dragon_count": 1,
+      "skin_count": 0,
+      "dragons": [
+        [
+          3479,
+          "b",
+          2700,
+          null
+        ],
+        [
+          3479,
+          "t",
+          2700,
+          172800
+        ]
+      ],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "triggers": [
+        "special"
+      ],
+      "random_from": [],
+      "random_to": [],
+      "categories": [
+        "Offense"
+      ]
+    },
+    {
+      "id": 347901,
+      "name": "Apex of Night Attack 1",
+      "ingame_name": "tid_skill_name_apexofnight_active_1",
+      "config_name": "Apex of Night Attack 1",
+      "element": "d",
+      "element_name": "Dark",
+      "skill_id": 34791,
+      "skilled": true,
+      "kind": "active",
+      "cooldown": 2,
+      "button_style": 3,
+      "special_icon": 1,
+      "damage": 2800,
+      "ui_damage": 2800,
+      "training_time": 172800,
+      "effect_types": [
+        "DAMAGE"
+      ],
+      "targets": [
+        "ENEMY"
+      ],
+      "effect_count": 1,
+      "multiplier": 1.5,
+      "status_icons": [],
+      "card_status_icons": [],
+      "order": 1838,
+      "usage_count": 2,
+      "dragon_count": 1,
+      "skin_count": 0,
+      "dragons": [
+        [
+          3479,
+          "b",
+          2800,
+          null
+        ],
+        [
+          3479,
+          "t",
+          2800,
+          172800
+        ]
+      ],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "triggers": [
+        "special"
+      ],
+      "random_from": [],
+      "random_to": [],
+      "categories": [
+        "Offense"
+      ]
+    },
+    {
+      "id": 347905,
+      "name": "Apex of Night Attack 3 Trained",
+      "ingame_name": "tid_skiill_name_apexofnight3_trained",
+      "config_name": "Apex of Night Attack 3 Trained",
+      "element": "ph",
+      "element_name": "Physical",
+      "skill_id": null,
+      "skilled": false,
+      "kind": "",
+      "cooldown": null,
+      "button_style": 1,
+      "special_icon": 0,
+      "damage": 3000,
+      "ui_damage": 3000,
+      "training_time": 172800,
+      "effect_types": [],
+      "targets": [],
+      "effect_count": 0,
+      "multiplier": null,
+      "status_icons": [],
+      "card_status_icons": [],
+      "order": 1839,
+      "usage_count": 1,
+      "dragon_count": 1,
+      "skin_count": 0,
+      "dragons": [
+        [
+          3479,
+          "t",
+          3000,
+          172800
+        ]
+      ],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "triggers": [
+        "regular"
+      ],
+      "random_from": [],
+      "random_to": [],
+      "categories": []
+    },
+    {
+      "id": 347906,
+      "name": "Apex of Night Attack 4 Trained",
+      "ingame_name": "tid_skiill_name_apexofnight4_trained",
+      "config_name": "Apex of Night Attack 4 Trained",
+      "element": "ph",
+      "element_name": "Physical",
+      "skill_id": null,
+      "skilled": false,
+      "kind": "",
+      "cooldown": null,
+      "button_style": 1,
+      "special_icon": 0,
+      "damage": 3000,
+      "ui_damage": 3000,
+      "training_time": 172800,
+      "effect_types": [],
+      "targets": [],
+      "effect_count": 0,
+      "multiplier": null,
+      "status_icons": [],
+      "card_status_icons": [],
+      "order": 1840,
+      "usage_count": 1,
+      "dragon_count": 1,
+      "skin_count": 0,
+      "dragons": [
+        [
+          3479,
+          "t",
+          3000,
+          172800
+        ]
+      ],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "triggers": [
+        "regular"
+      ],
+      "random_from": [],
+      "random_to": [],
+      "categories": []
+    },
+    {
+      "id": 347904,
+      "name": "Apex of Night Attack 4",
+      "ingame_name": "tid_skiill_name_apexofnight4",
+      "config_name": "Apex of Night Attack 4",
+      "element": "ph",
+      "element_name": "Physical",
+      "skill_id": null,
+      "skilled": false,
+      "kind": "",
+      "cooldown": null,
+      "button_style": 1,
+      "special_icon": 0,
+      "damage": 2700,
+      "ui_damage": 2700,
+      "training_time": 172800,
+      "effect_types": [],
+      "targets": [],
+      "effect_count": 0,
+      "multiplier": null,
+      "status_icons": [],
+      "card_status_icons": [],
+      "order": 1841,
+      "usage_count": 1,
+      "dragon_count": 1,
+      "skin_count": 0,
+      "dragons": [
+        [
+          3479,
+          "b",
+          2700,
+          null
+        ]
+      ],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "triggers": [
+        "regular"
+      ],
+      "random_from": [],
+      "random_to": [],
+      "categories": []
+    },
+    {
+      "id": 1717,
+      "name": "Staff of Ferocity+",
+      "ingame_name": "Staff of Ferocity+",
+      "config_name": "High Cloaked Skill 1 - Skin 3 - Life Steal",
+      "element": "pr",
+      "element_name": "Primal",
+      "skill_id": 641,
+      "skilled": true,
+      "kind": "active",
+      "cooldown": 2,
+      "button_style": 3,
+      "special_icon": 1,
+      "damage": 0,
+      "ui_damage": 2500,
+      "training_time": 86400,
+      "effect_types": [
+        "LIFE_STEAL"
+      ],
+      "targets": [
+        "ENEMY"
+      ],
+      "effect_count": 1,
+      "multiplier": 1.2,
+      "status_icons": [],
+      "card_status_icons": [],
+      "order": 1842,
+      "usage_count": 0,
+      "dragon_count": 0,
+      "skin_count": 0,
+      "dragons": [],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "triggers": [
+        "special"
+      ],
+      "random_from": [],
+      "random_to": [],
+      "categories": [
+        "Offense",
+        "Recovery"
+      ]
+    },
+    {
+      "id": 1718,
+      "name": "Mech Scepter",
+      "ingame_name": "Mech Scepter",
+      "config_name": "Snowscape Skill 1 - Skin 1 - Overdrive",
+      "element": "i",
+      "element_name": "Ice",
+      "skill_id": 642,
+      "skilled": true,
+      "kind": "active",
+      "cooldown": 3,
+      "button_style": 3,
+      "special_icon": 1,
+      "damage": 600,
+      "ui_damage": 1950,
+      "training_time": 172800,
+      "effect_types": [
+        "GIVE_PASSIVE",
+        "OVERDRIVE"
+      ],
+      "targets": [
+        "ENEMY",
+        "SELF"
+      ],
+      "effect_count": 2,
+      "multiplier": 1.8,
+      "status_icons": [
+        5
+      ],
+      "card_status_icons": [
+        5
+      ],
+      "order": 1843,
+      "usage_count": 0,
+      "dragon_count": 0,
+      "skin_count": 0,
+      "dragons": [],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "triggers": [
+        "special"
+      ],
+      "random_from": [],
+      "random_to": [],
+      "categories": [
+        "Offense"
+      ]
+    },
+    {
+      "id": 1719,
+      "name": "Thunder Ward",
+      "ingame_name": "Thunder Ward",
+      "config_name": "High Aegis Brontide Leaderboard - Damage + Guard",
+      "element": "d",
+      "element_name": "Dark",
+      "skill_id": 646,
+      "skilled": true,
+      "kind": "active",
+      "cooldown": 3,
+      "button_style": 3,
+      "special_icon": 1,
+      "damage": 2400,
+      "ui_damage": 2400,
+      "training_time": 172800,
+      "effect_types": [
+        "ACTIVATE_AURA",
+        "DAMAGE"
+      ],
+      "targets": [
+        "ALLY_TEAM",
+        "ENEMY"
+      ],
+      "effect_count": 2,
+      "multiplier": 1.9,
+      "status_icons": [],
+      "card_status_icons": [],
+      "order": 1844,
+      "usage_count": 0,
+      "dragon_count": 0,
+      "skin_count": 0,
+      "dragons": [],
+      "skins": [],
+      "titan_count": 0,
+      "titans": [],
+      "triggers": [
+        "special"
+      ],
+      "random_from": [],
+      "random_to": [],
+      "categories": [
+        "Offense",
+        "Defense",
         "Support"
       ]
     }
@@ -312152,7 +313345,8 @@
         1437,
         1438,
         1439,
-        1635
+        1635,
+        1718
       ],
       "passive_ids": [],
       "post_ids": [],
@@ -312177,7 +313371,8 @@
       "description": "A heavy, shield-breaking blow that trades power for exhaustion.",
       "skill_id": 404,
       "skill_ids": [
-        404
+        404,
+        642
       ],
       "cooldown": 3,
       "kinds": [
@@ -312338,7 +313533,8 @@
         1437,
         1438,
         1439,
-        1635
+        1635,
+        1718
       ],
       "passive_ids": [],
       "post_ids": [],
@@ -312362,7 +313558,8 @@
       "description": "A heavy, shield-breaking blow that trades power for exhaustion.",
       "skill_id": 404,
       "skill_ids": [
-        404
+        404,
+        642
       ],
       "cooldown": 3,
       "kinds": [
@@ -314000,7 +315197,8 @@
         "note": null
       },
       "attack_ids": [
-        1447
+        1447,
+        1717
       ],
       "passive_ids": [],
       "post_ids": [],
@@ -314024,7 +315222,8 @@
       "description": "Steals life points from the opponent",
       "skill_id": 416,
       "skill_ids": [
-        416
+        416,
+        641
       ],
       "cooldown": 3,
       "kinds": [
@@ -330394,7 +331593,8 @@
         "note": null
       },
       "attack_ids": [
-        1661
+        1661,
+        1719
       ],
       "passive_ids": [],
       "post_ids": [],
@@ -330414,7 +331614,8 @@
       "description": "Deals damage and reduces damage dealt to the user and allies for several turns.",
       "skill_id": 607,
       "skill_ids": [
-        607
+        607,
+        646
       ],
       "cooldown": 3,
       "kinds": [
@@ -334340,6 +335541,540 @@
       "is_perk": false,
       "icon_file": "skills-icon/effects/ic-effect-copy-attack.png",
       "icon_fit": "flat"
+    },
+    {
+      "icon": "active",
+      "card": {
+        "desc": "Deals 150% damage to the opponent.",
+        "source": "template",
+        "params": [
+          {
+            "label": "Multiplier",
+            "value": "1.5x"
+          },
+          {
+            "label": "Damage",
+            "value": "2,000"
+          }
+        ],
+        "note": null
+      },
+      "attack_ids": [
+        347901
+      ],
+      "passive_ids": [],
+      "post_ids": [],
+      "gives": [],
+      "id": 347911,
+      "effect_type": "DAMAGE",
+      "effect_types": [
+        "DAMAGE"
+      ],
+      "target": "ENEMY",
+      "targets": [
+        "ENEMY"
+      ],
+      "hit_chance": 1,
+      "params": {
+        "multiplier": 1.5,
+        "damage": 2000
+      },
+      "name": "Special Effect",
+      "description": "",
+      "skill_id": null,
+      "skill_ids": [
+        34791
+      ],
+      "cooldown": null,
+      "kinds": [
+        "active"
+      ],
+      "multiplier": 1.5,
+      "effect_count": 1,
+      "status_icons": [],
+      "give_icons": [],
+      "label": null,
+      "dragons": [
+        3479
+      ],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 1,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 835,
+      "categories": [
+        "Offense"
+      ],
+      "is_perk": false,
+      "icon_file": "skills-icon/effects/ic-effect-damage.png",
+      "icon_fit": "status"
+    },
+    {
+      "icon": "mix",
+      "card": {
+        "desc": "Strong elemental hits deal 25% more damage while also dealing 40% damage to 2 bench opponents.",
+        "source": "template",
+        "params": [
+          {
+            "label": "Bonus Damage",
+            "value": "25%"
+          },
+          {
+            "label": "Bench Damage",
+            "value": "40%"
+          }
+        ],
+        "note": null
+      },
+      "attack_ids": [],
+      "passive_ids": [
+        347931
+      ],
+      "post_ids": [],
+      "gives": [],
+      "id": 347931,
+      "effect_type": "MEGA_CRIT",
+      "effect_types": [
+        "MEGA_CRIT"
+      ],
+      "target": "ENEMY_TEAM",
+      "targets": [
+        "ENEMY_TEAM"
+      ],
+      "hit_chance": 1,
+      "params": {},
+      "name": "Special Effect",
+      "description": "",
+      "skill_id": null,
+      "skill_ids": [
+        34793
+      ],
+      "cooldown": null,
+      "kinds": [
+        "mix"
+      ],
+      "multiplier": null,
+      "effect_count": 1,
+      "status_icons": [],
+      "give_icons": [],
+      "label": null,
+      "dragons": [
+        3479
+      ],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 1,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 836,
+      "categories": [
+        "Offense"
+      ],
+      "is_perk": false,
+      "icon_file": "skills-icon/effects/ic-effect-mega-crit.png",
+      "icon_fit": "flat"
+    },
+    {
+      "icon": "active",
+      "card": {
+        "desc": "Deals 150% damage to the opponent.",
+        "source": "template",
+        "params": [
+          {
+            "label": "Multiplier",
+            "value": "1.5x"
+          },
+          {
+            "label": "Damage",
+            "value": "2,000"
+          }
+        ],
+        "note": null
+      },
+      "attack_ids": [
+        347902
+      ],
+      "passive_ids": [],
+      "post_ids": [],
+      "gives": [],
+      "id": 347921,
+      "effect_type": "DAMAGE",
+      "effect_types": [
+        "DAMAGE"
+      ],
+      "target": "ENEMY",
+      "targets": [
+        "ENEMY"
+      ],
+      "hit_chance": 1,
+      "params": {
+        "multiplier": 1.5,
+        "damage": 2000
+      },
+      "name": "Special Effect",
+      "description": "",
+      "skill_id": null,
+      "skill_ids": [
+        34792
+      ],
+      "cooldown": null,
+      "kinds": [
+        "active"
+      ],
+      "multiplier": 1.5,
+      "effect_count": 1,
+      "status_icons": [],
+      "give_icons": [],
+      "label": null,
+      "dragons": [
+        3479
+      ],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 1,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 837,
+      "categories": [
+        "Offense"
+      ],
+      "is_perk": false,
+      "icon_file": "skills-icon/effects/ic-effect-damage.png",
+      "icon_fit": "status"
+    },
+    {
+      "icon": "passive",
+      "card": {
+        "desc": "Upon knockout of the user, a defeated ally will be revived with 70% of their original life points. If there is no defeated ally, restores an ally's life points instead.",
+        "source": "template",
+        "params": [
+          {
+            "label": "Revive HP",
+            "value": "70%"
+          }
+        ],
+        "note": null
+      },
+      "attack_ids": [],
+      "passive_ids": [
+        347942
+      ],
+      "post_ids": [],
+      "gives": [],
+      "id": 347941,
+      "effect_type": "REINCARNATION",
+      "effect_types": [
+        "REINCARNATION"
+      ],
+      "target": "ALLY_TEAM",
+      "targets": [
+        "ALLY_TEAM"
+      ],
+      "hit_chance": 1,
+      "params": {},
+      "name": "Special Effect",
+      "description": "",
+      "skill_id": null,
+      "skill_ids": [
+        34794
+      ],
+      "cooldown": null,
+      "kinds": [
+        "passive"
+      ],
+      "multiplier": null,
+      "effect_count": 1,
+      "status_icons": [],
+      "give_icons": [],
+      "label": null,
+      "dragons": [
+        3479
+      ],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 1,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 838,
+      "categories": [
+        "Revival",
+        "Recovery",
+        "Support"
+      ],
+      "is_perk": false,
+      "icon_file": "skills-icon/effects/ic-effect-reincarnation.png",
+      "icon_fit": "flat"
+    },
+    {
+      "icon": "passive",
+      "card": {
+        "desc": "Mindbroken dragons have a 30% chance to misdirect their skills for 3 turns.",
+        "source": "template",
+        "params": [
+          {
+            "label": "Proc Chance",
+            "value": "30%"
+          },
+          {
+            "label": "Duration",
+            "value": "3 turn(s)"
+          }
+        ],
+        "note": null
+      },
+      "attack_ids": [],
+      "passive_ids": [
+        148
+      ],
+      "post_ids": [],
+      "gives": [],
+      "id": 937,
+      "effect_type": "MINDBREAK",
+      "effect_types": [
+        "MINDBREAK"
+      ],
+      "target": "SELF",
+      "targets": [
+        "SELF"
+      ],
+      "hit_chance": 1,
+      "params": {},
+      "name": "Special Effect",
+      "description": "",
+      "skill_id": null,
+      "skill_ids": [
+        643
+      ],
+      "cooldown": null,
+      "kinds": [
+        "passive"
+      ],
+      "multiplier": null,
+      "effect_count": 1,
+      "status_icons": [
+        8
+      ],
+      "give_icons": [],
+      "label": null,
+      "dragons": [],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 0,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 839,
+      "categories": [
+        "Control & Tempo",
+        "Debuff"
+      ],
+      "is_perk": false
+    },
+    {
+      "icon": "passive",
+      "card": {
+        "desc": "Applies Hypno Doomscroll Leaderboard - Mindbreak to the opponent upon actively joining the battle.",
+        "source": "template",
+        "params": [
+          {
+            "label": "Passive ID",
+            "value": "#148"
+          },
+          {
+            "label": "Add Randomly",
+            "value": "No"
+          }
+        ],
+        "note": null
+      },
+      "attack_ids": [],
+      "passive_ids": [
+        149
+      ],
+      "post_ids": [],
+      "gives": [
+        148
+      ],
+      "id": 938,
+      "effect_type": "GIVE_PASSIVE",
+      "effect_types": [
+        "GIVE_PASSIVE"
+      ],
+      "target": "ENEMY",
+      "targets": [
+        "ENEMY"
+      ],
+      "hit_chance": 1,
+      "params": {
+        "maxStacks": 1
+      },
+      "name": "Mindbreak on Enter",
+      "description": "When it enters combat, it inflicts Mindbreak on an enemy dragon.",
+      "skill_id": 644,
+      "skill_ids": [
+        644
+      ],
+      "cooldown": 0,
+      "kinds": [
+        "passive"
+      ],
+      "multiplier": null,
+      "effect_count": 1,
+      "status_icons": [],
+      "give_icons": [
+        8
+      ],
+      "label": null,
+      "dragons": [],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 0,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 840,
+      "categories": [
+        "Control & Tempo",
+        "Debuff"
+      ],
+      "is_perk": false,
+      "icon_file": "skills-icon/effects/ic-effect-give-passive-enemy-negative.png",
+      "icon_fit": "skill"
+    },
+    {
+      "icon": "passive",
+      "card": {
+        "desc": "Applies Hypno Doomscroll Leaderboard - Mindbreak to the opponent once the user is knocked out.",
+        "source": "template",
+        "params": [
+          {
+            "label": "Passive ID",
+            "value": "#148"
+          },
+          {
+            "label": "Add Randomly",
+            "value": "No"
+          }
+        ],
+        "note": null
+      },
+      "attack_ids": [],
+      "passive_ids": [
+        150
+      ],
+      "post_ids": [],
+      "gives": [
+        148
+      ],
+      "id": 939,
+      "effect_type": "GIVE_PASSIVE",
+      "effect_types": [
+        "GIVE_PASSIVE"
+      ],
+      "target": "ENEMY",
+      "targets": [
+        "ENEMY"
+      ],
+      "hit_chance": 1,
+      "params": {
+        "maxStacks": 1
+      },
+      "name": "Mindbreak on Death",
+      "description": "When it dies, it inflicts Mindbreak on an enemy dragon.",
+      "skill_id": 645,
+      "skill_ids": [
+        645
+      ],
+      "cooldown": 0,
+      "kinds": [
+        "passive"
+      ],
+      "multiplier": null,
+      "effect_count": 1,
+      "status_icons": [],
+      "give_icons": [
+        8
+      ],
+      "label": null,
+      "dragons": [],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 0,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 841,
+      "categories": [
+        "Control & Tempo",
+        "Debuff"
+      ],
+      "is_perk": false,
+      "icon_file": "skills-icon/effects/ic-effect-give-passive-enemy-negative.png",
+      "icon_fit": "skill"
+    },
+    {
+      "icon": "active",
+      "card": {
+        "desc": "Deals 190% damage to the opponent.",
+        "source": "template",
+        "params": [
+          {
+            "label": "Multiplier",
+            "value": "1.9x"
+          },
+          {
+            "label": "Damage",
+            "value": "2,000"
+          }
+        ],
+        "note": null
+      },
+      "attack_ids": [
+        1719
+      ],
+      "passive_ids": [],
+      "post_ids": [],
+      "gives": [],
+      "id": 940,
+      "effect_type": "DAMAGE",
+      "effect_types": [
+        "DAMAGE"
+      ],
+      "target": "ENEMY",
+      "targets": [
+        "ENEMY"
+      ],
+      "hit_chance": 1,
+      "params": {
+        "multiplier": 1.9,
+        "damage": 2000
+      },
+      "name": "Thunder Ward",
+      "description": "Deals damage and reduces damage dealt to the user and allies for several turns.",
+      "skill_id": 646,
+      "skill_ids": [
+        646
+      ],
+      "cooldown": 3,
+      "kinds": [
+        "mix"
+      ],
+      "multiplier": 1.9,
+      "effect_count": 1,
+      "status_icons": [],
+      "give_icons": [],
+      "label": null,
+      "dragons": [],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 0,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 842,
+      "categories": [
+        "Offense"
+      ],
+      "is_perk": false,
+      "icon_file": "skills-icon/effects/ic-effect-damage.png",
+      "icon_fit": "status"
     }
   ],
   "passives": [
@@ -341767,6 +343502,239 @@
       "is_perk": false
     },
     {
+      "kind": "passive",
+      "id": 347931,
+      "name": "Apex of Night Passive - 1",
+      "description": "tid_skill_description_apexofnight_passive_1",
+      "skill_id": 34793,
+      "special_icon": 1,
+      "cooldown": 0,
+      "effect_types": [
+        "MEGA_CRIT"
+      ],
+      "targets": [
+        "ENEMY_TEAM"
+      ],
+      "effect_count": 1,
+      "multiplier": null,
+      "status_icons": [],
+      "dragons": [
+        3479
+      ],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 1,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 153,
+      "trigger": "Strong Hits",
+      "durations": [],
+      "effects": [
+        {
+          "id": 347931,
+          "type": "MEGA_CRIT",
+          "target": "ENEMY_TEAM"
+        }
+      ],
+      "config_name": "Apex of Night Passive - 1",
+      "effect_vfx": "generic_hidden_vfx",
+      "ingame_name": "tid_skill_name_apexofnight_passive_1",
+      "categories": [
+        "Offense"
+      ],
+      "is_perk": false
+    },
+    {
+      "kind": "passive",
+      "id": 347942,
+      "name": "Apex of Night Passive - 2",
+      "description": "tid_skill_description_apexofnight_passive_2",
+      "skill_id": 34794,
+      "special_icon": 1,
+      "cooldown": 0,
+      "effect_types": [
+        "REINCARNATION"
+      ],
+      "targets": [
+        "ALLY_TEAM"
+      ],
+      "effect_count": 1,
+      "multiplier": null,
+      "status_icons": [],
+      "dragons": [
+        3479
+      ],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 1,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 154,
+      "trigger": "Caster Defeated",
+      "durations": [],
+      "effects": [
+        {
+          "id": 347941,
+          "type": "REINCARNATION",
+          "target": "ALLY_TEAM"
+        }
+      ],
+      "config_name": "Apex of Night Passive - 2",
+      "effect_vfx": "generic_hidden_vfx",
+      "ingame_name": "tid_skill_name_apexofnight_passive_2",
+      "categories": [
+        "Revival",
+        "Recovery",
+        "Support"
+      ],
+      "is_perk": false
+    },
+    {
+      "kind": "passive",
+      "id": 148,
+      "name": "Hypno Doomscroll Leaderboard - Mindbreak",
+      "description": "Mindbroken dragons have a chance to misdirect their skills for a few turns.",
+      "skill_id": 643,
+      "special_icon": 1,
+      "cooldown": 0,
+      "effect_types": [
+        "MINDBREAK"
+      ],
+      "targets": [
+        "SELF"
+      ],
+      "effect_count": 1,
+      "multiplier": null,
+      "status_icons": [
+        8
+      ],
+      "dragons": [],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 0,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 155,
+      "trigger": "Give Passive Effect",
+      "durations": [
+        3
+      ],
+      "effects": [
+        {
+          "id": 937,
+          "type": "MINDBREAK",
+          "target": "SELF"
+        }
+      ],
+      "config_name": "Hypno Doomscroll Leaderboard - Mindbreak",
+      "effect_vfx": "generic_hidden_vfx",
+      "ingame_name": "tid_skill_name_hypnomindbreak_mindbreak_passive",
+      "status_passive": true,
+      "categories": [
+        "Control & Tempo",
+        "Debuff"
+      ],
+      "is_perk": false
+    },
+    {
+      "kind": "passive",
+      "id": 149,
+      "name": "Mindbreak on Enter",
+      "description": "When it enters combat, it inflicts Mindbreak on an enemy dragon.",
+      "skill_id": 644,
+      "special_icon": 1,
+      "cooldown": 0,
+      "effect_types": [
+        "GIVE_PASSIVE"
+      ],
+      "targets": [
+        "ENEMY"
+      ],
+      "effect_count": 1,
+      "multiplier": null,
+      "status_icons": [
+        8
+      ],
+      "dragons": [],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 0,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 156,
+      "trigger": "Upon Enter Battle",
+      "durations": [
+        3
+      ],
+      "effects": [
+        {
+          "id": 938,
+          "type": "GIVE_PASSIVE",
+          "target": "ENEMY",
+          "passives": [
+            148
+          ]
+        }
+      ],
+      "config_name": "Hypno Doomscroll Leaderboard - Mindbreak on Enter",
+      "effect_vfx": "generic_hidden_vfx",
+      "ingame_name": "Mindbreak on Enter",
+      "categories": [
+        "Control & Tempo",
+        "Debuff"
+      ],
+      "is_perk": false
+    },
+    {
+      "kind": "passive",
+      "id": 150,
+      "name": "Mindbreak on Death",
+      "description": "When it dies, it inflicts Mindbreak on an enemy dragon.",
+      "skill_id": 645,
+      "special_icon": 1,
+      "cooldown": 0,
+      "effect_types": [
+        "GIVE_PASSIVE"
+      ],
+      "targets": [
+        "ENEMY"
+      ],
+      "effect_count": 1,
+      "multiplier": null,
+      "status_icons": [
+        8
+      ],
+      "dragons": [],
+      "skins": [],
+      "titans": [],
+      "dragon_count": 0,
+      "skin_count": 0,
+      "titan_count": 0,
+      "order": 157,
+      "trigger": "Caster Defeated",
+      "durations": [
+        3
+      ],
+      "effects": [
+        {
+          "id": 939,
+          "type": "GIVE_PASSIVE",
+          "target": "ENEMY",
+          "passives": [
+            148
+          ]
+        }
+      ],
+      "config_name": "Hypno Doomscroll Leaderboard - Mindbreak on Death",
+      "effect_vfx": "generic_hidden_vfx",
+      "ingame_name": "Mindbreak on Death",
+      "categories": [
+        "Control & Tempo",
+        "Debuff"
+      ],
+      "is_perk": false
+    },
+    {
       "kind": "post",
       "id": 1,
       "name": "Berserk",
@@ -341793,7 +343761,7 @@
       "dragon_count": 1,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 153,
+      "order": 158,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341836,7 +343804,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 154,
+      "order": 159,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341879,7 +343847,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 155,
+      "order": 160,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341922,7 +343890,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 156,
+      "order": 161,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -341965,7 +343933,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 157,
+      "order": 162,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342008,7 +343976,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 158,
+      "order": 163,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342052,7 +344020,7 @@
       "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 159,
+      "order": 164,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342096,7 +344064,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 160,
+      "order": 165,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342141,7 +344109,7 @@
       "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 161,
+      "order": 166,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342185,7 +344153,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 162,
+      "order": 167,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342235,7 +344203,7 @@
       "dragon_count": 6,
       "skin_count": 0,
       "titan_count": 1,
-      "order": 163,
+      "order": 168,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342281,7 +344249,7 @@
       "dragon_count": 1,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 164,
+      "order": 169,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342330,7 +344298,7 @@
       "dragon_count": 0,
       "skin_count": 6,
       "titan_count": 0,
-      "order": 165,
+      "order": 170,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342373,7 +344341,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 166,
+      "order": 171,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342416,7 +344384,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 167,
+      "order": 172,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342459,7 +344427,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 168,
+      "order": 173,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342502,7 +344470,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 169,
+      "order": 174,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342546,7 +344514,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 170,
+      "order": 175,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342589,7 +344557,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 171,
+      "order": 176,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342632,7 +344600,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 172,
+      "order": 177,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342675,7 +344643,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 173,
+      "order": 178,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342719,7 +344687,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 174,
+      "order": 179,
       "trigger": "Caster Kills Enemy",
       "durations": [],
       "effects": [
@@ -342763,7 +344731,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 175,
+      "order": 180,
       "trigger": null,
       "durations": [],
       "effects": [
@@ -342819,7 +344787,7 @@
       "dragon_count": 6,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 176,
+      "order": 181,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -342871,7 +344839,8 @@
         102,
         105,
         112,
-        607
+        607,
+        646
       ],
       "special_icon": null,
       "cooldown": 3,
@@ -342898,7 +344867,7 @@
       "dragon_count": 5,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 177,
+      "order": 182,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -342970,7 +344939,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 178,
+      "order": 183,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343035,7 +345004,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 179,
+      "order": 184,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343100,7 +345069,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 180,
+      "order": 185,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343181,7 +345150,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 181,
+      "order": 186,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343245,7 +345214,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 182,
+      "order": 187,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343310,7 +345279,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 183,
+      "order": 188,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343373,7 +345342,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 184,
+      "order": 189,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343441,7 +345410,7 @@
       "dragon_count": 1,
       "skin_count": 2,
       "titan_count": 0,
-      "order": 185,
+      "order": 190,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343514,7 +345483,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 186,
+      "order": 191,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343580,7 +345549,7 @@
       "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 187,
+      "order": 192,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343652,7 +345621,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 188,
+      "order": 193,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343723,7 +345692,7 @@
       "dragon_count": 2,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 189,
+      "order": 194,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343797,7 +345766,7 @@
       "dragon_count": 0,
       "skin_count": 2,
       "titan_count": 0,
-      "order": 190,
+      "order": 195,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343864,7 +345833,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 191,
+      "order": 196,
       "trigger": "Attack Moves",
       "lbp_id": 5,
       "durations": [
@@ -343925,7 +345894,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 192,
+      "order": 197,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -343989,7 +345958,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 193,
+      "order": 198,
       "trigger": null,
       "lbp_id": 6,
       "durations": [
@@ -344050,7 +346019,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 194,
+      "order": 199,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -344115,7 +346084,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 195,
+      "order": 200,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -344181,7 +346150,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 196,
+      "order": 201,
       "trigger": "Attack Moves",
       "lbp_id": 10,
       "durations": [
@@ -344238,7 +346207,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 197,
+      "order": 202,
       "trigger": null,
       "lbp_id": 12,
       "durations": [
@@ -344292,7 +346261,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 198,
+      "order": 203,
       "trigger": "Attack Moves",
       "lbp_id": 13,
       "durations": [
@@ -344355,7 +346324,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 199,
+      "order": 204,
       "trigger": "Attack Moves",
       "lbp_id": 14,
       "durations": [
@@ -344412,7 +346381,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 200,
+      "order": 205,
       "trigger": null,
       "lbp_id": 15,
       "durations": [
@@ -344460,7 +346429,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 201,
+      "order": 206,
       "trigger": null,
       "lbp_id": 19,
       "durations": [
@@ -344516,7 +346485,7 @@
       "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 202,
+      "order": 207,
       "trigger": "Attack Moves",
       "lbp_id": 20,
       "durations": [
@@ -344581,7 +346550,7 @@
       "dragon_count": 2,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 203,
+      "order": 208,
       "trigger": "Attack Moves",
       "lbp_id": 21,
       "durations": [
@@ -344658,7 +346627,7 @@
       "dragon_count": 5,
       "skin_count": 3,
       "titan_count": 1,
-      "order": 204,
+      "order": 209,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -344777,7 +346746,7 @@
       "dragon_count": 1,
       "skin_count": 3,
       "titan_count": 0,
-      "order": 205,
+      "order": 210,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -344859,7 +346828,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 206,
+      "order": 211,
       "trigger": null,
       "lbp_id": null,
       "durations": [
@@ -344930,7 +346899,7 @@
       "dragon_count": 3,
       "skin_count": 3,
       "titan_count": 3,
-      "order": 207,
+      "order": 212,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -345018,7 +346987,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 208,
+      "order": 213,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -345082,7 +347051,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 209,
+      "order": 214,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -345147,7 +347116,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 210,
+      "order": 215,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -345211,7 +347180,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 211,
+      "order": 216,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -345285,7 +347254,7 @@
       "dragon_count": 2,
       "skin_count": 2,
       "titan_count": 0,
-      "order": 212,
+      "order": 217,
       "trigger": "Attack Moves",
       "lbp_id": 32,
       "durations": [
@@ -345354,7 +347323,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 213,
+      "order": 218,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -345416,7 +347385,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 214,
+      "order": 219,
       "trigger": null,
       "lbp_id": 33,
       "durations": [
@@ -345479,7 +347448,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 215,
+      "order": 220,
       "trigger": "Attack Moves",
       "lbp_id": 36,
       "durations": [
@@ -345542,7 +347511,7 @@
       "dragon_count": 0,
       "skin_count": 1,
       "titan_count": 0,
-      "order": 216,
+      "order": 221,
       "trigger": "Attack Moves",
       "lbp_id": 37,
       "durations": [
@@ -345603,7 +347572,7 @@
       "dragon_count": 1,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 217,
+      "order": 222,
       "trigger": "Attack Moves",
       "lbp_id": null,
       "durations": [
@@ -345664,7 +347633,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 218,
+      "order": 223,
       "trigger": null,
       "lbp_id": 39,
       "durations": [
@@ -345714,7 +347683,7 @@
       "dragon_count": 0,
       "skin_count": 0,
       "titan_count": 0,
-      "order": 219,
+      "order": 224,
       "trigger": null,
       "lbp_id": 40,
       "durations": [

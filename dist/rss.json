@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T14:51:54Z",
-  "count": 2494,
+  "generated_at": "2026-12-18T12:49:00Z",
+  "count": 2500,
   "resources": [
     {
       "key": "album14.sticker.*",
@@ -12330,6 +12330,13 @@
       "family": "heroic_race_pass"
     },
     {
+      "key": "heroic_race_pass_points.20270114",
+      "name": "heroic_race_pass_points.20270114",
+      "type": "currency",
+      "image_url": "",
+      "family": "heroic_race_pass"
+    },
+    {
       "key": "heroic_race_pass_points.s1",
       "name": "heroic_race_pass_points.s1",
       "type": "currency",
@@ -17356,6 +17363,20 @@
       "family": "titan_draft_extra_card_token"
     },
     {
+      "key": "titan_draft_extra_card_token.s3",
+      "name": "titan_draft_extra_card_token.s3",
+      "type": "currency",
+      "image_url": "",
+      "family": "titan_draft_extra_card_token"
+    },
+    {
+      "key": "titan_draft_extra_card_token.s4",
+      "name": "titan_draft_extra_card_token.s4",
+      "type": "currency",
+      "image_url": "",
+      "family": "titan_draft_extra_card_token"
+    },
+    {
       "key": "titan_pass_points.*",
       "name": "titan_pass_points.*",
       "type": "currency",
@@ -17372,6 +17393,20 @@
     {
       "key": "titan_pass_points.20261230",
       "name": "titan_pass_points.20261230",
+      "type": "currency",
+      "image_url": "",
+      "family": "titan_pass"
+    },
+    {
+      "key": "titan_pass_points.20270120",
+      "name": "titan_pass_points.20270120",
+      "type": "currency",
+      "image_url": "",
+      "family": "titan_pass"
+    },
+    {
+      "key": "titan_pass_points.20270210",
+      "name": "titan_pass_points.20270210",
       "type": "currency",
       "image_url": "",
       "family": "titan_pass"
@@ -17435,6 +17470,13 @@
     {
       "key": "tree_of_life_pass_points.20261203",
       "name": "tree_of_life_pass_points.20261203",
+      "type": "currency",
+      "image_url": "",
+      "family": "tree_of_life_pass"
+    },
+    {
+      "key": "tree_of_life_pass_points.20270114",
+      "name": "tree_of_life_pass_points.20270114",
       "type": "currency",
       "image_url": "",
       "family": "tree_of_life_pass"
