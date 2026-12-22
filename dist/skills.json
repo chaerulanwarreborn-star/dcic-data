@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:05:46Z",
+  "generated_at": "2026-12-22T11:53:54Z",
   "schema_version": 3,
   "count": 664,
   "linked_count": 346,
@@ -29742,7 +29742,7 @@
     "3521": [
       "Aegis Radiance Dragon",
       "L",
-      "3521_dragon_aegisradiance",
+      "3521_dragon_aegisradiance_b",
       [
         "aegis",
         "vip"
@@ -29895,7 +29895,7 @@
     "3528": [
       "High Flamewarden",
       "H",
-      "3526_dragon_snowmeltphoenix",
+      "3528_dragon_highflamewarden",
       [],
       0,
       [
@@ -29906,7 +29906,7 @@
       ]
     ],
     "3479": [
-      "Apex of Night Dragon",
+      "Apex of Night",
       "H",
       "3479_dragon_apexofnightreveal1",
       [
@@ -88850,8 +88850,8 @@
     {
       "id": 34791,
       "order": 654,
-      "name": "tid_skill_name_apexofnight_active_1",
-      "description": "tid_skill_description_apexofnight_active_1",
+      "name": "COMING SOON",
+      "description": "COMING SOON",
       "cooldown": 2,
       "effects": [
         {
@@ -88927,8 +88927,8 @@
     {
       "id": 34793,
       "order": 655,
-      "name": "tid_skill_name_apexofnight_passive_1",
-      "description": "tid_skill_description_apexofnight_passive_1",
+      "name": "Nightstalker",
+      "description": "Strong elemental hits also strike 2 other opponents from the dark",
       "cooldown": 0,
       "effects": [
         {
@@ -88997,8 +88997,8 @@
     {
       "id": 34794,
       "order": 656,
-      "name": "tid_skill_name_apexofnight_passive_2",
-      "description": "tid_skill_description_apexofnight_passive_2",
+      "name": "COMING SOON",
+      "description": "COMING SOON",
       "cooldown": 0,
       "effects": [
         {
@@ -89064,8 +89064,8 @@
     {
       "id": 34792,
       "order": 657,
-      "name": "tid_skill_name_apexofnight_active_2",
-      "description": "tid_skill_description_apexofnight_active_2",
+      "name": "COMING SOON",
+      "description": "COMING SOON",
       "cooldown": 3,
       "effects": [
         {
@@ -277377,8 +277377,8 @@
     },
     {
       "id": 347902,
-      "name": "Apex of Night Attack 2",
-      "ingame_name": "tid_skill_name_apexofnight_active_2",
+      "name": "COMING SOON",
+      "ingame_name": "COMING SOON",
       "config_name": "Apex of Night Attack 2",
       "element": "ph",
       "element_name": "Physical",
@@ -277433,8 +277433,8 @@
     },
     {
       "id": 347901,
-      "name": "Apex of Night Attack 1",
-      "ingame_name": "tid_skill_name_apexofnight_active_1",
+      "name": "COMING SOON",
+      "ingame_name": "COMING SOON",
       "config_name": "Apex of Night Attack 1",
       "element": "d",
       "element_name": "Dark",
@@ -277489,8 +277489,8 @@
     },
     {
       "id": 347905,
-      "name": "Apex of Night Attack 3 Trained",
-      "ingame_name": "tid_skiill_name_apexofnight3_trained",
+      "name": "COMING SOON",
+      "ingame_name": "COMING SOON",
       "config_name": "Apex of Night Attack 3 Trained",
       "element": "ph",
       "element_name": "Physical",
@@ -277533,8 +277533,8 @@
     },
     {
       "id": 347906,
-      "name": "Apex of Night Attack 4 Trained",
-      "ingame_name": "tid_skiill_name_apexofnight4_trained",
+      "name": "COMING SOON",
+      "ingame_name": "COMING SOON",
       "config_name": "Apex of Night Attack 4 Trained",
       "element": "ph",
       "element_name": "Physical",
@@ -335579,13 +335579,13 @@
         "multiplier": 1.5,
         "damage": 2000
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "COMING SOON",
+      "description": "COMING SOON",
+      "skill_id": 34791,
       "skill_ids": [
         34791
       ],
-      "cooldown": null,
+      "cooldown": 2,
       "kinds": [
         "active"
       ],
@@ -335644,13 +335644,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "Nightstalker",
+      "description": "Strong elemental hits also strike 2 other opponents from the dark",
+      "skill_id": 34793,
       "skill_ids": [
         34793
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "mix"
       ],
@@ -335712,13 +335712,13 @@
         "multiplier": 1.5,
         "damage": 2000
       },
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "COMING SOON",
+      "description": "COMING SOON",
+      "skill_id": 34792,
       "skill_ids": [
         34792
       ],
-      "cooldown": null,
+      "cooldown": 3,
       "kinds": [
         "active"
       ],
@@ -335773,13 +335773,13 @@
       ],
       "hit_chance": 1,
       "params": {},
-      "name": "Special Effect",
-      "description": "",
-      "skill_id": null,
+      "name": "COMING SOON",
+      "description": "COMING SOON",
+      "skill_id": 34794,
       "skill_ids": [
         34794
       ],
-      "cooldown": null,
+      "cooldown": 0,
       "kinds": [
         "passive"
       ],
@@ -343504,8 +343504,8 @@
     {
       "kind": "passive",
       "id": 347931,
-      "name": "Apex of Night Passive - 1",
-      "description": "tid_skill_description_apexofnight_passive_1",
+      "name": "Nightstalker",
+      "description": "Strong elemental hits also strike 2 other opponents from the dark",
       "skill_id": 34793,
       "special_icon": 1,
       "cooldown": 0,
@@ -343538,7 +343538,7 @@
       ],
       "config_name": "Apex of Night Passive - 1",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_apexofnight_passive_1",
+      "ingame_name": "Nightstalker",
       "categories": [
         "Offense"
       ],
@@ -343547,8 +343547,8 @@
     {
       "kind": "passive",
       "id": 347942,
-      "name": "Apex of Night Passive - 2",
-      "description": "tid_skill_description_apexofnight_passive_2",
+      "name": "COMING SOON",
+      "description": "COMING SOON",
       "skill_id": 34794,
       "special_icon": 1,
       "cooldown": 0,
@@ -343581,7 +343581,7 @@
       ],
       "config_name": "Apex of Night Passive - 2",
       "effect_vfx": "generic_hidden_vfx",
-      "ingame_name": "tid_skill_name_apexofnight_passive_2",
+      "ingame_name": "COMING SOON",
       "categories": [
         "Revival",
         "Recovery",

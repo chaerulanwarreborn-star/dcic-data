@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T19:05:07.503816Z",
+  "generated_at": "2026-12-22T11:53:22.354697Z",
   "source_file": "game_config.json",
   "event_count": 89,
   "events": [
@@ -3648,15 +3648,8 @@
           "id": 3528,
           "name": "High Flamewarden",
           "rarity": "H",
-          "img_name": "3526_dragon_snowmeltphoenix",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png"
-        },
-        {
-          "id": 3518,
-          "name": "High Drake Frost",
-          "rarity": "H",
-          "img_name": "3518_dragon_highdrakefrost",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3518_dragon_highdrakefrost_3.png"
+          "img_name": "3528_dragon_highflamewarden",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png"
         },
         {
           "id": 3127,
@@ -3680,7 +3673,7 @@
           "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2203_dragon_vibrant_3.png"
         }
       ],
-      "featured_dragon_count": 5,
+      "featured_dragon_count": 4,
       "building_id": 11088,
       "building_image": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/items/buildings/0837_heroic_island_generic.png",
       "featured_dragon_id": 3528,

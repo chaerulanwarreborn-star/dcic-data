@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:05:35Z",
+  "generated_at": "2026-12-22T11:53:46Z",
   "collections": [
     {
       "id": 3015,
@@ -52532,18 +52532,15 @@
             },
             {
               "position": 3,
-              "reward_id": 909,
+              "reward_id": 2,
               "rewards": [
                 {
-                  "kind": "item",
-                  "id": 12002,
-                  "name": "Spooky Cookies",
-                  "amount": 1,
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/decorations/ui_12002_deco_spookycookies@2x.png",
-                  "popup": {
-                    "kind": "item",
-                    "id": 12002
-                  }
+                  "kind": "resource",
+                  "type": "food",
+                  "key": "f",
+                  "name": "Food",
+                  "amount": 2000,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
                 }
               ]
             },
@@ -52605,18 +52602,15 @@
             },
             {
               "position": 7,
-              "reward_id": 909,
+              "reward_id": 2,
               "rewards": [
                 {
-                  "kind": "item",
-                  "id": 12002,
-                  "name": "Spooky Cookies",
-                  "amount": 1,
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/decorations/ui_12002_deco_spookycookies@2x.png",
-                  "popup": {
-                    "kind": "item",
-                    "id": 12002
-                  }
+                  "kind": "resource",
+                  "type": "food",
+                  "key": "f",
+                  "name": "Food",
+                  "amount": 2000,
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/resources/ic-food.png"
                 }
               ]
             },

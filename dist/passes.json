@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-18T19:05:05.786300Z",
+  "generated_at": "2026-12-22T11:53:20.915728Z",
   "source_file": "side_events_config.json",
   "archive_enabled": false,
   "data_scope": "all_passes_present_in_side_events_source",
@@ -639358,7 +639358,7 @@
                 "reward": {
                   "reward_id": 435005,
                   "name": "Legendary Treasure Key",
-                  "amount": 10,
+                  "amount": 20,
                   "kind": "resource",
                   "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
                   "popup": {},
@@ -639370,7 +639370,7 @@
                       "resource": "treasure_key",
                       "key": "permanent_gacha.legendary",
                       "name": "Legendary Treasure Key",
-                      "amount": 10,
+                      "amount": 20,
                       "subtype": "legendary",
                       "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
                       "image_candidates": [
@@ -639380,7 +639380,7 @@
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.legendary": 10
+                      "permanent_gacha.legendary": 20
                     }
                   ]
                 },
@@ -639460,7 +639460,7 @@
                 "reward": {
                   "reward_id": 435011,
                   "name": "Mythical Treasure Key",
-                  "amount": 25,
+                  "amount": 10,
                   "kind": "resource",
                   "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png",
                   "popup": {},
@@ -639472,7 +639472,7 @@
                       "resource": "treasure_key",
                       "key": "permanent_gacha.mythical",
                       "name": "Mythical Treasure Key",
-                      "amount": 25,
+                      "amount": 10,
                       "subtype": "mythical",
                       "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png",
                       "image_candidates": [
@@ -639482,7 +639482,7 @@
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.mythical": 25
+                      "permanent_gacha.mythical": 10
                     }
                   ]
                 },
@@ -639551,7 +639551,7 @@
                 "reward": {
                   "reward_id": 435019,
                   "name": "New Dawn Dragon Orbs",
-                  "amount": 80,
+                  "amount": 100,
                   "kind": "dragon_orbs",
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2461_dragon_newdawn_b_3.png",
                   "popup": {
@@ -639567,7 +639567,7 @@
                       "id": 2461,
                       "dragon_id": 2461,
                       "name": "New Dawn Dragon Orbs",
-                      "amount": 80,
+                      "amount": 100,
                       "dragon_rarity": "M",
                       "img_name_mobile": "2461_dragon_newdawn_b",
                       "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2461_dragon_newdawn_b_3.png",
@@ -639586,7 +639586,7 @@
                     {
                       "seeds": [
                         {
-                          "amount": 80,
+                          "amount": 100,
                           "id": 2461
                         }
                       ]
@@ -639613,7 +639613,7 @@
                 "reward": {
                   "reward_id": 435023,
                   "name": "New Dawn Dragon Orbs",
-                  "amount": 90,
+                  "amount": 120,
                   "kind": "dragon_orbs",
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2461_dragon_newdawn_b_3.png",
                   "popup": {
@@ -639629,7 +639629,7 @@
                       "id": 2461,
                       "dragon_id": 2461,
                       "name": "New Dawn Dragon Orbs",
-                      "amount": 90,
+                      "amount": 120,
                       "dragon_rarity": "M",
                       "img_name_mobile": "2461_dragon_newdawn_b",
                       "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_2461_dragon_newdawn_b_3.png",
@@ -639648,7 +639648,7 @@
                     {
                       "seeds": [
                         {
-                          "amount": 90,
+                          "amount": 120,
                           "id": 2461
                         }
                       ]
@@ -639675,7 +639675,7 @@
                 "reward": {
                   "reward_id": 435027,
                   "name": "High Fungus Dragon Orbs",
-                  "amount": 90,
+                  "amount": 50,
                   "kind": "dragon_orbs",
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3366_dragon_highfungus_3.png",
                   "popup": {
@@ -639691,7 +639691,7 @@
                       "id": 3366,
                       "dragon_id": 3366,
                       "name": "High Fungus Dragon Orbs",
-                      "amount": 90,
+                      "amount": 50,
                       "dragon_rarity": "H",
                       "img_name_mobile": "3366_dragon_highfungus",
                       "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3366_dragon_highfungus_3.png",
@@ -639710,7 +639710,7 @@
                     {
                       "seeds": [
                         {
-                          "amount": 90,
+                          "amount": 50,
                           "id": 3366
                         }
                       ]
@@ -639736,30 +639736,46 @@
                 ],
                 "reward": {
                   "reward_id": 435031,
-                  "name": "Heroic Treasure Key",
-                  "amount": 5,
-                  "kind": "resource",
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-mds-special.png",
-                  "popup": {},
+                  "name": "High Fungus Dragon Orbs",
+                  "amount": 70,
+                  "kind": "dragon_orbs",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3366_dragon_highfungus_3.png",
+                  "popup": {
+                    "kind": "dragon_orbs",
+                    "id": 3366
+                  },
                   "rarity": "",
                   "items": [
                     {
-                      "kind": "resource",
-                      "type": "treasure_key",
-                      "resource": "treasure_key",
-                      "key": "permanent_gacha.heroic",
-                      "name": "Heroic Treasure Key",
-                      "amount": 5,
-                      "subtype": "heroic",
-                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-mds-special.png",
-                      "image_candidates": [
-                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-mds-special.png"
-                      ]
+                      "kind": "dragon_orbs",
+                      "type": "dragon_orbs",
+                      "asset_kind": "dragon_orbs",
+                      "id": 3366,
+                      "dragon_id": 3366,
+                      "name": "High Fungus Dragon Orbs",
+                      "amount": 70,
+                      "dragon_rarity": "H",
+                      "img_name_mobile": "3366_dragon_highfungus",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3366_dragon_highfungus_3.png",
+                      "thumbnail_candidates": [
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3366_dragon_highfungus_3.png"
+                      ],
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3366_dragon_highfungus_3.png",
+                      "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-h-mid-shadow.png",
+                      "popup": {
+                        "kind": "dragon_orbs",
+                        "id": 3366
+                      }
                     }
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.heroic": 5
+                      "seeds": [
+                        {
+                          "amount": 70,
+                          "id": 3366
+                        }
+                      ]
                     }
                   ]
                 },
@@ -640092,7 +640108,7 @@
                 "reward": {
                   "reward_id": 435025,
                   "name": "Legendary Treasure Key",
-                  "amount": 25,
+                  "amount": 20,
                   "kind": "resource",
                   "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
                   "popup": {},
@@ -640104,7 +640120,7 @@
                       "resource": "treasure_key",
                       "key": "permanent_gacha.legendary",
                       "name": "Legendary Treasure Key",
-                      "amount": 25,
+                      "amount": 20,
                       "subtype": "legendary",
                       "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
                       "image_candidates": [
@@ -640114,7 +640130,7 @@
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.legendary": 25
+                      "permanent_gacha.legendary": 20
                     }
                   ]
                 },
@@ -640138,7 +640154,7 @@
                 "reward": {
                   "reward_id": 435029,
                   "name": "Mythical Treasure Key",
-                  "amount": 30,
+                  "amount": 10,
                   "kind": "resource",
                   "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png",
                   "popup": {},
@@ -640150,7 +640166,7 @@
                       "resource": "treasure_key",
                       "key": "permanent_gacha.mythical",
                       "name": "Mythical Treasure Key",
-                      "amount": 30,
+                      "amount": 10,
                       "subtype": "mythical",
                       "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png",
                       "image_candidates": [
@@ -640160,7 +640176,7 @@
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.mythical": 30
+                      "permanent_gacha.mythical": 10
                     }
                   ]
                 },
@@ -640183,30 +640199,32 @@
                 ],
                 "reward": {
                   "reward_id": 435033,
-                  "name": "Heroic Treasure Key",
-                  "amount": 5,
+                  "name": "Mythical Joker Orbs",
+                  "amount": 30,
                   "kind": "resource",
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-mds-special.png",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-joker-m.png",
                   "popup": {},
-                  "rarity": "",
+                  "rarity": "M",
                   "items": [
                     {
                       "kind": "resource",
-                      "type": "treasure_key",
-                      "resource": "treasure_key",
-                      "key": "permanent_gacha.heroic",
-                      "name": "Heroic Treasure Key",
-                      "amount": 5,
-                      "subtype": "heroic",
-                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-mds-special.png",
-                      "image_candidates": [
-                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-mds-special.png"
-                      ]
+                      "type": "joker_orbs",
+                      "resource": "joker_orbs",
+                      "key": "rarity_seeds",
+                      "name": "Mythical Joker Orbs",
+                      "amount": 30,
+                      "rarity": "M",
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-joker-m.png"
                     }
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.heroic": 5
+                      "rarity_seeds": [
+                        {
+                          "rarity": "M",
+                          "amount": 30
+                        }
+                      ]
                     }
                   ]
                 },
@@ -640492,29 +640510,49 @@
                 ],
                 "reward": {
                   "reward_id": 435008,
-                  "name": "S Sticker Pack",
+                  "name": "Joker Orbs Chest",
                   "amount": 1,
-                  "kind": "resource",
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/ic_stickers_pack_s_massive.png",
-                  "popup": {},
+                  "kind": "chest",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_joker_orbs_random@2x.png",
+                  "popup": {
+                    "kind": "chest",
+                    "id": 16587,
+                    "type": "generic"
+                  },
                   "rarity": "",
                   "items": [
                     {
-                      "kind": "resource",
-                      "type": "sticker_pack",
-                      "resource": "sticker_pack",
-                      "key": "album_pack.s",
-                      "name": "S Sticker Pack",
+                      "kind": "chest",
+                      "type": "chest",
+                      "asset_kind": "chest",
+                      "id": 16587,
+                      "chest_id": 16587,
+                      "source_chest_id": 16587,
+                      "source_chest_img_name": "",
+                      "img_name": "",
+                      "chest_type": "generic",
+                      "chest_key": "generic:16587",
+                      "detail_file": "generic/11.json",
+                      "name": "Joker Orbs Chest",
                       "amount": 1,
-                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/ic_stickers_pack_s_massive.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_joker_orbs_random@2x.png",
                       "image_candidates": [
-                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/stickers/ic_stickers_pack_s_massive.png"
-                      ]
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_joker_orbs_random@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_chest_joker_orbs_random@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/chest_joker_orbs_random@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/chest_joker_orbs_random.png",
+                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+                      ],
+                      "popup": {
+                        "kind": "chest",
+                        "id": 16587,
+                        "type": "generic"
+                      }
                     }
                   ],
                   "raw": [
                     {
-                      "album_pack.s": 1
+                      "chest": 16587
                     }
                   ]
                 },
@@ -640693,30 +640731,49 @@
                 ],
                 "reward": {
                   "reward_id": 435016,
-                  "name": "Legendary Treasure Key",
-                  "amount": 10,
-                  "kind": "resource",
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
-                  "popup": {},
+                  "name": "Joker Orbs Chest",
+                  "amount": 1,
+                  "kind": "chest",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_joker_orbs_random@2x.png",
+                  "popup": {
+                    "kind": "chest",
+                    "id": 16587,
+                    "type": "generic"
+                  },
                   "rarity": "",
                   "items": [
                     {
-                      "kind": "resource",
-                      "type": "treasure_key",
-                      "resource": "treasure_key",
-                      "key": "permanent_gacha.legendary",
-                      "name": "Legendary Treasure Key",
-                      "amount": 10,
-                      "subtype": "legendary",
-                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
+                      "kind": "chest",
+                      "type": "chest",
+                      "asset_kind": "chest",
+                      "id": 16587,
+                      "chest_id": 16587,
+                      "source_chest_id": 16587,
+                      "source_chest_img_name": "",
+                      "img_name": "",
+                      "chest_type": "generic",
+                      "chest_key": "generic:16587",
+                      "detail_file": "generic/11.json",
+                      "name": "Joker Orbs Chest",
+                      "amount": 1,
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_joker_orbs_random@2x.png",
                       "image_candidates": [
-                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png"
-                      ]
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_joker_orbs_random@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_chest_joker_orbs_random@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/chest_joker_orbs_random@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/chest_joker_orbs_random.png",
+                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+                      ],
+                      "popup": {
+                        "kind": "chest",
+                        "id": 16587,
+                        "type": "generic"
+                      }
                     }
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.legendary": 10
+                      "chest": 16587
                     }
                   ]
                 },
@@ -640804,10 +640861,10 @@
                 ],
                 "reward": {
                   "reward_id": 435020,
-                  "name": "Mythical Treasure Key",
-                  "amount": 5,
+                  "name": "Legendary Treasure Key",
+                  "amount": 10,
                   "kind": "resource",
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png",
+                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
                   "popup": {},
                   "rarity": "",
                   "items": [
@@ -640815,19 +640872,19 @@
                       "kind": "resource",
                       "type": "treasure_key",
                       "resource": "treasure_key",
-                      "key": "permanent_gacha.mythical",
-                      "name": "Mythical Treasure Key",
-                      "amount": 5,
-                      "subtype": "mythical",
-                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png",
+                      "key": "permanent_gacha.legendary",
+                      "name": "Legendary Treasure Key",
+                      "amount": 10,
+                      "subtype": "legendary",
+                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
                       "image_candidates": [
-                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png"
+                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png"
                       ]
                     }
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.mythical": 5
+                      "permanent_gacha.legendary": 10
                     }
                   ]
                 },
@@ -640957,30 +641014,49 @@
                 ],
                 "reward": {
                   "reward_id": 435026,
-                  "name": "Mythical Treasure Key",
-                  "amount": 5,
-                  "kind": "resource",
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png",
-                  "popup": {},
+                  "name": "Joker Orbs Chest",
+                  "amount": 1,
+                  "kind": "chest",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_joker_orbs_random@2x.png",
+                  "popup": {
+                    "kind": "chest",
+                    "id": 16587,
+                    "type": "generic"
+                  },
                   "rarity": "",
                   "items": [
                     {
-                      "kind": "resource",
-                      "type": "treasure_key",
-                      "resource": "treasure_key",
-                      "key": "permanent_gacha.mythical",
-                      "name": "Mythical Treasure Key",
-                      "amount": 5,
-                      "subtype": "mythical",
-                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png",
+                      "kind": "chest",
+                      "type": "chest",
+                      "asset_kind": "chest",
+                      "id": 16587,
+                      "chest_id": 16587,
+                      "source_chest_id": 16587,
+                      "source_chest_img_name": "",
+                      "img_name": "",
+                      "chest_type": "generic",
+                      "chest_key": "generic:16587",
+                      "detail_file": "generic/11.json",
+                      "name": "Joker Orbs Chest",
+                      "amount": 1,
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_joker_orbs_random@2x.png",
                       "image_candidates": [
-                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-gold-special.png"
-                      ]
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_chest_joker_orbs_random@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_chest_joker_orbs_random@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/chest_joker_orbs_random@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/chest_joker_orbs_random.png",
+                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+                      ],
+                      "popup": {
+                        "kind": "chest",
+                        "id": 16587,
+                        "type": "generic"
+                      }
                     }
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.mythical": 5
+                      "chest": 16587
                     }
                   ]
                 },
@@ -641224,30 +641300,49 @@
                 ],
                 "reward": {
                   "reward_id": 435036,
-                  "name": "Legendary Treasure Key",
-                  "amount": 10,
-                  "kind": "resource",
-                  "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
-                  "popup": {},
+                  "name": "Joker Orbs Chest",
+                  "amount": 1,
+                  "kind": "chest",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_604_chest_joker_all_premium@2x.png",
+                  "popup": {
+                    "kind": "chest",
+                    "id": 16592,
+                    "type": "generic"
+                  },
                   "rarity": "",
                   "items": [
                     {
-                      "kind": "resource",
-                      "type": "treasure_key",
-                      "resource": "treasure_key",
-                      "key": "permanent_gacha.legendary",
-                      "name": "Legendary Treasure Key",
-                      "amount": 10,
-                      "subtype": "legendary",
-                      "image_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png",
+                      "kind": "chest",
+                      "type": "chest",
+                      "asset_kind": "chest",
+                      "id": 16592,
+                      "chest_id": 16592,
+                      "source_chest_id": 16592,
+                      "source_chest_img_name": "",
+                      "img_name": "",
+                      "chest_type": "generic",
+                      "chest_key": "generic:16592",
+                      "detail_file": "generic/16.json",
+                      "name": "Joker Orbs Chest",
+                      "amount": 1,
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_604_chest_joker_all_premium@2x.png",
                       "image_candidates": [
-                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/currency-icon/ic-gachakey-silver-special.png"
-                      ]
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_604_chest_joker_all_premium@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_604_chest_joker_all_premium@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/604_chest_joker_all_premium@2x.png",
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/604_chest_joker_all_premium.png",
+                        "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/override/ui_000_chest_diagram%402x.png"
+                      ],
+                      "popup": {
+                        "kind": "chest",
+                        "id": 16592,
+                        "type": "generic"
+                      }
                     }
                   ],
                   "raw": [
                     {
-                      "permanent_gacha.legendary": 10
+                      "chest": 16592
                     }
                   ]
                 },
@@ -654060,7 +654155,7 @@
                   "name": "High Flamewarden Orbs",
                   "amount": 100,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
                     "id": 3528
@@ -654076,12 +654171,12 @@
                       "name": "High Flamewarden Orbs",
                       "amount": 100,
                       "dragon_rarity": "H",
-                      "img_name_mobile": "3526_dragon_snowmeltphoenix",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "img_name_mobile": "3528_dragon_highflamewarden",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-h-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
@@ -654167,7 +654262,7 @@
                   "name": "High Flamewarden Orbs",
                   "amount": 100,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
                     "id": 3528
@@ -654183,12 +654278,12 @@
                       "name": "High Flamewarden Orbs",
                       "amount": 100,
                       "dragon_rarity": "H",
-                      "img_name_mobile": "3526_dragon_snowmeltphoenix",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "img_name_mobile": "3528_dragon_highflamewarden",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-h-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
@@ -654328,7 +654423,7 @@
                   "name": "High Flamewarden Orbs",
                   "amount": 100,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
                     "id": 3528
@@ -654344,12 +654439,12 @@
                       "name": "High Flamewarden Orbs",
                       "amount": 100,
                       "dragon_rarity": "H",
-                      "img_name_mobile": "3526_dragon_snowmeltphoenix",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "img_name_mobile": "3528_dragon_highflamewarden",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-h-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
@@ -654390,7 +654485,7 @@
                   "name": "High Flamewarden Orbs",
                   "amount": 140,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
                     "id": 3528
@@ -654406,12 +654501,12 @@
                       "name": "High Flamewarden Orbs",
                       "amount": 140,
                       "dragon_rarity": "H",
-                      "img_name_mobile": "3526_dragon_snowmeltphoenix",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "img_name_mobile": "3528_dragon_highflamewarden",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-h-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
@@ -654683,7 +654778,7 @@
                   "name": "High Flamewarden Orbs",
                   "amount": 300,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
                     "id": 3528
@@ -654699,12 +654794,12 @@
                       "name": "High Flamewarden Orbs",
                       "amount": 300,
                       "dragon_rarity": "H",
-                      "img_name_mobile": "3526_dragon_snowmeltphoenix",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "img_name_mobile": "3528_dragon_highflamewarden",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-h-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
@@ -654949,7 +655044,7 @@
                   "name": "High Flamewarden Orbs",
                   "amount": 200,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
                     "id": 3528
@@ -654965,12 +655060,12 @@
                       "name": "High Flamewarden Orbs",
                       "amount": 200,
                       "dragon_rarity": "H",
-                      "img_name_mobile": "3526_dragon_snowmeltphoenix",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "img_name_mobile": "3528_dragon_highflamewarden",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-h-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
@@ -656046,7 +656141,7 @@
                   "name": "High Flamewarden Orbs",
                   "amount": 20,
                   "kind": "dragon_orbs",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                   "popup": {
                     "kind": "dragon_orbs",
                     "id": 3528
@@ -656062,12 +656157,12 @@
                       "name": "High Flamewarden Orbs",
                       "amount": 20,
                       "dragon_rarity": "H",
-                      "img_name_mobile": "3526_dragon_snowmeltphoenix",
-                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "img_name_mobile": "3528_dragon_highflamewarden",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "thumbnail_candidates": [
-                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png"
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png"
                       ],
-                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3526_dragon_snowmeltphoenix_3.png",
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3528_dragon_highflamewarden_3.png",
                       "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-h-mid-shadow.png",
                       "popup": {
                         "kind": "dragon_orbs",
@@ -659365,6 +659460,68 @@
               },
               {
                 "order": 8,
+                "id": 432029,
+                "points": 75,
+                "requirements": [
+                  {
+                    "id": 432029,
+                    "type": "EARN_CURRENCY",
+                    "amount": 75,
+                    "rules": {
+                      "currency_id": "tree_of_life_pass_points.20270114"
+                    },
+                    "icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/pass/ic-pass-points-massive.png"
+                  }
+                ],
+                "reward": {
+                  "reward_id": 432029,
+                  "name": "Snowscape Dragon Orbs",
+                  "amount": 310,
+                  "kind": "dragon_orbs",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3415_dragon_snowscape_3.png",
+                  "popup": {
+                    "kind": "dragon_orbs",
+                    "id": 3415
+                  },
+                  "rarity": "",
+                  "items": [
+                    {
+                      "kind": "dragon_orbs",
+                      "type": "dragon_orbs",
+                      "asset_kind": "dragon_orbs",
+                      "id": 3415,
+                      "dragon_id": 3415,
+                      "name": "Snowscape Dragon Orbs",
+                      "amount": 310,
+                      "dragon_rarity": "M",
+                      "img_name_mobile": "3415_dragon_snowscape",
+                      "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3415_dragon_snowscape_3.png",
+                      "thumbnail_candidates": [
+                        "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3415_dragon_snowscape_3.png"
+                      ],
+                      "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3415_dragon_snowscape_3.png",
+                      "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-m-mid-shadow.png",
+                      "popup": {
+                        "kind": "dragon_orbs",
+                        "id": 3415
+                      }
+                    }
+                  ],
+                  "raw": [
+                    {
+                      "seeds": [
+                        {
+                          "id": 3415,
+                          "amount": 310
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "claim_limit": 1
+              },
+              {
+                "order": 9,
                 "id": 432016,
                 "points": 85,
                 "requirements": [
@@ -659429,7 +659586,7 @@
                 "claim_limit": 1
               },
               {
-                "order": 9,
+                "order": 10,
                 "id": 432018,
                 "points": 95,
                 "requirements": [
@@ -665402,7 +665559,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11980,
+                    "id": 11974,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -665411,14 +665568,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11980,
-                      "chest_id": 11980,
-                      "source_chest_id": 11980,
+                      "id": 11974,
+                      "chest_id": 11974,
+                      "source_chest_id": 11974,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11980",
-                      "detail_file": "generic/12.json",
+                      "chest_key": "generic:11974",
+                      "detail_file": "generic/06.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -665431,14 +665588,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11980,
+                        "id": 11974,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11980
+                      "chest": 11974
                     }
                   ]
                 },
@@ -665604,7 +665761,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11980,
+                    "id": 11974,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -665613,14 +665770,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11980,
-                      "chest_id": 11980,
-                      "source_chest_id": 11980,
+                      "id": 11974,
+                      "chest_id": 11974,
+                      "source_chest_id": 11974,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11980",
-                      "detail_file": "generic/12.json",
+                      "chest_key": "generic:11974",
+                      "detail_file": "generic/06.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -665633,14 +665790,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11980,
+                        "id": 11974,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11980
+                      "chest": 11974
                     }
                   ]
                 },
@@ -665760,7 +665917,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11980,
+                    "id": 11974,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -665769,14 +665926,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11980,
-                      "chest_id": 11980,
-                      "source_chest_id": 11980,
+                      "id": 11974,
+                      "chest_id": 11974,
+                      "source_chest_id": 11974,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11980",
-                      "detail_file": "generic/12.json",
+                      "chest_key": "generic:11974",
+                      "detail_file": "generic/06.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -665789,14 +665946,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11980,
+                        "id": 11974,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11980
+                      "chest": 11974
                     }
                   ]
                 },
@@ -665871,7 +666028,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11980,
+                    "id": 11974,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -665880,14 +666037,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11980,
-                      "chest_id": 11980,
-                      "source_chest_id": 11980,
+                      "id": 11974,
+                      "chest_id": 11974,
+                      "source_chest_id": 11974,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11980",
-                      "detail_file": "generic/12.json",
+                      "chest_key": "generic:11974",
+                      "detail_file": "generic/06.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -665900,14 +666057,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11980,
+                        "id": 11974,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11980
+                      "chest": 11974
                     }
                   ]
                 },
@@ -666069,7 +666226,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_184_chest_eggshellorbs@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11981,
+                    "id": 11975,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -666078,14 +666235,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11981,
-                      "chest_id": 11981,
-                      "source_chest_id": 11981,
+                      "id": 11975,
+                      "chest_id": 11975,
+                      "source_chest_id": 11975,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11981",
-                      "detail_file": "generic/13.json",
+                      "chest_key": "generic:11975",
+                      "detail_file": "generic/07.json",
                       "name": "Arena Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_184_chest_eggshellorbs@2x.png",
@@ -666098,14 +666255,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11981,
+                        "id": 11975,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11981
+                      "chest": 11975
                     }
                   ]
                 },
@@ -666180,7 +666337,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_184_chest_eggshellorbs@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11981,
+                    "id": 11975,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -666189,14 +666346,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11981,
-                      "chest_id": 11981,
-                      "source_chest_id": 11981,
+                      "id": 11975,
+                      "chest_id": 11975,
+                      "source_chest_id": 11975,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11981",
-                      "detail_file": "generic/13.json",
+                      "chest_key": "generic:11975",
+                      "detail_file": "generic/07.json",
                       "name": "Arena Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_184_chest_eggshellorbs@2x.png",
@@ -666209,14 +666366,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11981,
+                        "id": 11975,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11981
+                      "chest": 11975
                     }
                   ]
                 },
@@ -668181,11 +668338,11 @@
           "id": 3521,
           "name": "Aegis Radiance Dragon",
           "rarity": "L",
-          "img_name": "3521_dragon_aegisradiance",
-          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
-          "baby_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3521_dragon_aegisradiance_1@2x.png",
+          "img_name": "3521_dragon_aegisradiance_b",
+          "thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
+          "baby_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3521_dragon_aegisradiance_b_1@2x.png",
           "baby_image_candidates": [
-            "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3521_dragon_aegisradiance_1@2x.png"
+            "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3521_dragon_aegisradiance_b_1@2x.png"
           ],
           "path": "premium"
         }
@@ -668228,7 +668385,7 @@
               "name": "Aegis Radiance Dragon Orbs",
               "amount": 5,
               "kind": "dragon_orbs",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
               "popup": {
                 "kind": "dragon_orbs",
                 "id": 3521
@@ -668244,12 +668401,12 @@
                   "name": "Aegis Radiance Dragon Orbs",
                   "amount": 5,
                   "dragon_rarity": "L",
-                  "img_name_mobile": "3521_dragon_aegisradiance",
-                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "img_name_mobile": "3521_dragon_aegisradiance_b",
+                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "thumbnail_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png"
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png"
                   ],
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-l-mid-shadow.png",
                   "popup": {
                     "kind": "dragon_orbs",
@@ -668653,7 +668810,7 @@
               "name": "Aegis Radiance Dragon Orbs",
               "amount": 25,
               "kind": "dragon_orbs",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
               "popup": {
                 "kind": "dragon_orbs",
                 "id": 3521
@@ -668669,12 +668826,12 @@
                   "name": "Aegis Radiance Dragon Orbs",
                   "amount": 25,
                   "dragon_rarity": "L",
-                  "img_name_mobile": "3521_dragon_aegisradiance",
-                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "img_name_mobile": "3521_dragon_aegisradiance_b",
+                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "thumbnail_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png"
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png"
                   ],
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-l-mid-shadow.png",
                   "popup": {
                     "kind": "dragon_orbs",
@@ -668859,7 +669016,7 @@
               "name": "Aegis Radiance Dragon",
               "amount": 1,
               "kind": "dragon",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3521_dragon_aegisradiance_1@2x.png",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3521_dragon_aegisradiance_b_1@2x.png",
               "popup": {
                 "kind": "dragon",
                 "id": 3521
@@ -668874,13 +669031,13 @@
                   "dragon_id": 3521,
                   "name": "Aegis Radiance Dragon",
                   "amount": 1,
-                  "img_name_mobile": "3521_dragon_aegisradiance",
-                  "dragon_baby_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3521_dragon_aegisradiance_1@2x.png",
+                  "img_name_mobile": "3521_dragon_aegisradiance_b",
+                  "dragon_baby_image": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3521_dragon_aegisradiance_b_1@2x.png",
                   "baby_image_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3521_dragon_aegisradiance_1@2x.png"
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3521_dragon_aegisradiance_b_1@2x.png"
                   ],
-                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3521_dragon_aegisradiance_1@2x.png",
+                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/ui_3521_dragon_aegisradiance_b_1@2x.png",
                   "popup": {
                     "kind": "dragon",
                     "id": 3521
@@ -669147,7 +669304,7 @@
               "name": "Aegis Radiance Dragon Orbs",
               "amount": 50,
               "kind": "dragon_orbs",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
               "popup": {
                 "kind": "dragon_orbs",
                 "id": 3521
@@ -669163,12 +669320,12 @@
                   "name": "Aegis Radiance Dragon Orbs",
                   "amount": 50,
                   "dragon_rarity": "L",
-                  "img_name_mobile": "3521_dragon_aegisradiance",
-                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "img_name_mobile": "3521_dragon_aegisradiance_b",
+                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "thumbnail_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png"
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png"
                   ],
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-l-mid-shadow.png",
                   "popup": {
                     "kind": "dragon_orbs",
@@ -669344,7 +669501,7 @@
               "name": "Aegis Radiance Dragon Orbs",
               "amount": 50,
               "kind": "dragon_orbs",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
               "popup": {
                 "kind": "dragon_orbs",
                 "id": 3521
@@ -669360,12 +669517,12 @@
                   "name": "Aegis Radiance Dragon Orbs",
                   "amount": 50,
                   "dragon_rarity": "L",
-                  "img_name_mobile": "3521_dragon_aegisradiance",
-                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "img_name_mobile": "3521_dragon_aegisradiance_b",
+                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "thumbnail_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png"
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png"
                   ],
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-l-mid-shadow.png",
                   "popup": {
                     "kind": "dragon_orbs",
@@ -669914,7 +670071,7 @@
               "name": "Aegis Radiance Dragon Orbs",
               "amount": 100,
               "kind": "dragon_orbs",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
               "popup": {
                 "kind": "dragon_orbs",
                 "id": 3521
@@ -669930,12 +670087,12 @@
                   "name": "Aegis Radiance Dragon Orbs",
                   "amount": 100,
                   "dragon_rarity": "L",
-                  "img_name_mobile": "3521_dragon_aegisradiance",
-                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "img_name_mobile": "3521_dragon_aegisradiance_b",
+                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "thumbnail_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png"
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png"
                   ],
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-l-mid-shadow.png",
                   "popup": {
                     "kind": "dragon_orbs",
@@ -670670,7 +670827,7 @@
               "name": "Aegis Radiance Dragon Orbs",
               "amount": 100,
               "kind": "dragon_orbs",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
               "popup": {
                 "kind": "dragon_orbs",
                 "id": 3521
@@ -670686,12 +670843,12 @@
                   "name": "Aegis Radiance Dragon Orbs",
                   "amount": 100,
                   "dragon_rarity": "L",
-                  "img_name_mobile": "3521_dragon_aegisradiance",
-                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "img_name_mobile": "3521_dragon_aegisradiance_b",
+                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "thumbnail_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png"
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png"
                   ],
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-l-mid-shadow.png",
                   "popup": {
                     "kind": "dragon_orbs",
@@ -670778,7 +670935,7 @@
               "name": "Aegis Radiance Dragon Orbs",
               "amount": 150,
               "kind": "dragon_orbs",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
               "popup": {
                 "kind": "dragon_orbs",
                 "id": 3521
@@ -670794,12 +670951,12 @@
                   "name": "Aegis Radiance Dragon Orbs",
                   "amount": 150,
                   "dragon_rarity": "L",
-                  "img_name_mobile": "3521_dragon_aegisradiance",
-                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "img_name_mobile": "3521_dragon_aegisradiance_b",
+                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "thumbnail_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png"
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png"
                   ],
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-l-mid-shadow.png",
                   "popup": {
                     "kind": "dragon_orbs",
@@ -670859,7 +671016,7 @@
               "name": "Aegis Radiance Dragon Orbs",
               "amount": 15,
               "kind": "dragon_orbs",
-              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+              "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
               "popup": {
                 "kind": "dragon_orbs",
                 "id": 3521
@@ -670875,12 +671032,12 @@
                   "name": "Aegis Radiance Dragon Orbs",
                   "amount": 15,
                   "dragon_rarity": "L",
-                  "img_name_mobile": "3521_dragon_aegisradiance",
-                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "img_name_mobile": "3521_dragon_aegisradiance_b",
+                  "dragon_thumbnail": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "thumbnail_candidates": [
-                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png"
+                    "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png"
                   ],
-                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_3.png",
+                  "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/dragons/HD/thumb_3521_dragon_aegisradiance_b_3.png",
                   "orb_icon_url": "https://raw.githubusercontent.com/chaerulanwarreborn-star/dcic-assets/main/icons/tree-of-life/ic-seed-l-mid-shadow.png",
                   "popup": {
                     "kind": "dragon_orbs",
@@ -675225,7 +675382,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11974,
+                    "id": 11976,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -675234,14 +675391,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11974,
-                      "chest_id": 11974,
-                      "source_chest_id": 11974,
+                      "id": 11976,
+                      "chest_id": 11976,
+                      "source_chest_id": 11976,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11974",
-                      "detail_file": "generic/06.json",
+                      "chest_key": "generic:11976",
+                      "detail_file": "generic/08.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -675254,14 +675411,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11974,
+                        "id": 11976,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11974
+                      "chest": 11976
                     }
                   ]
                 },
@@ -675427,7 +675584,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11974,
+                    "id": 11976,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -675436,14 +675593,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11974,
-                      "chest_id": 11974,
-                      "source_chest_id": 11974,
+                      "id": 11976,
+                      "chest_id": 11976,
+                      "source_chest_id": 11976,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11974",
-                      "detail_file": "generic/06.json",
+                      "chest_key": "generic:11976",
+                      "detail_file": "generic/08.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -675456,14 +675613,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11974,
+                        "id": 11976,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11974
+                      "chest": 11976
                     }
                   ]
                 },
@@ -675583,7 +675740,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11974,
+                    "id": 11976,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -675592,14 +675749,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11974,
-                      "chest_id": 11974,
-                      "source_chest_id": 11974,
+                      "id": 11976,
+                      "chest_id": 11976,
+                      "source_chest_id": 11976,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11974",
-                      "detail_file": "generic/06.json",
+                      "chest_key": "generic:11976",
+                      "detail_file": "generic/08.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -675612,14 +675769,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11974,
+                        "id": 11976,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11974
+                      "chest": 11976
                     }
                   ]
                 },
@@ -675694,7 +675851,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11974,
+                    "id": 11976,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -675703,14 +675860,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11974,
-                      "chest_id": 11974,
-                      "source_chest_id": 11974,
+                      "id": 11976,
+                      "chest_id": 11976,
+                      "source_chest_id": 11976,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11974",
-                      "detail_file": "generic/06.json",
+                      "chest_key": "generic:11976",
+                      "detail_file": "generic/08.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -675723,14 +675880,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11974,
+                        "id": 11976,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11974
+                      "chest": 11976
                     }
                   ]
                 },
@@ -675892,7 +676049,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_184_chest_eggshellorbs@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11975,
+                    "id": 11977,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -675901,14 +676058,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11975,
-                      "chest_id": 11975,
-                      "source_chest_id": 11975,
+                      "id": 11977,
+                      "chest_id": 11977,
+                      "source_chest_id": 11977,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11975",
-                      "detail_file": "generic/07.json",
+                      "chest_key": "generic:11977",
+                      "detail_file": "generic/09.json",
                       "name": "Arena Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_184_chest_eggshellorbs@2x.png",
@@ -675921,14 +676078,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11975,
+                        "id": 11977,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11975
+                      "chest": 11977
                     }
                   ]
                 },
@@ -676003,7 +676160,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_184_chest_eggshellorbs@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11975,
+                    "id": 11977,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -676012,14 +676169,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11975,
-                      "chest_id": 11975,
-                      "source_chest_id": 11975,
+                      "id": 11977,
+                      "chest_id": 11977,
+                      "source_chest_id": 11977,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11975",
-                      "detail_file": "generic/07.json",
+                      "chest_key": "generic:11977",
+                      "detail_file": "generic/09.json",
                       "name": "Arena Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_184_chest_eggshellorbs@2x.png",
@@ -676032,14 +676189,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11975,
+                        "id": 11977,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11975
+                      "chest": 11977
                     }
                   ]
                 },
@@ -683979,7 +684136,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11976,
+                    "id": 11980,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -683988,14 +684145,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11976,
-                      "chest_id": 11976,
-                      "source_chest_id": 11976,
+                      "id": 11980,
+                      "chest_id": 11980,
+                      "source_chest_id": 11980,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11976",
-                      "detail_file": "generic/08.json",
+                      "chest_key": "generic:11980",
+                      "detail_file": "generic/12.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -684008,14 +684165,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11976,
+                        "id": 11980,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11976
+                      "chest": 11980
                     }
                   ]
                 },
@@ -684181,7 +684338,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11976,
+                    "id": 11980,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -684190,14 +684347,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11976,
-                      "chest_id": 11976,
-                      "source_chest_id": 11976,
+                      "id": 11980,
+                      "chest_id": 11980,
+                      "source_chest_id": 11980,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11976",
-                      "detail_file": "generic/08.json",
+                      "chest_key": "generic:11980",
+                      "detail_file": "generic/12.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -684210,14 +684367,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11976,
+                        "id": 11980,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11976
+                      "chest": 11980
                     }
                   ]
                 },
@@ -684337,7 +684494,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11976,
+                    "id": 11980,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -684346,14 +684503,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11976,
-                      "chest_id": 11976,
-                      "source_chest_id": 11976,
+                      "id": 11980,
+                      "chest_id": 11980,
+                      "source_chest_id": 11980,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11976",
-                      "detail_file": "generic/08.json",
+                      "chest_key": "generic:11980",
+                      "detail_file": "generic/12.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -684366,14 +684523,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11976,
+                        "id": 11980,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11976
+                      "chest": 11980
                     }
                   ]
                 },
@@ -684448,7 +684605,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11976,
+                    "id": 11980,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -684457,14 +684614,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11976,
-                      "chest_id": 11976,
-                      "source_chest_id": 11976,
+                      "id": 11980,
+                      "chest_id": 11980,
+                      "source_chest_id": 11980,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11976",
-                      "detail_file": "generic/08.json",
+                      "chest_key": "generic:11980",
+                      "detail_file": "generic/12.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -684477,14 +684634,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11976,
+                        "id": 11980,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11976
+                      "chest": 11980
                     }
                   ]
                 },
@@ -684513,7 +684670,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11976,
+                    "id": 11980,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -684522,14 +684679,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11976,
-                      "chest_id": 11976,
-                      "source_chest_id": 11976,
+                      "id": 11980,
+                      "chest_id": 11980,
+                      "source_chest_id": 11980,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11976",
-                      "detail_file": "generic/08.json",
+                      "chest_key": "generic:11980",
+                      "detail_file": "generic/12.json",
                       "name": "Orbs Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_854_chest_arena_collection@2x.png",
@@ -684542,14 +684699,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11976,
+                        "id": 11980,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11976
+                      "chest": 11980
                     }
                   ]
                 },
@@ -684669,7 +684826,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_184_chest_eggshellorbs@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11977,
+                    "id": 11981,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -684678,14 +684835,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11977,
-                      "chest_id": 11977,
-                      "source_chest_id": 11977,
+                      "id": 11981,
+                      "chest_id": 11981,
+                      "source_chest_id": 11981,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11977",
-                      "detail_file": "generic/09.json",
+                      "chest_key": "generic:11981",
+                      "detail_file": "generic/13.json",
                       "name": "Arena Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_184_chest_eggshellorbs@2x.png",
@@ -684698,14 +684855,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11977,
+                        "id": 11981,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11977
+                      "chest": 11981
                     }
                   ]
                 },
@@ -684780,7 +684937,7 @@
                   "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_184_chest_eggshellorbs@2x.png",
                   "popup": {
                     "kind": "chest",
-                    "id": 11977,
+                    "id": 11981,
                     "type": "generic"
                   },
                   "rarity": "",
@@ -684789,14 +684946,14 @@
                       "kind": "chest",
                       "type": "chest",
                       "asset_kind": "chest",
-                      "id": 11977,
-                      "chest_id": 11977,
-                      "source_chest_id": 11977,
+                      "id": 11981,
+                      "chest_id": 11981,
+                      "source_chest_id": 11981,
                       "source_chest_img_name": "",
                       "img_name": "",
                       "chest_type": "generic",
-                      "chest_key": "generic:11977",
-                      "detail_file": "generic/09.json",
+                      "chest_key": "generic:11981",
+                      "detail_file": "generic/13.json",
                       "name": "Arena Chest",
                       "amount": 1,
                       "image_url": "https://dci-static-s1.socialpointgames.com/static/dragoncity/mobile/ui/chests/ui_basic_184_chest_eggshellorbs@2x.png",
@@ -684809,14 +684966,14 @@
                       ],
                       "popup": {
                         "kind": "chest",
-                        "id": 11977,
+                        "id": 11981,
                         "type": "generic"
                       }
                     }
                   ],
                   "raw": [
                     {
-                      "chest": 11977
+                      "chest": 11981
                     }
                   ]
                 },
